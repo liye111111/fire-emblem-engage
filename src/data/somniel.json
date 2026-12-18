@@ -1,0 +1,5756 @@
+{
+  "investments": [
+    {
+      "id": "NID_フィレネ",
+      "name": "费列聂",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 0,
+          "expEnemyRate": 0
+        },
+        {
+          "level": 2,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 10
+        },
+        {
+          "level": 3,
+          "cost": 5000,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 500
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 10
+        },
+        {
+          "level": 4,
+          "cost": 10000,
+          "bonusItems": [
+            "钢枪 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 1000
+          },
+          "goldEnemyRate": 30,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 5,
+          "cost": 25000,
+          "bonusItems": [
+            "投枪 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 2000
+          },
+          "goldEnemyRate": 30,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 6,
+          "cost": 50000,
+          "bonusItems": [
+            "恶毒枪 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 3000
+          },
+          "goldEnemyRate": 40,
+          "expEnemyRate": 30
+        }
+      ]
+    },
+    {
+      "id": "NID_ブロディア",
+      "name": "布罗帝亚",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 0,
+          "expEnemyRate": 0
+        },
+        {
+          "level": 2,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 10,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 3,
+          "cost": 5000,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 10,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 500
+          },
+          "goldEnemyRate": 10,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 4,
+          "cost": 10000,
+          "bonusItems": [
+            "倭刀 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 3,
+            "silver": 0,
+            "bondFragments": 1000
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 30
+        },
+        {
+          "level": 5,
+          "cost": 25000,
+          "bonusItems": [
+            "勇者之剑 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 1,
+            "bondFragments": 2000
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 30
+        },
+        {
+          "level": 6,
+          "cost": 50000,
+          "bonusItems": [
+            "霸神体术 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 2,
+            "bondFragments": 3000
+          },
+          "goldEnemyRate": 30,
+          "expEnemyRate": 40
+        }
+      ]
+    },
+    {
+      "id": "NID_イルシオン",
+      "name": "伊尔席翁",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 0,
+          "expEnemyRate": 0
+        },
+        {
+          "level": 2,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 30,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 3,
+          "cost": 5000,
+          "bonusItems": [
+            "远程圣疗 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 500
+          },
+          "goldEnemyRate": 40,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 4,
+          "cost": 10000,
+          "bonusItems": [
+            "火山爆焰 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 1000
+          },
+          "goldEnemyRate": 50,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 5,
+          "cost": 25000,
+          "bonusItems": [
+            "全体圣疗 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 2000
+          },
+          "goldEnemyRate": 60,
+          "expEnemyRate": 20
+        },
+        {
+          "level": 6,
+          "cost": 50000,
+          "bonusItems": [
+            "结节 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 3000
+          },
+          "goldEnemyRate": 70,
+          "expEnemyRate": 20
+        }
+      ]
+    },
+    {
+      "id": "NID_ソルム",
+      "name": "索尔姆",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 0,
+          "expEnemyRate": 0
+        },
+        {
+          "level": 2,
+          "cost": 0,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 0
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 30
+        },
+        {
+          "level": 3,
+          "cost": 5000,
+          "bonusItems": [],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 500
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 40
+        },
+        {
+          "level": 4,
+          "cost": 10000,
+          "bonusItems": [
+            "勇者之斧 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 1000
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 50
+        },
+        {
+          "level": 5,
+          "cost": 25000,
+          "bonusItems": [
+            "银大斧 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 2000
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 60
+        },
+        {
+          "level": 6,
+          "cost": 50000,
+          "bonusItems": [
+            "佛拉格拉克 x1"
+          ],
+          "bonusOres": {
+            "iron": 0,
+            "steel": 0,
+            "silver": 0,
+            "bondFragments": 3000
+          },
+          "goldEnemyRate": 20,
+          "expEnemyRate": 70
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "id": "FID_タマネギスープ",
+      "name": "洋葱汤",
+      "country": "2",
+      "description": "仅使用洋葱、水、调味料煮成的简易汤品。",
+      "stats": {
+        "res": 2
+      },
+      "ingredients": [
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_豆と野菜のコンソメスープ",
+      "name": "豆子蔬菜清汤",
+      "country": "2",
+      "description": "加入厚切培根、蔬菜、豆子，\n慢慢熬煮而成的清汤。\n汤底则因人而异。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "猪肉",
+        "卷心菜",
+        "豆子"
+      ]
+    },
+    {
+      "id": "FID_ひき肉のダンプリング",
+      "name": "肉馅饺子",
+      "country": "2",
+      "description": "以面团包裹肉馅、蔬菜、面包粉，\n最后再加入香草煮熟后享用。",
+      "stats": {
+        "str": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "鸡肉",
+        "番茄",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_イモのスープ",
+      "name": "薯汤",
+      "country": "2",
+      "description": "使用捣成泥的薯类煮成的浓稠汤品。",
+      "stats": {
+        "res": 2
+      },
+      "ingredients": [
+        "薯类"
+      ]
+    },
+    {
+      "id": "FID_白いソーセージ",
+      "name": "白香肠",
+      "country": "2",
+      "description": "使用羊肉、新鲜猪肉培根，\n并以香草提味后制成的香肠",
+      "stats": {
+        "str": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "羊肉",
+        "猪肉",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_塩漬けの肉の煮込み",
+      "name": "炖煮盐渍肉",
+      "country": "2",
+      "description": "将盐渍猪腱肉、蔬菜、香草\n炖煮数小时的料理。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "猪肉",
+        "洋葱",
+        "香料",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_クリームコロッケ",
+      "name": "奶油可乐饼",
+      "country": "2",
+      "description": "加入了白酱的可乐饼。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ウナギの燻製",
+      "name": "烟熏鳗鱼",
+      "country": "2",
+      "description": "将去除内脏的鳗鱼烟熏而成的料理，\n口感柔软、可以连皮一起品尝。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "鳗鱼"
+      ]
+    },
+    {
+      "id": "FID_ピクルスの酢漬けニシン巻き",
+      "name": "醋渍鲱鱼卷",
+      "country": "2",
+      "description": "用醋渍鲱鱼将洋葱等\n腌菜卷起来的料理。",
+      "stats": {
+        "spd": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "鲱鱼",
+        "洋葱",
+        "番茄"
+      ]
+    },
+    {
+      "id": "FID_コイのから揚げ",
+      "name": "酥炸鲤鱼",
+      "country": "2",
+      "description": "将内脏处理干净的鲤鱼\n直接高温油炸的料理。",
+      "stats": {
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "鲤鱼",
+        "卷心菜"
+      ]
+    },
+    {
+      "id": "FID_アップルパイ",
+      "name": "苹果派",
+      "country": "2",
+      "description": "加入满满薄切苹果烘焙而成的派。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "苹果",
+        "小麦粉",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_キャベツの漬物",
+      "name": "腌渍卷心菜",
+      "country": "2",
+      "description": "将切好的卷心菜放入瓶子或腌菜缸中，\n并加入盐与香辛料仔细搅拌腌渍的料理。",
+      "stats": {
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "卷心菜",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_ポテトパンケーキ",
+      "name": "马铃薯松饼",
+      "country": "2",
+      "description": "将马铃薯磨成泥后加入面糊\n倒入平底锅煎制而成。",
+      "stats": {
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "薯类",
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_蒸し団子",
+      "name": "蒸团子",
+      "country": "2",
+      "description": "锅中放入黄油与牛奶进行加热，\n再把揉成圆形的面团整齐码好后盖上锅盖，\n这种蒸的手法类似于炖。",
+      "stats": {
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_タマネギのキッシュ",
+      "name": "洋葱咸派",
+      "country": "2",
+      "description": "将大量洋葱和培根以小火炒开后倒入\n咸派的面糊中，并使用烤箱烘烤而成。",
+      "stats": {
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "洋葱",
+        "猪肉"
+      ]
+    },
+    {
+      "id": "FID_アップルチーズトースト",
+      "name": "苹果起司吐司",
+      "country": "2",
+      "description": "在吐司片上摆放苹果薄片与起司的料理。",
+      "stats": {
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "苹果",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_ピーチケーキ",
+      "name": "蜜桃蛋糕",
+      "country": "2",
+      "description": "在黄油面糊里加入蜜桃后烘焙而成，\n会撒满糖粉后再享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "蜜桃",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_木の実とキャラメルのケーキ",
+      "name": "树果焦糖蛋糕",
+      "country": "2",
+      "description": "将焦糖树果切片放在面糊上烘焙，\n并加入卡士达奶油夹心的点心。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "树果",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ベリーのシロップ煮",
+      "name": "糖浆炖莓果",
+      "country": "2",
+      "description": "将莓果以及红石榴糖浆\n炖煮至浓稠状态后放置冷却，\n搭配清凉的冰淇淋一起享用。",
+      "stats": {
+        "str": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "莓果",
+        "葡萄",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_ドーナツ風の揚げパン",
+      "name": "甜甜圈式炸面包",
+      "country": "2",
+      "description": "内馅为果酱与奶油的炸面包。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "柳橙",
+        "小麦粉",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_引き裂きパンケーキ",
+      "name": "撕碎松饼",
+      "country": "2",
+      "description": "薄煎香甜的松饼面糊后，\n撕成一口一个的大小并抹上黄油，\n最后撒上糖粉享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "莓果",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_オムレット",
+      "name": "夹心蛋包",
+      "country": "2",
+      "description": "在欧姆蛋里加入番茄、起司等\n各种夹心内馅的料理。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "番茄",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_厚焼きクレープピザ",
+      "name": "厚片可丽饼披萨",
+      "country": "2",
+      "description": "厚煎可丽饼面糊制成的披萨，\n嚼劲十足。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋",
+        "番茄"
+      ]
+    },
+    {
+      "id": "FID_厚切りのポテトフライ",
+      "name": "厚切薯条",
+      "country": "2",
+      "description": "将厚切马铃薯高温油炸后，\n撒上大量盐巴的料理。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "薯类",
+        "香料",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_羊肉とキャベツのシチュー",
+      "name": "炖煮卷心菜羊肉",
+      "country": "3",
+      "description": "将羊肉和卷心菜一起下锅炖煮，\n煮到卷心菜入口即化为止的料理。",
+      "stats": {
+        "str": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "羊肉",
+        "卷心菜"
+      ]
+    },
+    {
+      "id": "FID_豚バラ肉の皮付きロースト",
+      "name": "脆皮猪五花",
+      "country": "3",
+      "description": "将猪五花肉连皮带肉\n高温蒸烤而成。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "猪肉"
+      ]
+    },
+    {
+      "id": "FID_塩漬けの羊の腿肉蒸し",
+      "name": "蒸盐渍羊腿",
+      "country": "3",
+      "description": "将盐巴均匀涂抹在羊腿肉上，\n经干燥过后再蒸烤而成。",
+      "stats": {
+        "str": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "羊肉",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_フルーツパイ",
+      "name": "水果派",
+      "country": "3",
+      "description": "将干燥后的水果干\n包进派里烘焙而成。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "苹果",
+        "葡萄",
+        "柳橙"
+      ]
+    },
+    {
+      "id": "FID_牛肉のブドウソース煮",
+      "name": "葡萄酒炖牛肉",
+      "country": "3",
+      "description": "将牛肉切成一口大小后，\n加入洋葱一起煸炒，并以葡萄酒酱汁炖煮，\n最后再放入奶油的料理。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "牛肉",
+        "洋葱",
+        "葡萄",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_タラの煮込み",
+      "name": "炖煮鳕鱼",
+      "country": "3",
+      "description": "将鳕鱼干泡发后加入碱水，\n再经炖煮而成。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "鳕鱼"
+      ]
+    },
+    {
+      "id": "FID_魚のクリームスープ",
+      "name": "鲜鱼浓汤",
+      "country": "3",
+      "description": "使用了大量鲜奶油的鲜鱼浓汤。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "碎肉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_肉団子のクリームソース掛け",
+      "name": "白酱肉丸",
+      "country": "3",
+      "description": "给肉丸淋上味道浓郁的白酱，\n酱汁的甘甜果香和肉味相得益彰。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "鸡肉",
+        "葡萄",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_サケのマリネ",
+      "name": "腌泡鲑鱼",
+      "country": "3",
+      "description": "使用盐、砂糖、香草腌渍的鲑鱼料理，\n有股独特的臭味。",
+      "stats": {
+        "spd": 1,
+        "res": 3
+      },
+      "ingredients": [
+        "鲑鱼",
+        "洋葱",
+        "卷心菜",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_クリスプ・ブレッド",
+      "name": "薄脆饼干",
+      "country": "3",
+      "description": "只用小麦粉、盐、水制作，\n外观类似苏打饼干的薄饼。",
+      "stats": {
+        "def": 2
+      },
+      "ingredients": [
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_サワークリーム粥",
+      "name": "酸奶油粥",
+      "country": "3",
+      "description": "将酸奶油与小麦粉、\n牛奶一起炖煮而成。\n可以搭配砂糖以及融化的黄油享用。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_クレープパンケーキ",
+      "name": "可丽饼松饼",
+      "country": "3",
+      "description": "将松饼煎得像可丽饼一样薄，\n然后涂上果酱卷起来享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ジャムケーキ",
+      "name": "果酱蛋糕",
+      "country": "3",
+      "description": "涂上果酱的海绵蛋糕。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "莓果",
+        "葡萄"
+      ]
+    },
+    {
+      "id": "FID_ツリーケーキ",
+      "name": "大树蛋糕",
+      "country": "3",
+      "description": "在面糊里面加入蛋白霜等材料，\n烘焙成大小不一的圆环形状，\n然后从大到小堆叠成圆锥形。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "蛋",
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_魚肉団子",
+      "name": "鱼丸",
+      "country": "3",
+      "description": "将白肉鱼打成鱼浆做成鱼丸，\n再用黄油煎烤后炖煮而成。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "碎肉"
+      ]
+    },
+    {
+      "id": "FID_山羊のチーズ",
+      "name": "山羊起司",
+      "country": "3",
+      "description": "使用百分之百纯羊奶制成的褐色起司。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_オートミール",
+      "name": "燕麦",
+      "country": "3",
+      "description": "将牛奶倒入麦片后加热而成的料理。",
+      "stats": {
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_ベイクドポテト",
+      "name": "烤马铃薯",
+      "country": "3",
+      "description": "将整颗烤熟的马铃薯切开后，\n搭配起司、豆子等配料享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "薯类",
+        "乳品",
+        "豆子"
+      ]
+    },
+    {
+      "id": "FID_木の実のコンポート",
+      "name": "树果蜜饯",
+      "country": "3",
+      "description": "将多种树果加进糖水中炖煮而成。",
+      "stats": {
+        "spd": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "乳品",
+        "树果"
+      ]
+    },
+    {
+      "id": "FID_ゆで卵のひき肉包み",
+      "name": "水煮蛋炸肉丸",
+      "country": "3",
+      "description": "使用牛绞肉包覆水煮蛋，\n再裹以面包粉油炸而成。",
+      "stats": {
+        "str": 1,
+        "def": 2
+      },
+      "ingredients": [
+        "牛肉",
+        "小麦粉",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_鶏肉とトマトのカレー",
+      "name": "鸡肉番茄咖喱",
+      "country": "3",
+      "description": "将煎过的鸡肉放入以番茄与奶油\n为基底的咖喱酱汁中炖煮而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "鸡肉",
+        "番茄",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_羊の袋詰め煮込み",
+      "name": "炖煮肉馅羊肚",
+      "country": "3",
+      "description": "将羊内脏、洋葱、香草等材料\n塞入羊的胃袋后炖煮而成。",
+      "stats": {
+        "str": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "羊肉",
+        "香草",
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_クランブルケーキ",
+      "name": "奶酥蛋糕",
+      "country": "3",
+      "description": "在以小麦粉、黄油、砂糖调出的面糊上\n铺上煮过的水果后烘焙而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "莓果",
+        "葡萄"
+      ]
+    },
+    {
+      "id": "FID_ニシンとタマネギのマリネ",
+      "name": "腌泡洋葱鲱鱼",
+      "country": "3",
+      "description": "将鲱鱼和洋葱\n加入醋和砂糖腌渍而成。",
+      "stats": {
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "鲱鱼",
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_包み焼きパイ",
+      "name": "包馅烤派",
+      "country": "3",
+      "description": "用派皮包裹住绞肉、洋葱、\n马铃薯等馅料后烘焙而成。",
+      "stats": {
+        "str": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "牛肉",
+        "洋葱",
+        "薯类"
+      ]
+    },
+    {
+      "id": "FID_木の実のミルクパイ",
+      "name": "树果牛奶派",
+      "country": "5",
+      "description": "在薄炸的层层派皮中，\n夹入炸过的树果以及\n磨碎树果制成的糖浆。",
+      "stats": {
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "树果",
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_木の実のライスプティング",
+      "name": "树果米布丁",
+      "country": "5",
+      "description": "用磨碎树果制成的糖浆\n以及牛奶炖煮大米而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "米",
+        "乳品",
+        "树果"
+      ]
+    },
+    {
+      "id": "FID_ドームパン",
+      "name": "巨蛋面包",
+      "country": "5",
+      "description": "将多种水果干混入\n面团中烘焙而成的\n巨蛋形甜面包。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋",
+        "树果"
+      ]
+    },
+    {
+      "id": "FID_野菜の冷製スープ",
+      "name": "蔬菜冷汤",
+      "country": "5",
+      "description": "将多种蔬菜与水、苹果等材料\n混合在一起搅碎而成的料理。",
+      "stats": {
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "卷心菜",
+        "苹果",
+        "番茄"
+      ]
+    },
+    {
+      "id": "FID_生ハム",
+      "name": "生火腿",
+      "country": "5",
+      "description": "使用高级猪肉制成的生火腿。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "猪肉"
+      ]
+    },
+    {
+      "id": "FID_肉の串焼き",
+      "name": "串烧肉",
+      "country": "5",
+      "description": "把用油和香辛料腌渍过的肉类\n串起来后烤制而成。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "鸡肉",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_パエリア",
+      "name": "海鲜炖饭",
+      "country": "5",
+      "description": "在用蔬菜及海鲜熬煮出的汤头中\n加入大米煮成的海鲜炖饭。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "米",
+        "生鱼片",
+        "番茄",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_肉団子と豆の煮込み",
+      "name": "炖煮肉丸豆子",
+      "country": "5",
+      "description": "将肉丸、豆子、洋葱\n一起炖煮而成的料理。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "猪肉",
+        "豆子",
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_ティラミス",
+      "name": "提拉米苏",
+      "country": "5",
+      "description": "先铺上浸泡过浓缩咖啡的饼干，\n接着反复添加数层特制奶油，\n经过冷藏后凝固而成。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ベリーソースパンナコッタ",
+      "name": "莓果酱奶冻",
+      "country": "5",
+      "description": "在热奶油中加入事先软化的吉利丁、\n砂糖、香草等材料后倒入模具中，\n待凝固后淋上莓果果酱即可享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "莓果",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_魚介のアヒージョ",
+      "name": "海鲜料理",
+      "country": "5",
+      "description": "在各种海鲜中加入\n橄榄油和大蒜炖煮而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "沙丁鱼",
+        "香料",
+        "番茄",
+        "鳗鱼"
+      ]
+    },
+    {
+      "id": "FID_イワシのから揚げ",
+      "name": "酥炸沙丁鱼",
+      "country": "5",
+      "description": "将尺寸较小的沙丁鱼\n整尾放入橄榄油中油炸而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "沙丁鱼"
+      ]
+    },
+    {
+      "id": "FID_野菜炒め",
+      "name": "炒蔬菜",
+      "country": "5",
+      "description": "将蔬菜与大蒜一起翻炒而成的料理。",
+      "stats": {
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "卷心菜",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_トマトの甘酢煮",
+      "name": "糖醋番茄",
+      "country": "5",
+      "description": "番茄佐以洋葱、香料，\n再用糖醋酱汁炖煮而成。",
+      "stats": {
+        "def": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "番茄",
+        "洋葱",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_クレームブリュレ",
+      "name": "焦糖烤布蕾",
+      "country": "5",
+      "description": "在冷却的卡士达酱上撒满砂糖，\n再以火烤出焦糖表层的点心。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_チュロス",
+      "name": "吉拿棒",
+      "country": "5",
+      "description": "用星型模具将面团挤压成形后油炸而成，\n通常搭配砂糖、蜂蜜食用。",
+      "stats": {
+        "def": 2
+      },
+      "ingredients": [
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_ソフトキャンディ",
+      "name": "软糖",
+      "country": "5",
+      "description": "将树果和砂糖、蛋白霜等材料混合后，\n倒入模具内冷却凝固而成。",
+      "stats": {
+        "str": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "树果",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_本場のピッツァ",
+      "name": "道地披萨",
+      "country": "5",
+      "description": "在擀平的面皮上涂抹番茄酱，\n并撒上起司、罗勒叶后烘烤而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "番茄",
+        "乳品",
+        "蛋",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_リゾット",
+      "name": "炖饭",
+      "country": "5",
+      "description": "用黄油拌炒米饭后，\n加入高汤、香料炖煮而成。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "米",
+        "乳品",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_ライスコロッケ",
+      "name": "米饭可乐饼",
+      "country": "5",
+      "description": "在煮熟的米饭中拌入\n蛋液、起司、盐、胡椒，\n并裹上面包粉油炸而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 2
+      },
+      "ingredients": [
+        "米",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ロゼッタパン",
+      "name": "玫瑰面包",
+      "country": "5",
+      "description": "外型彷如玫瑰的空心面包，\n外皮酥脆，香气诱人。",
+      "stats": {
+        "def": 2
+      },
+      "ingredients": [
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_アクアパッツア",
+      "name": "番茄水煮鱼",
+      "country": "5",
+      "description": "将鱼类搭配番茄、橄榄油\n一起炖煮而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "鲤鱼",
+        "番茄",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_仔牛肉巻き",
+      "name": "嫩牛肉卷",
+      "country": "5",
+      "description": "用生的薄切牛里脊卷住起司、\n酱汁等材料后烤制而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "牛肉",
+        "香料",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_豚トロの塩漬け",
+      "name": "盐渍猪颈肉",
+      "country": "5",
+      "description": "盐渍猪颈肉佐以香草烤制后，\n薄切盛盘。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "猪肉",
+        "香料",
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_血のボイルソーセージ",
+      "name": "血肠",
+      "country": "4",
+      "description": "加入动物血液制成的香肠，\n用水煮熟后即可食用。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "牛肉",
+        "猪肉"
+      ]
+    },
+    {
+      "id": "FID_ポテト肉まん",
+      "name": "马铃薯肉包子",
+      "country": "4",
+      "description": "使用猪肉、洋葱当作馅料，\n再用马铃薯面皮包起来的食物。",
+      "stats": {
+        "str": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "猪肉",
+        "洋葱",
+        "薯类"
+      ]
+    },
+    {
+      "id": "FID_ココット",
+      "name": "炖烤锅",
+      "country": "4",
+      "description": "将马铃薯、鱼、奶油放入炖烤锅器皿，\n再放入烤箱烘烤而成。",
+      "stats": {
+        "spd": 2,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "干货",
+        "洋葱",
+        "薯类",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_グリーンピースマッシュ",
+      "name": "豌豆泥",
+      "country": "4",
+      "description": "将牛奶、黄油拌入豌豆后，\n一同捣碎成泥。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "豆子",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_サンドイッチケーキ",
+      "name": "三明治蛋糕",
+      "country": "4",
+      "description": "将鱼肉切片摆成花的形状，\n像蛋糕裱花般装饰在三明治上面。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "生鱼片",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ローストサーモン",
+      "name": "烤鲑鱼",
+      "country": "4",
+      "description": "将事先调味过的鲑鱼烘烤而成的料理。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "鲑鱼"
+      ]
+    },
+    {
+      "id": "FID_マッシュポテトとハーブの煮込み",
+      "name": "炖煮香草马铃薯泥",
+      "country": "4",
+      "description": "将香草、牛奶拌入\n马铃薯泥中炖煮而成。",
+      "stats": {
+        "spd": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "薯类",
+        "香草",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_サケと芋のグラタン",
+      "name": "鲑鱼薯类焗烤",
+      "country": "4",
+      "description": "将腌渍鲑鱼与薯类堆叠好，\n淋上蛋液及牛奶后，\n放入烤箱焗烤而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "鲑鱼",
+        "薯类",
+        "蛋",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_シャムロックサラダ",
+      "name": "三叶草沙拉",
+      "country": "4",
+      "description": "将三叶草盛盘装好，\n淋上橄榄油、调味醋后食用。",
+      "stats": {
+        "res": 2
+      },
+      "ingredients": [
+        "香草"
+      ]
+    },
+    {
+      "id": "FID_ベーコンと魚の包みパン",
+      "name": "培根鱼肉面包",
+      "country": "4",
+      "description": "将培根、盐渍鱼肉反复堆叠数层后，\n用裸麦粉制成的面团包起来，\n再放入烤箱烘烤而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "干货",
+        "猪肉",
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_ジャムクッキー",
+      "name": "果酱饼干",
+      "country": "4",
+      "description": "在饼干中央留下凹陷，\n注入果酱后放入烤箱烘焙而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "莓果",
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_シナモンロール",
+      "name": "肉桂卷",
+      "country": "4",
+      "description": "将黄油涂抹在拉长的面团上，\n撒上砂糖、肉桂粉后卷成麻花状，\n再放入烤箱烘焙而成。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "莓果",
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_キャベツと木の実のサラダ",
+      "name": "卷心菜树果沙拉",
+      "country": "4",
+      "description": "使用卷心菜、树果\n佐以酱料制成的料理。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "卷心菜",
+        "树果"
+      ]
+    },
+    {
+      "id": "FID_オープンサンド",
+      "name": "外馅三明治",
+      "country": "4",
+      "description": "将裸麦面包切成薄片后涂上黄油，\n再放上起司和烟熏鲑鱼等多种配料，\n直至几乎看不见面包。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "鲑鱼",
+        "小麦粉",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_リンゴのシャルロット",
+      "name": "苹果奶油蛋糕",
+      "country": "4",
+      "description": "将奶油挤在饼干做成的蛋糕体上，\n然后把煮熟并冷却后的苹果切片\n整齐地摆放在奶油上面即可享用。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "苹果",
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_もっちりパンケーキ",
+      "name": "弹牙松饼",
+      "country": "4",
+      "description": "将鸡蛋、小麦粉、牛奶等材料制成的\n面糊倒在铁板上，仔细煎烤而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ベーコンとリンゴのソテー",
+      "name": "香煎培根苹果",
+      "country": "4",
+      "description": "用平底锅少油高温煎制而成的苹果，\n佐以切成条状的油煎猪五花套餐。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "猪肉",
+        "苹果",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_ベリーのゼリー",
+      "name": "莓果果冻",
+      "country": "4",
+      "description": "在莓果汁中加入淀粉\n煮至浓稠后放置冷却，\n再点缀上鲜奶油即可享用。",
+      "stats": {
+        "spd": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "莓果",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_重曹パン",
+      "name": "苏打面包",
+      "country": "4",
+      "description": "使用苏打代替酵母制作的面包。",
+      "stats": {
+        "def": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "葡萄",
+        "小麦粉",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_刺身の盛り合わせ",
+      "name": "生鱼片拼盘",
+      "country": "4",
+      "description": "将生鱼肉切成长条状的拼盘。",
+      "stats": {
+        "spd": 2
+      },
+      "ingredients": [
+        "生鱼片"
+      ]
+    },
+    {
+      "id": "FID_味噌汁",
+      "name": "味噌汤",
+      "country": "4",
+      "description": "将盐和盐麴加进大豆或麦类里，\n等待发酵后以热水溶解，\n并放入豆腐、海带等配料制成的汤。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "豆子"
+      ]
+    },
+    {
+      "id": "FID_ういろう",
+      "name": "外郎饼",
+      "country": "4",
+      "description": "在小麦粉或低筋面粉中\n加入砂糖后蒸烤而成。",
+      "stats": {
+        "def": 2
+      },
+      "ingredients": [
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_あんみつ",
+      "name": "馅蜜",
+      "country": "4",
+      "description": "在豆沙馅或块状琼脂的上面，\n摆满蜜桃或柳橙等配料，\n淋上黑糖后即可享用。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "柳橙",
+        "豆子",
+        "蜜桃"
+      ]
+    },
+    {
+      "id": "FID_卵かけご飯",
+      "name": "生蛋拌饭",
+      "country": "4",
+      "description": "淋上生蛋与酱油的白米饭。",
+      "stats": {
+        "str": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "蛋",
+        "米"
+      ]
+    },
+    {
+      "id": "FID_フルーツ飴",
+      "name": "水果糖葫芦",
+      "country": "4",
+      "description": "把糖浆或是麦芽糖\n均匀涂抹在整颗水果上，\n再用棍子串起来方便拿着吃。",
+      "stats": {
+        "spd": 2,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "苹果",
+        "葡萄",
+        "柳橙",
+        "蜜桃"
+      ]
+    },
+    {
+      "id": "FID_スムージー",
+      "name": "果昔",
+      "country": "4",
+      "description": "将各种水果混合在一起打成饮料。",
+      "stats": {
+        "spd": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "柳橙",
+        "蜜桃",
+        "葡萄"
+      ]
+    },
+    {
+      "id": "FID_リンゴのカンポット",
+      "name": "苹果糖渍饮料",
+      "country": "4",
+      "description": "以大量的水和砂糖熬煮苹果后，\n仅倒出汤汁品尝。\n也可冷却后饮用。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "苹果"
+      ]
+    },
+    {
+      "id": "FID_オレンジマーマレード",
+      "name": "柳橙酱",
+      "country": "4",
+      "description": "将柳橙连皮熬煮而成的果酱，\n常搭配苏打饼干等较清淡的食物享用。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "柳橙"
+      ]
+    },
+    {
+      "id": "FID_野菜スティック",
+      "name": "蔬菜棒",
+      "country": "4",
+      "description": "将各种蔬菜切成条状，\n搭配蛋黄酱等各种酱料食用。",
+      "stats": {
+        "res": 2
+      },
+      "ingredients": [
+        "卷心菜",
+        "薯类"
+      ]
+    },
+    {
+      "id": "FID_田舎パン",
+      "name": "乡村面包",
+      "country": "1",
+      "description": "仅使用裸麦面粉、盐、水制作的\n巨大椭圆形面包。",
+      "stats": {
+        "def": 2
+      },
+      "ingredients": [
+        "小麦粉"
+      ]
+    },
+    {
+      "id": "FID_クロワッサン",
+      "name": "牛角面包",
+      "country": "1",
+      "description": "把黄油夹在面团中反复对折，\n经烘焙后会呈现牛角的形状，\n是一款外观独具特色的面包。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1
+      },
+      "ingredients": [
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_羊肉の煮込み",
+      "name": "炖煮羊肉",
+      "country": "1",
+      "description": "在清炒羊肉中加入马铃薯、\n洋葱等配料炖煮而成。",
+      "stats": {
+        "str": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "羊肉",
+        "薯类",
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_野菜たっぷり煮込み",
+      "name": "炖煮满满蔬菜",
+      "country": "1",
+      "description": "大量添加多种蔬菜\n熬煮而成的蔬菜汤。",
+      "stats": {
+        "res": 3
+      },
+      "ingredients": [
+        "卷心菜",
+        "薯类",
+        "番茄",
+        "洋葱"
+      ]
+    },
+    {
+      "id": "FID_たらのディップ",
+      "name": "鳕鱼沾酱",
+      "country": "1",
+      "description": "在鳕鱼中加入用牛奶煮过的马铃薯，\n一同搅拌成泥状后制成沾酱。\n常搭配苏打饼干等较清淡的食物享用。",
+      "stats": {
+        "spd": 2,
+        "res": 1
+      },
+      "ingredients": [
+        "鳕鱼",
+        "乳品",
+        "薯类"
+      ]
+    },
+    {
+      "id": "FID_ホットクレープ",
+      "name": "热可丽饼",
+      "country": "1",
+      "description": "用果汁为可丽饼增添了香气的甜点。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "柳橙",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_ベリーとカスタードのタルトケーキ",
+      "name": "莓果卡士达塔蛋糕",
+      "country": "1",
+      "description": "将卡士达酱及黑莓果酱\n挤在挞皮上烘焙而成。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "莓果",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_桃のシャーベット",
+      "name": "蜜桃雪酪",
+      "country": "1",
+      "description": "用鲜榨蜜桃汁冻成的冰品。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "蜜桃"
+      ]
+    },
+    {
+      "id": "FID_リンゴのベニエ",
+      "name": "苹果贝涅饼",
+      "country": "1",
+      "description": "将苹果放入泡芙皮中再经油炸，\n最后撒上糖粉即可享用。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "苹果",
+        "小麦粉",
+        "乳品",
+        "蛋"
+      ]
+    },
+    {
+      "id": "FID_オレンジチョコ",
+      "name": "柳橙巧克力",
+      "country": "1",
+      "description": "将水煮过的柳橙以砂糖腌渍后，\n放入烤箱烘烤后放置冷却，\n最后点缀上巧克力即可享用。",
+      "stats": {
+        "spd": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "树果",
+        "乳品",
+        "柳橙"
+      ]
+    },
+    {
+      "id": "FID_チリサラダ",
+      "name": "辣酱沙拉",
+      "country": "",
+      "description": "将使用大量香辛料制成\n的辣酱淋在沙拉上食用。\n味道非常之辣。",
+      "stats": {
+        "spd": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "卷心菜",
+        "苹果",
+        "香料",
+        "乳品"
+      ]
+    },
+    {
+      "id": "FID_チリがけフルーツ棒",
+      "name": "辣酱水果棒",
+      "country": "",
+      "description": "将新鲜的水果切成条状，\n并撒上大量辣椒粉食用。\n味道非常之辣。",
+      "stats": {
+        "spd": 1,
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "苹果",
+        "香料",
+        "柳橙"
+      ]
+    },
+    {
+      "id": "FID_チリソースがけアイス",
+      "name": "辣酱冰淇淋",
+      "country": "",
+      "description": "淋上辣酱的冰淇淋。\n初尝仍是甜品，但吃到一半便会全身发烫。\n味道非常之辣。",
+      "stats": {
+        "mag": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "蜜桃",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_唐辛子ピクルス",
+      "name": "腌渍辣椒",
+      "country": "",
+      "description": "用醋腌渍的辣椒，\n味道非常之辣。",
+      "stats": {
+        "str": 1,
+        "def": 1,
+        "mag": 1
+      },
+      "ingredients": [
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_鶏入りトムヤムスープ",
+      "name": "酸辣鸡汤",
+      "country": "",
+      "description": "在鸡汤中加入香辛料后熬煮而成。\n香气极富层次感，且酸辣味强劲。\n味道非常之辣。",
+      "stats": {
+        "str": 1,
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "香草",
+        "鸡肉",
+        "乳品",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_唐辛子のチーズ煮込み",
+      "name": "炖煮辣椒起司",
+      "country": "",
+      "description": "将辣椒、起司以水炖煮后，\n再加入番茄、大蒜等材料继续熬煮而成。\n味道非常之辣。",
+      "stats": {
+        "spd": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "番茄",
+        "乳品",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_赤い麻婆豆腐",
+      "name": "红色麻婆豆腐",
+      "country": "",
+      "description": "将牛绞肉，豆腐和辣椒\n等香辛料一起拌炒而成。\n味道非常之辣。",
+      "stats": {
+        "str": 1,
+        "res": 1
+      },
+      "ingredients": [
+        "牛肉",
+        "豆子",
+        "香料"
+      ]
+    },
+    {
+      "id": "FID_豚キムチ炒め",
+      "name": "泡菜炒猪肉",
+      "country": "",
+      "description": "放入以辣椒等多种香辛料腌渍数日的蔬菜，\n和猪肉一起拌炒而成的料理。\n味道非常之辣。",
+      "stats": {
+        "str": 1,
+        "res": 2
+      },
+      "ingredients": [
+        "卷心菜",
+        "猪肉",
+        "香料",
+        "洋葱"
+      ]
+    }
+  ],
+  "chefs": [
+    {
+      "characterId": "PID_ヴァンドレ",
+      "characterName": "凡德雷",
+      "veryGoodDishes": [
+        "牛角面包"
+      ],
+      "goodDishes": [
+        "热可丽饼"
+      ],
+      "likedDishes": [
+        "脆皮猪五花",
+        "水果派",
+        "白酱肉丸",
+        "薄脆饼干",
+        "酸奶油粥",
+        "大树蛋糕",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "莓果酱奶冻",
+        "软糖",
+        "玫瑰面包",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "馅蜜",
+        "乡村面包",
+        "牛角面包",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "炖煮卷心菜羊肉",
+        "蒸盐渍羊腿",
+        "山羊起司",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "烟熏鳗鱼",
+        "酥炸鲤鱼",
+        "生火腿",
+        "海鲜料理",
+        "盐渍猪颈肉",
+        "血肠",
+        "生鱼片拼盘",
+        "炖煮羊肉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮肉丸豆子",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_クラン",
+      "characterName": "柯岚",
+      "veryGoodDishes": [
+        "炖煮羊肉"
+      ],
+      "goodDishes": [
+        "炖煮满满蔬菜"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "鲜鱼浓汤",
+        "腌泡鲑鱼",
+        "山羊起司",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "腌渍卷心菜",
+        "洋葱咸派",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "蔬菜冷汤",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "海鲜料理",
+        "炒蔬菜",
+        "糖醋番茄",
+        "道地披萨",
+        "番茄水煮鱼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "卷心菜树果沙拉",
+        "乡村面包",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "蔬菜棒",
+        "辣酱沙拉",
+        "腌渍辣椒",
+        "炖煮辣椒起司"
+      ],
+      "dislikedDishes": [
+        "水果派",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "外郎饼",
+        "馅蜜",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力"
+      ]
+    },
+    {
+      "characterId": "PID_フラン",
+      "characterName": "芙岚",
+      "veryGoodDishes": [
+        "柳橙巧克力"
+      ],
+      "goodDishes": [
+        "蜜桃雪酪"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "水果派",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "树果蜜饯",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "酥炸鲤鱼",
+        "苹果派",
+        "腌渍卷心菜",
+        "洋葱咸派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "炒蔬菜",
+        "糖醋番茄",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "番茄水煮鱼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "外郎饼",
+        "馅蜜",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "蒸盐渍羊腿",
+        "海鲜料理",
+        "炖饭",
+        "血肠",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_アルフレッド",
+      "characterName": "阿尔弗雷德",
+      "veryGoodDishes": [
+        "薯汤"
+      ],
+      "goodDishes": [
+        "白香肠"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "水果派",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "大树蛋糕",
+        "鱼丸",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "奶油可乐饼",
+        "醋渍鲱鱼卷",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "洋葱咸派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "酥炸沙丁鱼",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "生蛋拌饭",
+        "牛角面包",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "山羊起司",
+        "烟熏鳗鱼",
+        "腌渍卷心菜",
+        "酥炸鲤鱼",
+        "苹果起司吐司",
+        "炒蔬菜",
+        "糖醋番茄",
+        "玫瑰面包",
+        "血肠",
+        "苏打面包",
+        "生鱼片拼盘",
+        "乡村面包",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ブシュロン",
+      "characterName": "布修隆",
+      "veryGoodDishes": [
+        "夹心蛋包"
+      ],
+      "goodDishes": [
+        "豆子蔬菜清汤"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "鱼丸",
+        "烤马铃薯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "洋葱咸派",
+        "蜜桃蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炒蔬菜",
+        "糖醋番茄",
+        "道地披萨",
+        "番茄水煮鱼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "香煎培根苹果",
+        "莓果果冻",
+        "馅蜜",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "酸奶油粥",
+        "烟熏鳗鱼",
+        "酥炸鲤鱼",
+        "苹果起司吐司",
+        "血肠",
+        "苏打面包",
+        "生鱼片拼盘",
+        "生蛋拌饭",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_エーティエ",
+      "characterName": "艾媞耶",
+      "veryGoodDishes": [
+        "腌渍卷心菜"
+      ],
+      "goodDishes": [
+        "马铃薯松饼"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "水果派",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "鱼丸",
+        "山羊起司",
+        "燕麦",
+        "树果蜜饯",
+        "鸡肉番茄咖喱",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "腌渍卷心菜",
+        "马铃薯松饼",
+        "蒸团子",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "莓果酱奶冻",
+        "软糖",
+        "道地披萨",
+        "番茄水煮鱼",
+        "嫩牛肉卷",
+        "血肠",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "香煎培根苹果",
+        "莓果果冻",
+        "生鱼片拼盘",
+        "味噌汤",
+        "馅蜜",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱沙拉"
+      ],
+      "dislikedDishes": [
+        "奶油可乐饼",
+        "酥炸鲤鱼",
+        "厚切薯条",
+        "树果牛奶派",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "吉拿棒",
+        "米饭可乐饼",
+        "玫瑰面包",
+        "外郎饼",
+        "生蛋拌饭",
+        "乡村面包",
+        "牛角面包",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_セリーヌ",
+      "characterName": "锡莉奴",
+      "veryGoodDishes": [
+        "撕碎松饼"
+      ],
+      "goodDishes": [
+        "苹果派"
+      ],
+      "likedDishes": [
+        "水果派",
+        "鲜鱼浓汤",
+        "薄脆饼干",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "山羊起司",
+        "烤马铃薯",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "苹果派",
+        "蒸团子",
+        "洋葱咸派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "蔬菜冷汤",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "道地披萨",
+        "炖饭",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "炖烤锅",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "牛角面包",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力"
+      ],
+      "dislikedDishes": [
+        "鸡肉番茄咖喱",
+        "烟熏鳗鱼",
+        "酥炸鲤鱼",
+        "苹果起司吐司",
+        "厚切薯条",
+        "巨蛋面包",
+        "海鲜料理",
+        "玫瑰面包",
+        "血肠",
+        "三叶草沙拉",
+        "苏打面包",
+        "生鱼片拼盘",
+        "生蛋拌饭",
+        "乡村面包",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ルイ",
+      "characterName": "路易",
+      "veryGoodDishes": [
+        "糖浆炖莓果"
+      ],
+      "goodDishes": [
+        "厚片可丽饼披萨"
+      ],
+      "likedDishes": [
+        "水果派",
+        "薄脆饼干",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "蒸团子",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "玫瑰面包",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "馅蜜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "炖煮卷心菜羊肉",
+        "蒸盐渍羊腿",
+        "炖煮鳕鱼",
+        "山羊起司",
+        "炖煮肉馅羊肚",
+        "酥炸鲤鱼",
+        "苹果起司吐司",
+        "番茄水煮鱼",
+        "血肠",
+        "香煎培根苹果",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "辣酱水果棒",
+        "辣酱冰淇淋"
+      ]
+    },
+    {
+      "characterId": "PID_クロエ",
+      "characterName": "克萝艾",
+      "veryGoodDishes": [
+        "厚切薯条"
+      ],
+      "goodDishes": [
+        "苹果起司吐司"
+      ],
+      "likedDishes": [
+        "酸奶油粥",
+        "鱼丸",
+        "山羊起司",
+        "炖煮肉馅羊肚",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "苹果起司吐司",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "串烧肉",
+        "海鲜炖饭",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炒蔬菜",
+        "糖醋番茄",
+        "吉拿棒",
+        "道地披萨",
+        "炖饭",
+        "番茄水煮鱼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "三叶草沙拉",
+        "香煎培根苹果",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "生蛋拌饭",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "大树蛋糕",
+        "洋葱汤",
+        "薯汤",
+        "马铃薯松饼",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "玫瑰面包",
+        "苏打面包",
+        "乡村面包"
+      ]
+    },
+    {
+      "characterId": "PID_ディアマンド",
+      "characterName": "帝亚曼德",
+      "veryGoodDishes": [
+        "炖煮卷心菜羊肉"
+      ],
+      "goodDishes": [
+        "葡萄酒炖牛肉"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "白酱肉丸",
+        "烤马铃薯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "包馅烤派",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "生火腿",
+        "串烧肉",
+        "炖煮肉丸豆子",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "香煎培根苹果",
+        "味噌汤",
+        "炖煮羊肉"
+      ],
+      "dislikedDishes": [
+        "水果派",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "树果牛奶派",
+        "树果米布丁",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "外郎饼",
+        "馅蜜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒"
+      ]
+    },
+    {
+      "characterId": "PID_アンバー",
+      "characterName": "安巴",
+      "veryGoodDishes": [
+        "山羊起司"
+      ],
+      "goodDishes": [
+        "白酱肉丸"
+      ],
+      "likedDishes": [
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "薄脆饼干",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "大树蛋糕",
+        "山羊起司",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "奶油可乐饼",
+        "马铃薯松饼",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果米布丁",
+        "巨蛋面包",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "软糖",
+        "炖饭",
+        "米饭可乐饼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "苏打面包",
+        "味噌汤",
+        "牛角面包",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "蒸盐渍羊腿",
+        "腌泡鲑鱼",
+        "炖煮肉馅羊肚",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "酥炸鲤鱼",
+        "海鲜料理",
+        "番茄水煮鱼",
+        "血肠",
+        "三叶草沙拉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ジェーデ",
+      "characterName": "洁德",
+      "veryGoodDishes": [
+        "可丽饼松饼"
+      ],
+      "goodDishes": [
+        "树果蜜饯"
+      ],
+      "likedDishes": [
+        "薄脆饼干",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "大树蛋糕",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "包馅烤派",
+        "薯汤",
+        "奶油可乐饼",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "树果焦糖蛋糕",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "巨蛋面包",
+        "提拉米苏",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "玫瑰面包",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "弹牙松饼",
+        "外郎饼",
+        "乡村面包",
+        "牛角面包",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "水果派",
+        "白酱肉丸",
+        "苹果起司吐司",
+        "莓果酱奶冻",
+        "香煎培根苹果",
+        "莓果果冻",
+        "馅蜜",
+        "蜜桃雪酪",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒"
+      ]
+    },
+    {
+      "characterId": "PID_スタルーク",
+      "characterName": "史塔卢克",
+      "veryGoodDishes": [
+        "炖煮鳕鱼"
+      ],
+      "goodDishes": [
+        "腌泡洋葱鲱鱼"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "鱼丸",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炒蔬菜",
+        "糖醋番茄",
+        "番茄水煮鱼",
+        "炖烤锅",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "生鱼片拼盘",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "白酱肉丸",
+        "可丽饼松饼",
+        "山羊起司",
+        "燕麦",
+        "树果蜜饯",
+        "鸡肉番茄咖喱",
+        "奶酥蛋糕",
+        "奶油可乐饼",
+        "蒸团子",
+        "蜜桃蛋糕",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "炖饭",
+        "米饭可乐饼",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "莓果卡士达塔蛋糕",
+        "柳橙巧克力",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ラピス",
+      "characterName": "菈琵思",
+      "veryGoodDishes": [
+        "鸡肉番茄咖喱"
+      ],
+      "goodDishes": [
+        "烤马铃薯"
+      ],
+      "likedDishes": [
+        "水果派",
+        "腌泡鲑鱼",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "山羊起司",
+        "烤马铃薯",
+        "树果蜜饯",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "酥炸鲤鱼",
+        "苹果派",
+        "马铃薯松饼",
+        "苹果起司吐司",
+        "树果焦糖蛋糕",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "海鲜炖饭",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "焦糖烤布蕾",
+        "软糖",
+        "道地披萨",
+        "番茄水煮鱼",
+        "盐渍猪颈肉",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "外郎饼",
+        "馅蜜",
+        "生蛋拌饭",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_シトリニカ",
+      "characterName": "希特丽妮卡",
+      "veryGoodDishes": [
+        "果酱蛋糕"
+      ],
+      "goodDishes": [
+        "鱼丸"
+      ],
+      "likedDishes": [
+        "水果派",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "鱼丸",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "苹果派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "海鲜炖饭",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "番茄水煮鱼",
+        "炖烤锅",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "苏打面包",
+        "生鱼片拼盘",
+        "外郎饼",
+        "馅蜜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "葡萄酒炖牛肉",
+        "白酱肉丸",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "包馅烤派",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "生火腿",
+        "炖煮肉丸豆子",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_アイビー",
+      "characterName": "艾比",
+      "veryGoodDishes": [
+        "苹果奶油蛋糕"
+      ],
+      "goodDishes": [
+        "香煎培根苹果"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "白酱肉丸",
+        "酸奶油粥",
+        "果酱蛋糕",
+        "烤马铃薯",
+        "树果蜜饯",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "酥炸鲤鱼",
+        "苹果派",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "莓果酱奶冻",
+        "炒蔬菜",
+        "糖醋番茄",
+        "软糖",
+        "道地披萨",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "馅蜜",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "腌泡洋葱鲱鱼",
+        "醋渍鲱鱼卷",
+        "腌渍卷心菜",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ゼルコバ",
+      "characterName": "杰尔科巴",
+      "veryGoodDishes": [
+        "马铃薯肉包子"
+      ],
+      "goodDishes": [
+        "炖煮香草马铃薯泥"
+      ],
+      "likedDishes": [
+        "薄脆饼干",
+        "烤马铃薯",
+        "包馅烤派",
+        "薯汤",
+        "马铃薯松饼",
+        "蒸团子",
+        "甜甜圈式炸面包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "吉拿棒",
+        "道地披萨",
+        "玫瑰面包",
+        "血肠",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "弹牙松饼",
+        "苏打面包",
+        "乡村面包",
+        "牛角面包",
+        "鳕鱼沾酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "炖煮卷心菜羊肉",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "炖煮盐渍肉",
+        "炖煮肉丸豆子",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "酸辣鸡汤",
+        "炖煮辣椒起司"
+      ]
+    },
+    {
+      "characterId": "PID_カゲツ",
+      "characterName": "花月",
+      "veryGoodDishes": [
+        "生蛋拌饭"
+      ],
+      "goodDishes": [
+        "馅蜜"
+      ],
+      "likedDishes": [
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "腌泡鲑鱼",
+        "鱼丸",
+        "腌泡洋葱鲱鱼",
+        "豆子蔬菜清汤",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "树果米布丁",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炖饭",
+        "米饭可乐饼",
+        "番茄水煮鱼",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "外馅三明治",
+        "生鱼片拼盘",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "生蛋拌饭",
+        "鳕鱼沾酱"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "酸奶油粥",
+        "燕麦",
+        "玫瑰面包",
+        "蔬菜棒",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_オルテンシア",
+      "characterName": "奥尔坦希亚",
+      "veryGoodDishes": [
+        "莓果果冻"
+      ],
+      "goodDishes": [
+        "果酱饼干"
+      ],
+      "likedDishes": [
+        "水果派",
+        "白酱肉丸",
+        "果酱蛋糕",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "馅蜜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "葡萄酒炖牛肉",
+        "腌泡鲑鱼",
+        "烤马铃薯",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "洋葱咸派",
+        "厚片可丽饼披萨",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "海鲜料理",
+        "炒蔬菜",
+        "糖醋番茄",
+        "道地披萨",
+        "番茄水煮鱼",
+        "盐渍猪颈肉",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "卷心菜树果沙拉",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "蔬菜棒",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ロサード",
+      "characterName": "罗萨德",
+      "veryGoodDishes": [
+        "三明治蛋糕"
+      ],
+      "goodDishes": [
+        "豌豆泥"
+      ],
+      "likedDishes": [
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "果酱蛋糕",
+        "鱼丸",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "奶酥蛋糕",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "苹果派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "树果牛奶派",
+        "树果米布丁",
+        "生火腿",
+        "串烧肉",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "酥炸沙丁鱼",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "嫩牛肉卷",
+        "血肠",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "生鱼片拼盘",
+        "馅蜜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "烤马铃薯",
+        "炖煮肉馅羊肚",
+        "包馅烤派",
+        "洋葱汤",
+        "肉馅饺子",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "厚片可丽饼披萨",
+        "海鲜炖饭",
+        "炒蔬菜",
+        "糖醋番茄",
+        "道地披萨",
+        "盐渍猪颈肉",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "三叶草沙拉",
+        "卷心菜树果沙拉",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "蔬菜棒",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ゴルドマリー",
+      "characterName": "戈尔德玛莉",
+      "veryGoodDishes": [
+        "烤鲑鱼"
+      ],
+      "goodDishes": [
+        "莓果果冻"
+      ],
+      "likedDishes": [
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "果酱蛋糕",
+        "山羊起司",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "鸡肉番茄咖喱",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "薯汤",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "苹果派",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "炖饭",
+        "嫩牛肉卷",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "馅蜜",
+        "牛角面包",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "酥炸鲤鱼",
+        "海鲜料理",
+        "玫瑰面包",
+        "血肠",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ミスティラ",
+      "characterName": "蜜丝提拉",
+      "veryGoodDishes": [
+        "蔬菜冷汤"
+      ],
+      "goodDishes": [
+        "盐渍猪颈肉"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "白酱肉丸",
+        "果酱蛋糕",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "包馅烤派",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "苹果派",
+        "洋葱咸派",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "炖煮肉丸豆子",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "苹果奶油蛋糕",
+        "香煎培根苹果",
+        "莓果果冻",
+        "馅蜜",
+        "炖煮羊肉",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "可丽饼松饼",
+        "巨蛋面包",
+        "提拉米苏",
+        "吉拿棒",
+        "玫瑰面包",
+        "肉桂卷",
+        "外馅三明治",
+        "弹牙松饼",
+        "乡村面包",
+        "牛角面包",
+        "辣酱沙拉",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司"
+      ]
+    },
+    {
+      "characterId": "PID_メリン",
+      "characterName": "玫琳",
+      "veryGoodDishes": [
+        "巨蛋面包"
+      ],
+      "goodDishes": [
+        "生火腿"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "酸奶油粥",
+        "果酱蛋糕",
+        "山羊起司",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "苹果派",
+        "蒸团子",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "生火腿",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "血肠",
+        "马铃薯肉包子",
+        "豌豆泥",
+        "三明治蛋糕",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "外郎饼",
+        "馅蜜",
+        "乡村面包",
+        "牛角面包",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力"
+      ],
+      "dislikedDishes": [
+        "海鲜料理",
+        "糖醋番茄",
+        "番茄水煮鱼",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司"
+      ]
+    },
+    {
+      "characterId": "PID_パネトネ",
+      "characterName": "帕涅托涅",
+      "veryGoodDishes": [
+        "炖煮肉丸豆子"
+      ],
+      "goodDishes": [
+        "炖饭"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "蒸盐渍羊腿",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "洋葱汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "苹果起司吐司",
+        "撕碎松饼",
+        "厚切薯条",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "炒蔬菜",
+        "糖醋番茄",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "道地披萨",
+        "炖饭",
+        "玫瑰面包",
+        "番茄水煮鱼",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "炖煮香草马铃薯泥",
+        "三叶草沙拉",
+        "苏打面包",
+        "生鱼片拼盘",
+        "外郎饼",
+        "生蛋拌饭",
+        "炖煮羊肉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "脆皮猪五花",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "薄脆饼干",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "鱼丸",
+        "山羊起司",
+        "燕麦",
+        "水煮蛋炸肉丸",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "奶油可乐饼",
+        "苹果派",
+        "腌渍卷心菜",
+        "马铃薯松饼",
+        "蒸团子",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "酥炸沙丁鱼",
+        "软糖",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "香煎培根苹果",
+        "味噌汤",
+        "牛角面包",
+        "炖煮满满蔬菜",
+        "热可丽饼",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ]
+    },
+    {
+      "characterId": "PID_フォガート",
+      "characterName": "佛贾特",
+      "veryGoodDishes": [
+        "酥炸沙丁鱼"
+      ],
+      "goodDishes": [
+        "炒蔬菜"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "大树蛋糕",
+        "鱼丸",
+        "山羊起司",
+        "燕麦",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "洋葱汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炒蔬菜",
+        "糖醋番茄",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "番茄水煮鱼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "生鱼片拼盘",
+        "生蛋拌饭",
+        "牛角面包",
+        "炖煮满满蔬菜",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "烤马铃薯",
+        "包馅烤派",
+        "薯汤",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "味噌汤",
+        "馅蜜",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒"
+      ]
+    },
+    {
+      "characterId": "PID_パンドロ",
+      "characterName": "庞德罗",
+      "veryGoodDishes": [
+        "焦糖烤布蕾"
+      ],
+      "goodDishes": [
+        "树果米布丁"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "鱼丸",
+        "山羊起司",
+        "燕麦",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "苹果派",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "串烧肉",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "焦糖烤布蕾",
+        "道地披萨",
+        "炖饭",
+        "米饭可乐饼",
+        "玫瑰面包",
+        "番茄水煮鱼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "生鱼片拼盘",
+        "馅蜜",
+        "生蛋拌饭",
+        "牛角面包",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "烤马铃薯",
+        "包馅烤派",
+        "薯汤",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "卷心菜树果沙拉",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "辣酱沙拉",
+        "腌渍辣椒"
+      ]
+    },
+    {
+      "characterId": "PID_ボネ",
+      "characterName": "波聂",
+      "veryGoodDishes": [
+        "道地披萨"
+      ],
+      "goodDishes": [
+        "海鲜炖饭"
+      ],
+      "likedDishes": [
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "炖煮肉馅羊肚",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "酥炸鲤鱼",
+        "海鲜炖饭",
+        "道地披萨",
+        "盐渍猪颈肉",
+        "炖煮香草马铃薯泥",
+        "三叶草沙拉",
+        "酸辣鸡汤"
+      ],
+      "dislikedDishes": []
+    },
+    {
+      "characterId": "PID_アンナ",
+      "characterName": "安娜",
+      "veryGoodDishes": [
+        "水果糖葫芦"
+      ],
+      "goodDishes": [
+        "果昔"
+      ],
+      "likedDishes": [
+        "水果派",
+        "葡萄酒炖牛肉",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "燕麦",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "提拉米苏",
+        "软糖",
+        "道地披萨",
+        "炖饭",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "果酱饼干",
+        "肉桂卷",
+        "外馅三明治",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "馅蜜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "蜜桃雪酪",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "腌泡洋葱鲱鱼",
+        "薯汤",
+        "醋渍鲱鱼卷",
+        "马铃薯松饼",
+        "厚切薯条",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "生蛋拌饭",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ジャン",
+      "characterName": "贾恩",
+      "veryGoodDishes": [
+        "酥炸鲤鱼"
+      ],
+      "goodDishes": [
+        "蜜桃蛋糕"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "葡萄酒炖牛肉",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "燕麦",
+        "树果蜜饯",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "腌渍卷心菜",
+        "蒸团子",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "糖浆炖莓果",
+        "甜甜圈式炸面包",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "海鲜炖饭",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "苏打面包",
+        "牛角面包",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力"
+      ],
+      "dislikedDishes": [
+        "腌泡洋葱鲱鱼",
+        "香煎培根苹果",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ユナカ",
+      "characterName": "尤娜卡",
+      "veryGoodDishes": [
+        "水煮蛋炸肉丸"
+      ],
+      "goodDishes": [
+        "炖煮卷心菜羊肉"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "薄脆饼干",
+        "酸奶油粥",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "炖煮肉馅羊肚",
+        "包馅烤派",
+        "薯汤",
+        "奶油可乐饼",
+        "马铃薯松饼",
+        "蒸团子",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "甜甜圈式炸面包",
+        "厚切薯条",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "炖饭",
+        "米饭可乐饼",
+        "玫瑰面包",
+        "嫩牛肉卷",
+        "炖烤锅",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "卷心菜树果沙拉",
+        "外馅三明治",
+        "弹牙松饼",
+        "苏打面包",
+        "外郎饼",
+        "生蛋拌饭",
+        "乡村面包",
+        "牛角面包",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "柳橙巧克力"
+      ],
+      "dislikedDishes": [
+        "鸡肉番茄咖喱",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "夹心蛋包",
+        "生火腿",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "糖醋番茄",
+        "番茄水煮鱼",
+        "盐渍猪颈肉",
+        "血肠",
+        "香煎培根苹果",
+        "莓果果冻"
+      ]
+    },
+    {
+      "characterId": "PID_セアダス",
+      "characterName": "赛安达斯",
+      "veryGoodDishes": [
+        "莓果酱奶冻"
+      ],
+      "goodDishes": [
+        "海鲜料理"
+      ],
+      "likedDishes": [
+        "脆皮猪五花",
+        "水果派",
+        "腌泡鲑鱼",
+        "薄脆饼干",
+        "酸奶油粥",
+        "山羊起司",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "酥炸鲤鱼",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "海鲜炖饭",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "炖煮香草马铃薯泥",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "外郎饼",
+        "牛角面包",
+        "热可丽饼",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "腌泡洋葱鲱鱼",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "醋渍鲱鱼卷",
+        "洋葱咸派",
+        "炖煮肉丸豆子",
+        "糖醋番茄",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "味噌汤",
+        "馅蜜",
+        "炖煮羊肉",
+        "辣酱沙拉"
+      ]
+    },
+    {
+      "characterId": "PID_リンデン",
+      "characterName": "霖丹",
+      "veryGoodDishes": [
+        "三叶草沙拉"
+      ],
+      "goodDishes": [
+        "生鱼片拼盘"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "水果派",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "燕麦",
+        "烤马铃薯",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "苹果派",
+        "洋葱咸派",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "海鲜炖饭",
+        "炖烤锅",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "果酱饼干",
+        "卷心菜树果沙拉",
+        "弹牙松饼",
+        "苏打面包",
+        "乡村面包",
+        "牛角面包",
+        "炖煮满满蔬菜",
+        "鳕鱼沾酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "树果蜜饯",
+        "奶油可乐饼",
+        "酥炸鲤鱼",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "吉拿棒",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_ザフィーア",
+      "characterName": "札菲亚",
+      "veryGoodDishes": [
+        "炖煮鳕鱼"
+      ],
+      "goodDishes": [
+        "腌泡鲑鱼"
+      ],
+      "likedDishes": [
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "腌泡鲑鱼",
+        "鱼丸",
+        "燕麦",
+        "腌泡洋葱鲱鱼",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "海鲜炖饭",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "番茄水煮鱼",
+        "炖烤锅",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "外馅三明治",
+        "生鱼片拼盘",
+        "鳕鱼沾酱"
+      ],
+      "dislikedDishes": [
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "苹果派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "撕碎松饼",
+        "树果牛奶派",
+        "树果米布丁",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "苏打面包",
+        "外郎饼",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱水果棒",
+        "辣酱冰淇淋"
+      ]
+    },
+    {
+      "characterId": "PID_ヴェイル",
+      "characterName": "贝珥",
+      "veryGoodDishes": [
+        "辣酱沙拉"
+      ],
+      "goodDishes": [
+        "辣酱水果棒"
+      ],
+      "likedDishes": [
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "厚切薯条",
+        "串烧肉",
+        "海鲜料理",
+        "炒蔬菜",
+        "番茄水煮鱼",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "腌泡鲑鱼",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "山羊起司",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "炖煮肉馅羊肚",
+        "奶酥蛋糕",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "苹果派",
+        "腌渍卷心菜",
+        "蒸团子",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "撕碎松饼",
+        "夹心蛋包",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "米饭可乐饼",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "炖煮香草马铃薯泥",
+        "三叶草沙拉",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果果冻",
+        "苏打面包",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "牛角面包",
+        "炖煮羊肉",
+        "鳕鱼沾酱",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ]
+    },
+    {
+      "characterId": "PID_モーヴ",
+      "characterName": "莫布",
+      "veryGoodDishes": [
+        "酸辣鸡汤"
+      ],
+      "goodDishes": [
+        "泡菜炒猪肉"
+      ],
+      "likedDishes": [
+        "蒸盐渍羊腿",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "包馅烤派",
+        "炖煮盐渍肉",
+        "苹果派",
+        "腌渍卷心菜",
+        "厚切薯条",
+        "树果牛奶派",
+        "串烧肉",
+        "海鲜料理",
+        "酥炸沙丁鱼",
+        "炒蔬菜",
+        "糖醋番茄",
+        "炖饭",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "辣酱沙拉",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "腌泡鲑鱼",
+        "鱼丸",
+        "燕麦",
+        "腌泡洋葱鲱鱼",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "酥炸鲤鱼",
+        "炖烤锅",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "鲑鱼薯类焗烤",
+        "外馅三明治",
+        "生鱼片拼盘",
+        "鳕鱼沾酱"
+      ]
+    },
+    {
+      "characterId": "PID_エル",
+      "characterName": "爱尔",
+      "veryGoodDishes": [
+        "炖煮盐渍肉"
+      ],
+      "goodDishes": [
+        "海鲜料理"
+      ],
+      "likedDishes": [
+        "蒸盐渍羊腿",
+        "腌泡鲑鱼",
+        "鱼丸",
+        "山羊起司",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "炖煮盐渍肉",
+        "醋渍鲱鱼卷",
+        "腌渍卷心菜",
+        "厚切薯条",
+        "生火腿",
+        "串烧肉",
+        "海鲜料理",
+        "糖醋番茄",
+        "盐渍猪颈肉",
+        "血肠",
+        "香煎培根苹果",
+        "炖煮羊肉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "薄脆饼干",
+        "酸奶油粥",
+        "大树蛋糕",
+        "燕麦",
+        "烤马铃薯",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "洋葱咸派",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "软糖",
+        "豌豆泥",
+        "三叶草沙拉",
+        "卷心菜树果沙拉",
+        "苏打面包",
+        "生鱼片拼盘",
+        "味噌汤",
+        "生蛋拌饭",
+        "乡村面包",
+        "FID_タラのディップ",
+        "果昔"
+      ]
+    },
+    {
+      "characterId": "PID_ラファール",
+      "characterName": "拉法尔",
+      "veryGoodDishes": [
+        "树果蜜饯"
+      ],
+      "goodDishes": [
+        "苹果糖渍饮料"
+      ],
+      "likedDishes": [
+        "水果派",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "烤马铃薯",
+        "树果蜜饯",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "FID_ベリーの赤ワイン煮",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "树果米布丁",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "外郎饼",
+        "馅蜜",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "FID_タラのディップ",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "FID_モモのシャーベット",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱"
+      ],
+      "dislikedDishes": [
+        "鸡肉番茄咖喱",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "炖煮盐渍肉",
+        "洋葱咸派",
+        "蔬菜冷汤",
+        "生火腿",
+        "海鲜料理",
+        "盐渍猪颈肉",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_セレスティア",
+      "characterName": "赛勒斯提雅",
+      "veryGoodDishes": [
+        "苹果贝涅饼"
+      ],
+      "goodDishes": [
+        "莓果果冻"
+      ],
+      "likedDishes": [
+        "水果派",
+        "薄脆饼干",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "薯汤",
+        "苹果派",
+        "腌渍卷心菜",
+        "马铃薯松饼",
+        "洋葱咸派",
+        "FID_ベリーの赤ワイン煮",
+        "厚切薯条",
+        "蔬菜冷汤",
+        "海鲜炖饭",
+        "炒蔬菜",
+        "糖醋番茄",
+        "吉拿棒",
+        "软糖",
+        "玫瑰面包",
+        "豌豆泥",
+        "三叶草沙拉",
+        "卷心菜树果沙拉",
+        "FID_オープンサンド",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "乡村面包",
+        "炖煮满满蔬菜",
+        "FID_モモのシャーベット",
+        "水果糖葫芦",
+        "果昔",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "葡萄酒炖牛肉",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "酸奶油粥",
+        "山羊起司",
+        "燕麦",
+        "烤马铃薯",
+        "水煮蛋炸肉丸",
+        "鸡肉番茄咖喱",
+        "炖煮肉馅羊肚",
+        "包馅烤派",
+        "肉馅饺子",
+        "白香肠",
+        "炖煮盐渍肉",
+        "奶油可乐饼",
+        "蒸团子",
+        "苹果起司吐司",
+        "生火腿",
+        "串烧肉",
+        "炖煮肉丸豆子",
+        "道地披萨",
+        "炖饭",
+        "米饭可乐饼",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "马铃薯肉包子",
+        "鲑鱼薯类焗烤",
+        "培根鱼肉面包",
+        "炖煮羊肉",
+        "FID_タラのディップ",
+        "莓果卡士达塔蛋糕",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_グレゴリー",
+      "characterName": "孤雷葛里",
+      "veryGoodDishes": [
+        "弹牙松饼"
+      ],
+      "goodDishes": [
+        "三明治蛋糕"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "水果派",
+        "葡萄酒炖牛肉",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "白酱肉丸",
+        "薄脆饼干",
+        "酸奶油粥",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "大树蛋糕",
+        "鱼丸",
+        "燕麦",
+        "烤马铃薯",
+        "树果蜜饯",
+        "水煮蛋炸肉丸",
+        "奶酥蛋糕",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "奶油可乐饼",
+        "烟熏鳗鱼",
+        "苹果派",
+        "马铃薯松饼",
+        "蒸团子",
+        "洋葱咸派",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "树果焦糖蛋糕",
+        "FID_ベリーの赤ワイン煮",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "夹心蛋包",
+        "厚片可丽饼披萨",
+        "树果牛奶派",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "炖煮肉丸豆子",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "炒蔬菜",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "道地披萨",
+        "炖饭",
+        "米饭可乐饼",
+        "玫瑰面包",
+        "马铃薯肉包子",
+        "炖烤锅",
+        "豌豆泥",
+        "三明治蛋糕",
+        "烤鲑鱼",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "培根鱼肉面包",
+        "果酱饼干",
+        "肉桂卷",
+        "卷心菜树果沙拉",
+        "FID_オープンサンド",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "香煎培根苹果",
+        "莓果果冻",
+        "苏打面包",
+        "生鱼片拼盘",
+        "味噌汤",
+        "外郎饼",
+        "馅蜜",
+        "生蛋拌饭",
+        "乡村面包",
+        "牛角面包",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "FID_タラのディップ",
+        "热可丽饼",
+        "莓果卡士达塔蛋糕",
+        "FID_モモのシャーベット",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "果昔",
+        "苹果糖渍饮料",
+        "蔬菜棒"
+      ],
+      "dislikedDishes": [
+        "炖煮肉馅羊肚",
+        "血肠",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ]
+    },
+    {
+      "characterId": "PID_マデリーン",
+      "characterName": "玛德琳",
+      "veryGoodDishes": [
+        "烟熏鳗鱼"
+      ],
+      "goodDishes": [
+        "炖煮鳕鱼"
+      ],
+      "likedDishes": [
+        "炖煮卷心菜羊肉",
+        "脆皮猪五花",
+        "蒸盐渍羊腿",
+        "炖煮鳕鱼",
+        "鲜鱼浓汤",
+        "腌泡鲑鱼",
+        "薄脆饼干",
+        "酸奶油粥",
+        "鱼丸",
+        "山羊起司",
+        "燕麦",
+        "炖煮肉馅羊肚",
+        "腌泡洋葱鲱鱼",
+        "包馅烤派",
+        "洋葱汤",
+        "豆子蔬菜清汤",
+        "肉馅饺子",
+        "薯汤",
+        "白香肠",
+        "炖煮盐渍肉",
+        "烟熏鳗鱼",
+        "醋渍鲱鱼卷",
+        "腌渍卷心菜",
+        "洋葱咸派",
+        "夹心蛋包",
+        "树果米布丁",
+        "巨蛋面包",
+        "蔬菜冷汤",
+        "生火腿",
+        "炖煮肉丸豆子",
+        "海鲜料理",
+        "FID_イワシの唐揚げ",
+        "炒蔬菜",
+        "糖醋番茄",
+        "道地披萨",
+        "炖饭",
+        "嫩牛肉卷",
+        "盐渍猪颈肉",
+        "血肠",
+        "炖烤锅",
+        "豌豆泥",
+        "炖煮香草马铃薯泥",
+        "鲑鱼薯类焗烤",
+        "三叶草沙拉",
+        "培根鱼肉面包",
+        "卷心菜树果沙拉",
+        "苏打面包",
+        "生鱼片拼盘",
+        "味噌汤",
+        "生蛋拌饭",
+        "乡村面包",
+        "炖煮羊肉",
+        "炖煮满满蔬菜",
+        "FID_タラのディップ",
+        "蔬菜棒",
+        "酸辣鸡汤",
+        "炖煮辣椒起司",
+        "红色麻婆豆腐",
+        "泡菜炒猪肉"
+      ],
+      "dislikedDishes": [
+        "水果派",
+        "可丽饼松饼",
+        "果酱蛋糕",
+        "蒸团子",
+        "苹果起司吐司",
+        "蜜桃蛋糕",
+        "甜甜圈式炸面包",
+        "撕碎松饼",
+        "厚片可丽饼披萨",
+        "厚切薯条",
+        "树果牛奶派",
+        "提拉米苏",
+        "莓果酱奶冻",
+        "焦糖烤布蕾",
+        "吉拿棒",
+        "软糖",
+        "果酱饼干",
+        "肉桂卷",
+        "苹果奶油蛋糕",
+        "弹牙松饼",
+        "莓果卡士达塔蛋糕",
+        "FID_モモのシャーベット",
+        "苹果贝涅饼",
+        "柳橙巧克力",
+        "水果糖葫芦",
+        "苹果糖渍饮料",
+        "柳橙酱",
+        "辣酱沙拉",
+        "辣酱水果棒",
+        "辣酱冰淇淋",
+        "腌渍辣椒"
+      ]
+    }
+  ],
+  "animals": [
+    {
+      "id": "EleosGoat",
+      "name": "艾雷欧斯绵羊",
+      "dropItem": "乳品",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的绵羊，\n特征是身上毛茸茸的羊毛。"
+    },
+    {
+      "id": "WhitePyonRabbit",
+      "name": "白跳兔",
+      "dropItem": "莓果",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的白兔，\n顶着长耳以跳跃的方式移动。\n也有其他颜色的品种。"
+    },
+    {
+      "id": "PyonRabbit",
+      "name": "跳兔",
+      "dropItem": "莓果",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的兔子，\n顶着长耳以跳跃的方式移动。\n也有白色的品种。"
+    },
+    {
+      "id": "EastCat",
+      "name": "东方猫",
+      "dropItem": "鲑鱼",
+      "rare": false,
+      "description": "据说其祖先源自大陆的东方。\n于各处落地生根，发展出各自的生态体系。\n依栖息的国家不同，有着各种外观及名称。"
+    },
+    {
+      "id": "WestCat",
+      "name": "西方猫",
+      "dropItem": "沙丁鱼",
+      "rare": false,
+      "description": "据说其祖先源自大陆的西方。\n于各处落地生根，发展出各自的生态体系。\n依栖息的国家不同，有着各种外观及名称。"
+    },
+    {
+      "id": "SouthCat",
+      "name": "南方猫",
+      "dropItem": "鲑鱼",
+      "rare": false,
+      "description": "据说其祖先源自大陆的南方。\n于各处落地生根，发展出各自的生态体系。\n依栖息的国家不同，有着各种外观及名称。"
+    },
+    {
+      "id": "NorthCat",
+      "name": "北方猫",
+      "dropItem": "鳕鱼",
+      "rare": false,
+      "description": "据说其祖先源自大陆的北方。\n于各处落地生根，发展出各自的生态体系。\n依栖息的国家不同，有着各种外观及名称。"
+    },
+    {
+      "id": "FileneCat",
+      "name": "费列聂猫",
+      "dropItem": "鲤鱼",
+      "rare": false,
+      "description": "一种栖息于费列聂的猫。\n依栖息的国家不同，有着各种外观及名称。\n特征是黑白两色的毛皮。"
+    },
+    {
+      "id": "BrodiaCat",
+      "name": "布罗帝亚猫",
+      "dropItem": "鲱鱼",
+      "rare": false,
+      "description": "一种栖息于布罗帝亚的猫。\n依栖息的国家不同，有着各种外观及名称。\n特征是黑褐混色的毛皮。"
+    },
+    {
+      "id": "IrcionCat",
+      "name": "伊尔席翁猫",
+      "dropItem": "鳕鱼",
+      "rare": false,
+      "description": "一种栖息于伊尔席翁的猫。\n依栖息的国家不同，有着各种外观及名称。\n特征是只有脚、脸、耳朵或尾巴是黑色的。"
+    },
+    {
+      "id": "SolumCat",
+      "name": "索尔姆猫",
+      "dropItem": "鳗鱼",
+      "rare": false,
+      "description": "一种栖息于索尔姆的猫。\n依栖息的国家不同，有着各种外观及名称。\n特征是如豹纹般的毛色。"
+    },
+    {
+      "id": "KarisonCoco",
+      "name": "卡利颂咕咕",
+      "dropItem": "蛋",
+      "rare": false,
+      "description": "咕咕的一种，主要栖息于费列聂。\n浑圆的体型并不影响其飞行能力，\n因此也会被用来传递书信。"
+    },
+    {
+      "id": "AuraEagle",
+      "name": "亚欧拉鹰",
+      "dropItem": "IID_牛肉/豚肉/鶏肉/羊肉",
+      "rare": false,
+      "description": "老鹰的一种，主要栖息于布罗帝亚。\n善于利用山谷中的上升气流滑翔。\n由于不需要挥动翅膀，所以能长时间飞行。"
+    },
+    {
+      "id": "IrisOwl",
+      "name": "艾利斯猫头鹰",
+      "dropItem": "IID_ベリー/トマト",
+      "rare": false,
+      "description": "猫头鹰的一种，主要栖息于伊尔席翁。\n浑身覆盖着利于保暖的大片羽毛，\n即使在寒冬中也能高速飞行。"
+    },
+    {
+      "id": "PannaCamel",
+      "name": "潘纳峰骆驼",
+      "dropItem": "IID_小麦/米/豆/スパイス",
+      "rare": false,
+      "description": "骆驼的一种，主要栖息于索尔姆。\n在索尔姆几乎家家都有一匹。\n可以载人并搬运大量的货物。"
+    },
+    {
+      "id": "EleosPigeon",
+      "name": "艾雷欧斯鸽",
+      "dropItem": "树果",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的杂食性野鸟。\n有时会成群出现在空中，其景象令人赞叹。\n是一种很常见的鸟类。"
+    },
+    {
+      "id": "EleosSeagull",
+      "name": "艾雷欧斯海鸥",
+      "dropItem": "树果",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆沿海地区的野鸟。\n喜欢吃鱼，常会抢走钓客手中的鱼。"
+    },
+    {
+      "id": "EleosDog",
+      "name": "艾雷欧斯犬",
+      "dropItem": "IID_てつの晶石/はがねの晶石/ぎんの晶石",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的犬类。\n很亲近人，容易被驯服。\n是一种聪明的动物，常被饲养于室内。"
+    },
+    {
+      "id": "EleosBlackDog",
+      "name": "艾雷欧斯黑犬",
+      "dropItem": "IID_てつの晶石/はがねの晶石/ぎんの晶石",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的犬类。\n很亲近人，容易被驯服。\n特征是有一身黑色毛皮。"
+    },
+    {
+      "id": "EleosWhiteDog",
+      "name": "艾雷欧斯白犬",
+      "dropItem": "IID_てつの晶石/はがねの晶石/ぎんの晶石",
+      "rare": false,
+      "description": "遍布于艾雷欧斯大陆的犬类。\n很亲近人，容易被驯服。\n特征是有一身白色毛皮。"
+    },
+    {
+      "id": "MailDonkey",
+      "name": "美伊鲁驴",
+      "dropItem": "幻之蔬菜",
+      "rare": true,
+      "description": "一种栖息于费列聂的稀有动物。\n喜欢干净的水源与新鲜的作物。\n传说若看到野生的美伊鲁驴，当年就会丰收。"
+    },
+    {
+      "id": "RutileMarmot",
+      "name": "鲁奇鲁土拨鼠",
+      "dropItem": "幻之水果",
+      "rare": true,
+      "description": "一种栖息于布罗帝亚的稀有动物。\n喜欢待在悬崖等人烟稀少的地方，\n也被人们称为布罗帝亚的守护神。"
+    },
+    {
+      "id": "LizardsReindeer",
+      "name": "利萨兹驯鹿",
+      "dropItem": "幻之蔬菜",
+      "rare": true,
+      "description": "一种栖息于伊尔席翁的稀有动物。\n主要生活在森林的深处。\n其鹿角制成的药据说能治百病。"
+    },
+    {
+      "id": "BavaroFlamingo",
+      "name": "巴巴罗红鹤",
+      "dropItem": "幻之鱼",
+      "rare": true,
+      "description": "一种栖息于索尔姆的稀有动物。\n王室成员偶尔会利用这种鸟来传递书信。\n主要出没在绿洲附近。"
+    }
+  ]
+}

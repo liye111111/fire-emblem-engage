@@ -1,0 +1,31 @@
+{
+  "name": "fire-emblem-engage",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/generate-seo.mjs",
+    "preview": "vite preview",
+    "sync:data": "node scripts/sync-data.mjs",
+    "sync:images": "node scripts/sync-images.mjs",
+    "check:deploy": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "pinyin-pro": "^3.26.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "wrangler": "^4.14.0"
+  }
+}

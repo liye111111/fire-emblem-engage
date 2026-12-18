@@ -1,0 +1,3681 @@
+[
+  {
+    "id": "JID_神竜ノ子",
+    "name": "神龙之子",
+    "nameJa": "神竜ノ子",
+    "nameEn": "Dragon Child",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "龙族",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 6,
+      "mag": 0,
+      "dex": 2,
+      "spd": 7,
+      "def": 5,
+      "res": 3,
+      "lck": 2,
+      "bld": 4,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 10,
+      "res": 10,
+      "lck": 5,
+      "bld": 5
+    },
+    "growthTotal": 75,
+    "statCaps": {
+      "hp": 68,
+      "str": 41,
+      "mag": 25,
+      "dex": 36,
+      "spd": 43,
+      "def": 35,
+      "res": 25,
+      "lck": 35,
+      "bld": 13,
+      "mov": 20
+    },
+    "description": "自古代延续至今的龙族后裔。\n能使用神龙剑术。"
+  },
+  {
+    "id": "JID_神竜ノ王",
+    "name": "神龙之王",
+    "nameJa": "神竜ノ王",
+    "nameEn": "Divine Dragon",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "龙族",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A"
+      },
+      {
+        "type": "体术",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 24,
+      "str": 8,
+      "mag": 1,
+      "dex": 4,
+      "spd": 8,
+      "def": 6,
+      "res": 5,
+      "lck": 3,
+      "bld": 7,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 15,
+      "res": 15,
+      "lck": 10,
+      "bld": 5
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 68,
+      "str": 41,
+      "mag": 25,
+      "dex": 36,
+      "spd": 43,
+      "def": 35,
+      "res": 25,
+      "lck": 35,
+      "bld": 13,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_神竜気",
+      "name": "神龙气",
+      "text": "自身的结合计量条最大值-1"
+    },
+    "description": "世界的领导者，拥有强大的龙之力量。\n能使用神龙剑术与神龙气功。"
+  },
+  {
+    "id": "JID_邪竜ノ娘",
+    "name": "邪龙之女",
+    "nameJa": "邪竜ノ娘",
+    "nameEn": "Fell Child",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "龙族",
+    "move": 5,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "短剑",
+        "maxRank": "B"
+      },
+      {
+        "type": "魔法",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 3,
+      "mag": 7,
+      "dex": 4,
+      "spd": 5,
+      "def": 2,
+      "res": 7,
+      "lck": 3,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 25,
+      "dex": 10,
+      "spd": 5,
+      "def": 10,
+      "res": 25,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 48,
+      "str": 35,
+      "mag": 48,
+      "dex": 36,
+      "spd": 33,
+      "def": 25,
+      "res": 41,
+      "lck": 30,
+      "bld": 11,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_邪竜気",
+      "name": "邪龙气",
+      "text": "回合开始时\n自身的结合计量条+1"
+    },
+    "description": "继承邪龙血脉。\n擅长邪术，能使用强大的暗魔法。"
+  },
+  {
+    "id": "JID_アヴニール下級",
+    "name": "王室贵族",
+    "nameJa": "ノーブル",
+    "nameEn": "Noble",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "骑马",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 24,
+      "str": 7,
+      "mag": 2,
+      "dex": 6,
+      "spd": 5,
+      "def": 6,
+      "res": 4,
+      "lck": 4,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 15,
+      "str": 15,
+      "mag": 0,
+      "dex": 5,
+      "spd": 5,
+      "def": 20,
+      "res": 5,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 71,
+      "str": 45,
+      "mag": 20,
+      "dex": 33,
+      "spd": 35,
+      "def": 37,
+      "res": 21,
+      "lck": 45,
+      "bld": 16,
+      "mov": 20
+    },
+    "description": "拥有高贵王室血统之人。\n驾驭战马，擅长枪术。"
+  },
+  {
+    "id": "JID_アヴニール",
+    "name": "阿巴尼尔",
+    "nameJa": "アヴニール",
+    "nameEn": "Avenir",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      },
+      {
+        "type": "枪",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 8,
+      "mag": 4,
+      "dex": 7,
+      "spd": 6,
+      "def": 8,
+      "res": 6,
+      "lck": 6,
+      "bld": 7,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 15,
+      "str": 15,
+      "mag": 0,
+      "dex": 5,
+      "spd": 10,
+      "def": 25,
+      "res": 5,
+      "lck": 20,
+      "bld": 5
+    },
+    "growthTotal": 100,
+    "statCaps": {
+      "hp": 71,
+      "str": 45,
+      "mag": 20,
+      "dex": 33,
+      "spd": 35,
+      "def": 37,
+      "res": 21,
+      "lck": 45,
+      "bld": 16,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_金蓮",
+      "name": "金莲",
+      "text": "一定几率使物理伤害减半\n（几率为“技巧”%）"
+    },
+    "description": "驰骋战场的白马王子。\n不仅擅长枪术，也精通剑术。"
+  },
+  {
+    "id": "JID_フロラージュ下級",
+    "name": "王室贵族",
+    "nameJa": "ノーブル",
+    "nameEn": "Noble",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "魔法スタイル",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      },
+      {
+        "type": "魔法",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 8,
+      "dex": 5,
+      "spd": 8,
+      "def": 3,
+      "res": 5,
+      "lck": 4,
+      "bld": 4,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 0,
+      "str": 5,
+      "mag": 10,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 10,
+      "lck": 20,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 56,
+      "str": 38,
+      "mag": 37,
+      "dex": 29,
+      "spd": 41,
+      "def": 27,
+      "res": 35,
+      "lck": 50,
+      "bld": 11,
+      "mov": 20
+    },
+    "description": "拥有高贵王室血统之人。\n擅长魔道，也能以剑战斗。"
+  },
+  {
+    "id": "JID_フロラージュ",
+    "name": "弗罗剌祝",
+    "nameJa": "フロラージュ",
+    "nameEn": "Vidame",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "魔法スタイル",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      },
+      {
+        "type": "魔法",
+        "maxRank": "A"
+      },
+      {
+        "type": "杖",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 6,
+      "mag": 9,
+      "dex": 6,
+      "spd": 9,
+      "def": 4,
+      "res": 6,
+      "lck": 5,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 15,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 15,
+      "lck": 20,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 56,
+      "str": 38,
+      "mag": 37,
+      "dex": 29,
+      "spd": 41,
+      "def": 27,
+      "res": 35,
+      "lck": 50,
+      "bld": 11,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_華炎",
+      "name": "华炎",
+      "text": "一定几率增加攻击伤害（几率为“技巧”%）\n使用魔法攻击时，将力量的50%加计至伤害\n使用其他攻击时，将魔力的50%加计至伤害"
+    },
+    "description": "使用魔法并斩杀敌人的魔法剑士。\n也能以杖战斗。"
+  },
+  {
+    "id": "JID_スュクセサール下級",
+    "name": "领主",
+    "nameJa": "ロード",
+    "nameEn": "Lord",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "连携",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 8,
+      "mag": 1,
+      "dex": 7,
+      "spd": 8,
+      "def": 5,
+      "res": 3,
+      "lck": 3,
+      "bld": 7,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 15,
+      "str": 20,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 10,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 77,
+      "str": 43,
+      "mag": 23,
+      "dex": 23,
+      "spd": 38,
+      "def": 38,
+      "res": 20,
+      "lck": 25,
+      "bld": 20,
+      "mov": 20
+    },
+    "description": "继承引领众人的君主血脉之人。\n擅长剑术。"
+  },
+  {
+    "id": "JID_スュクセサール",
+    "name": "继承者",
+    "nameJa": "スュクセサール",
+    "nameEn": "Successeur",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "S"
+      },
+      {
+        "type": "斧",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 10,
+      "mag": 2,
+      "dex": 8,
+      "spd": 9,
+      "def": 6,
+      "res": 3,
+      "lck": 4,
+      "bld": 8,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 15,
+      "str": 20,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 15,
+      "res": 0,
+      "lck": 10,
+      "bld": 5
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 77,
+      "str": 43,
+      "mag": 23,
+      "dex": 23,
+      "spd": 38,
+      "def": 38,
+      "res": 20,
+      "lck": 25,
+      "bld": 20,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_太陽",
+      "name": "太阳",
+      "text": "对敌人造成伤害时，\n一定几率回复造成伤害的50%HP\n（几率为“技巧”%）"
+    },
+    "description": "拥有统领国家的强大力量与意志之人。\n不仅擅长剑术，也精通斧术。"
+  },
+  {
+    "id": "JID_ティラユール下級",
+    "name": "领主",
+    "nameJa": "ロード",
+    "nameEn": "Lord",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "隐秘",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "弓",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 7,
+      "mag": 1,
+      "dex": 10,
+      "spd": 7,
+      "def": 4,
+      "res": 3,
+      "lck": 2,
+      "bld": 5,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 25,
+      "spd": 10,
+      "def": 10,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 68,
+      "str": 41,
+      "mag": 20,
+      "dex": 41,
+      "spd": 40,
+      "def": 29,
+      "res": 19,
+      "lck": 30,
+      "bld": 15,
+      "mov": 20
+    },
+    "description": "继承引领众人的君主血脉之人。\n擅长弓术。"
+  },
+  {
+    "id": "JID_ティラユール",
+    "name": "狙击兵",
+    "nameJa": "ティラユール",
+    "nameEn": "Tireur d'élite",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "隐秘",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "弓",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 8,
+      "mag": 1,
+      "dex": 12,
+      "spd": 8,
+      "def": 6,
+      "res": 4,
+      "lck": 4,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 30,
+      "spd": 10,
+      "def": 15,
+      "res": 5,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 68,
+      "str": 41,
+      "mag": 20,
+      "dex": 41,
+      "spd": 40,
+      "def": 29,
+      "res": 19,
+      "lck": 30,
+      "bld": 15,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_月光",
+      "name": "月光",
+      "text": "攻击时，一定几率无视敌人1/2的防守与魔防\n（几率为“技巧”%）"
+    },
+    "description": "天赋异禀的神射手。\n能以百发百中的弓术狙击敌人。"
+  },
+  {
+    "id": "JID_リンドブルム下級",
+    "name": "驯兽师",
+    "nameJa": "テイマー",
+    "nameEn": "Wing Tamer",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "飞行",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "B"
+      },
+      {
+        "type": "杖",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 1,
+      "mag": 8,
+      "dex": 4,
+      "spd": 4,
+      "def": 6,
+      "res": 8,
+      "lck": 1,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 0,
+      "mag": 20,
+      "dex": 0,
+      "spd": 0,
+      "def": 10,
+      "res": 20,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 55,
+    "statCaps": {
+      "hp": 60,
+      "str": 31,
+      "mag": 40,
+      "dex": 25,
+      "spd": 34,
+      "def": 31,
+      "res": 40,
+      "lck": 20,
+      "bld": 15,
+      "mov": 20
+    },
+    "description": "与野兽心灵相通，并驱使其作战的骑士。\n驾驭飞龙，擅长魔法与杖术。"
+  },
+  {
+    "id": "JID_リンドブルム",
+    "name": "林德普尔姆",
+    "nameJa": "リンドブルム",
+    "nameEn": "Lindwurm",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "飞行",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "S"
+      },
+      {
+        "type": "杖",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 2,
+      "mag": 10,
+      "dex": 5,
+      "spd": 5,
+      "def": 8,
+      "res": 9,
+      "lck": 1,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 5,
+      "str": 0,
+      "mag": 25,
+      "dex": 5,
+      "spd": 0,
+      "def": 15,
+      "res": 25,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 75,
+    "statCaps": {
+      "hp": 60,
+      "str": 31,
+      "mag": 40,
+      "dex": 25,
+      "spd": 34,
+      "def": 31,
+      "res": 40,
+      "lck": 20,
+      "bld": 15,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_虚空",
+      "name": "虚空",
+      "text": "使用魔道书攻击时\n一定几率将敌人魔力的50%加计至伤害\n（几率为“技巧”%）"
+    },
+    "description": "自空中歼灭敌人的魔龙骑士。\n擅长强大的魔法与杖术。"
+  },
+  {
+    "id": "JID_スレイプニル下級",
+    "name": "驯兽师",
+    "nameJa": "テイマー",
+    "nameEn": "Wing Tamer",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "飞行",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "B"
+      },
+      {
+        "type": "杖",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 18,
+      "str": 0,
+      "mag": 5,
+      "dex": 9,
+      "spd": 8,
+      "def": 1,
+      "res": 11,
+      "lck": 6,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 0,
+      "str": 0,
+      "mag": 15,
+      "dex": 10,
+      "spd": 10,
+      "def": 0,
+      "res": 25,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 47,
+      "str": 26,
+      "mag": 39,
+      "dex": 36,
+      "spd": 45,
+      "def": 19,
+      "res": 51,
+      "lck": 53,
+      "bld": 11,
+      "mov": 20
+    },
+    "description": "与野兽心灵相通，并驱使其作战的骑士。\n驾驭飞马，擅长魔法与杖术。"
+  },
+  {
+    "id": "JID_スレイプニル",
+    "name": "斯雷普尼尔",
+    "nameJa": "スレイプニル",
+    "nameEn": "Sleipnir Rider",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "飞行",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "B"
+      },
+      {
+        "type": "杖",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 18,
+      "str": 1,
+      "mag": 7,
+      "dex": 10,
+      "spd": 10,
+      "def": 2,
+      "res": 13,
+      "lck": 8,
+      "bld": 5,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 0,
+      "str": 0,
+      "mag": 20,
+      "dex": 15,
+      "spd": 15,
+      "def": 0,
+      "res": 30,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 47,
+      "str": 26,
+      "mag": 39,
+      "dex": 36,
+      "spd": 45,
+      "def": 19,
+      "res": 51,
+      "lck": 53,
+      "bld": 11,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_大樹",
+      "name": "大树",
+      "text": "使用杖时，一定几率不消耗使用次数\n（几率为“技巧”%）"
+    },
+    "description": "驾驭圣洁天马“斯雷普尼尔”的骑士。\n擅长高等杖术与魔法。"
+  },
+  {
+    "id": "JID_ピッチフォーク下級",
+    "name": "义警队",
+    "nameJa": "ヴィジランテ",
+    "nameEn": "Sentinel",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "连携",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 24,
+      "str": 8,
+      "mag": 1,
+      "dex": 5,
+      "spd": 7,
+      "def": 8,
+      "res": 1,
+      "lck": 3,
+      "bld": 4,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 5,
+      "def": 20,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 63,
+      "str": 35,
+      "mag": 27,
+      "dex": 47,
+      "spd": 41,
+      "def": 33,
+      "res": 26,
+      "lck": 37,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "手持武器，捍卫国家的自卫团。\n擅长枪术。"
+  },
+  {
+    "id": "JID_ピッチフォーク",
+    "name": "草叉枪兵",
+    "nameJa": "ピッチフォーク",
+    "nameEn": "Picket",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 9,
+      "mag": 2,
+      "dex": 6,
+      "spd": 9,
+      "def": 10,
+      "res": 3,
+      "lck": 4,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 20,
+      "res": 5,
+      "lck": 5,
+      "bld": 5
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 63,
+      "str": 35,
+      "mag": 27,
+      "dex": 47,
+      "spd": 41,
+      "def": 33,
+      "res": 26,
+      "lck": 37,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_砂陣",
+      "name": "沙阵",
+      "text": "发动物理攻击时\n一定几率以防守的150%代替力量来计算伤害\n（几率为“技巧”%）"
+    },
+    "description": "凭借天衣无缝的枪术纵横战场的枪斗士。\n能踏着灵巧的步法给予敌人致命一击。"
+  },
+  {
+    "id": "JID_クピードー下級",
+    "name": "义警队",
+    "nameJa": "ヴィジランテ",
+    "nameEn": "Sentinel",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "骑马",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "弓",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 1,
+      "dex": 9,
+      "spd": 7,
+      "def": 4,
+      "res": 3,
+      "lck": 2,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 5,
+      "mag": 0,
+      "dex": 15,
+      "spd": 15,
+      "def": 5,
+      "res": 15,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 65,
+    "statCaps": {
+      "hp": 67,
+      "str": 35,
+      "mag": 28,
+      "dex": 33,
+      "spd": 49,
+      "def": 28,
+      "res": 31,
+      "lck": 33,
+      "bld": 16,
+      "mov": 20
+    },
+    "description": "手持武器，捍卫国家的自卫团。\n驾驭战马，擅长弓术。"
+  },
+  {
+    "id": "JID_クピードー",
+    "name": "邱比特",
+    "nameJa": "クピードー",
+    "nameEn": "Cupido",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      },
+      {
+        "type": "弓",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 6,
+      "mag": 3,
+      "dex": 10,
+      "spd": 8,
+      "def": 5,
+      "res": 5,
+      "lck": 3,
+      "bld": 7,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 10,
+      "str": 5,
+      "mag": 5,
+      "dex": 20,
+      "spd": 20,
+      "def": 5,
+      "res": 20,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 67,
+      "str": 35,
+      "mag": 28,
+      "dex": 33,
+      "spd": 49,
+      "def": 28,
+      "res": 31,
+      "lck": 33,
+      "bld": 16,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_水鏡",
+      "name": "水镜",
+      "text": "反击时，一定几率将自身所受伤害的50%\n加计至造成伤害\n（几率为“技巧”%）"
+    },
+    "description": "身手敏捷、魅力四射的弓骑士。\n灵活运用弓术与剑术，将敌人玩弄于股掌间。"
+  },
+  {
+    "id": "JID_ソードファイター",
+    "name": "刀剑战士",
+    "nameJa": "ソードファイター",
+    "nameEn": "Sword Fighter",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 0,
+      "dex": 7,
+      "spd": 8,
+      "def": 3,
+      "res": 2,
+      "lck": 2,
+      "bld": 5,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 15,
+      "spd": 20,
+      "def": 0,
+      "res": 15,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 67,
+      "str": 40,
+      "mag": 20,
+      "dex": 37,
+      "spd": 41,
+      "def": 27,
+      "res": 22,
+      "lck": 33,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "擅长以剑战斗的士兵。\n能以敏捷的身法闪避敌人的攻击。"
+  },
+  {
+    "id": "JID_ソードマスター",
+    "name": "刀剑将领",
+    "nameJa": "ソードマスター",
+    "nameEn": "Swordmaster",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 6,
+      "mag": 1,
+      "dex": 9,
+      "spd": 11,
+      "def": 4,
+      "res": 3,
+      "lck": 4,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 15,
+      "spd": 20,
+      "def": 0,
+      "res": 15,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 67,
+      "str": 40,
+      "mag": 25,
+      "dex": 44,
+      "spd": 49,
+      "def": 27,
+      "res": 26,
+      "lck": 37,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_切り抜け",
+      "name": "破敌斩",
+      "text": "可使用“破敌斩”指令\n与相邻敌人战斗后，移动至敌人的另一侧"
+    },
+    "description": "登峰造极的剑术大师。\n能在生死关头避开攻击，并施展强力特技。"
+  },
+  {
+    "id": "JID_ブレイブヒーロー",
+    "name": "无畏英雄",
+    "nameJa": "ブレイブヒーロー",
+    "nameEn": "Hero",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A"
+      },
+      {
+        "type": "枪",
+        "maxRank": "C+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "C+",
+        "isChoice": true
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 8,
+      "mag": 0,
+      "dex": 8,
+      "spd": 9,
+      "def": 5,
+      "res": 2,
+      "lck": 3,
+      "bld": 7,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 15,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 0,
+      "res": 10,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 75,
+      "str": 45,
+      "mag": 20,
+      "dex": 37,
+      "spd": 41,
+      "def": 34,
+      "res": 22,
+      "lck": 33,
+      "bld": 16,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_助太刀",
+      "name": "帮手",
+      "text": "参与连锁攻击时\n若自身的HP为最大值\n将连续攻击2次"
+    },
+    "description": "实力过人的战场英雄。\n擅长运用各种武器一路杀进前线。"
+  },
+  {
+    "id": "JID_ランスファイター",
+    "name": "枪战士",
+    "nameJa": "ランスファイター",
+    "nameEn": "Lance Fighter",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 7,
+      "mag": 2,
+      "dex": 8,
+      "spd": 6,
+      "def": 4,
+      "res": 2,
+      "lck": 2,
+      "bld": 5,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 5,
+      "dex": 20,
+      "spd": 5,
+      "def": 10,
+      "res": 5,
+      "lck": 0,
+      "bld": 0
+    },
+    "growthTotal": 65,
+    "statCaps": {
+      "hp": 69,
+      "str": 43,
+      "mag": 29,
+      "dex": 47,
+      "spd": 36,
+      "def": 28,
+      "res": 25,
+      "lck": 25,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "使用长枪战斗的士兵。\n攻守能力皆具高水准。"
+  },
+  {
+    "id": "JID_ハルバーディア",
+    "name": "枪斗士",
+    "nameJa": "ハルバーディア",
+    "nameEn": "Halberdier",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 24,
+      "str": 9,
+      "mag": 1,
+      "dex": 9,
+      "spd": 7,
+      "def": 6,
+      "res": 2,
+      "lck": 3,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 15,
+      "mag": 5,
+      "dex": 20,
+      "spd": 10,
+      "def": 15,
+      "res": 5,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 76,
+      "str": 46,
+      "mag": 29,
+      "dex": 47,
+      "spd": 36,
+      "def": 35,
+      "res": 25,
+      "lck": 25,
+      "bld": 15,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_挟撃",
+      "name": "夹击",
+      "text": "自身发动攻击时，\n若自身与我方单位包夹敌人\n将发动追击"
+    },
+    "description": "经验老到的长枪士兵。\n在枪法上无人能出其右。"
+  },
+  {
+    "id": "JID_ロイヤルナイト",
+    "name": "皇家骑士",
+    "nameJa": "ロイヤルナイト",
+    "nameEn": "Royal Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "A"
+      },
+      {
+        "type": "杖",
+        "maxRank": "C+"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 7,
+      "mag": 5,
+      "dex": 9,
+      "spd": 8,
+      "def": 5,
+      "res": 4,
+      "lck": 5,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 15,
+      "dex": 15,
+      "spd": 15,
+      "def": 5,
+      "res": 20,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 69,
+      "str": 43,
+      "mag": 39,
+      "dex": 47,
+      "spd": 40,
+      "def": 28,
+      "res": 36,
+      "lck": 32,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_手助け",
+      "name": "帮助",
+      "text": "我方单位在战斗后陷入打破状态时\n若自身与其相邻且HP为11以上\n将消耗10HP解除该单位的打破状态"
+    },
+    "description": "骑着战马穿梭战场的高等骑士。\n不仅能鼓舞友军士气，也善于操杖。"
+  },
+  {
+    "id": "JID_アクスファイター",
+    "name": "斧战士",
+    "nameJa": "アクスファイター",
+    "nameEn": "Axe Fighter",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 26,
+      "str": 9,
+      "mag": 0,
+      "dex": 5,
+      "spd": 5,
+      "def": 3,
+      "res": 1,
+      "lck": 1,
+      "bld": 7,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 25,
+      "str": 20,
+      "mag": 0,
+      "dex": 5,
+      "spd": 10,
+      "def": 5,
+      "res": 0,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 94,
+      "str": 46,
+      "mag": 17,
+      "dex": 23,
+      "spd": 29,
+      "def": 20,
+      "res": 11,
+      "lck": 23,
+      "bld": 20,
+      "mov": 20
+    },
+    "description": "挥舞战斧，以力量为傲的战士。\n虽力大无穷，但防守较弱。"
+  },
+  {
+    "id": "JID_ベルセルク",
+    "name": "狂斗士",
+    "nameJa": "ベルセルク",
+    "nameEn": "Berserker",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 29,
+      "str": 13,
+      "mag": 0,
+      "dex": 6,
+      "spd": 6,
+      "def": 3,
+      "res": 2,
+      "lck": 2,
+      "bld": 9,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 30,
+      "str": 30,
+      "mag": 0,
+      "dex": 5,
+      "spd": 10,
+      "def": 5,
+      "res": 0,
+      "lck": 0,
+      "bld": 10
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 96,
+      "str": 49,
+      "mag": 17,
+      "dex": 23,
+      "spd": 29,
+      "def": 20,
+      "res": 11,
+      "lck": 23,
+      "bld": 24,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_スマッシュ＋",
+      "name": "猛击+",
+      "text": "发生猛击时\n使对方移动2格"
+    },
+    "description": "力大无比的铁腕斗士。\n能使用巨大的战斧将敌人粉身碎骨。"
+  },
+  {
+    "id": "JID_ウォーリアー",
+    "name": "勇士",
+    "nameJa": "ウォーリアー",
+    "nameEn": "Warrior",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "连携",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "A"
+      },
+      {
+        "type": "弓",
+        "maxRank": "C+"
+      }
+    ],
+    "baseStats": {
+      "hp": 27,
+      "str": 12,
+      "mag": 1,
+      "dex": 7,
+      "spd": 7,
+      "def": 4,
+      "res": 3,
+      "lck": 2,
+      "bld": 8,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 25,
+      "str": 20,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 10,
+      "res": 5,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 94,
+      "str": 46,
+      "mag": 20,
+      "dex": 30,
+      "spd": 33,
+      "def": 27,
+      "res": 18,
+      "lck": 23,
+      "bld": 20,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_無慈悲",
+      "name": "无慈悲",
+      "text": "攻击陷入打破状态的敌人时\n伤害增为150%"
+    },
+    "description": "擅长击溃敌人的战斗专家。\n不仅能使用战斧，也能以弓战斗。"
+  },
+  {
+    "id": "JID_アーチャー",
+    "name": "弓箭手",
+    "nameJa": "アーチャー",
+    "nameEn": "Archer",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "隐秘",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "弓",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 19,
+      "str": 6,
+      "mag": 0,
+      "dex": 9,
+      "spd": 5,
+      "def": 2,
+      "res": 1,
+      "lck": 2,
+      "bld": 4,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 10,
+      "str": 15,
+      "mag": 0,
+      "dex": 25,
+      "spd": 10,
+      "def": 5,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 68,
+      "str": 38,
+      "mag": 20,
+      "dex": 45,
+      "spd": 32,
+      "def": 23,
+      "res": 24,
+      "lck": 28,
+      "bld": 14,
+      "mov": 20
+    },
+    "description": "使用弓箭战斗的轻装士兵。\n能攻击稍远的敌人。"
+  },
+  {
+    "id": "JID_スナイパー",
+    "name": "狙击手",
+    "nameJa": "スナイパー",
+    "nameEn": "Sniper",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "隐秘",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "弓",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 8,
+      "mag": 1,
+      "dex": 11,
+      "spd": 6,
+      "def": 3,
+      "res": 1,
+      "lck": 3,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 15,
+      "str": 15,
+      "mag": 0,
+      "dex": 30,
+      "spd": 10,
+      "def": 10,
+      "res": 0,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 68,
+      "str": 45,
+      "mag": 20,
+      "dex": 52,
+      "spd": 32,
+      "def": 29,
+      "res": 24,
+      "lck": 28,
+      "bld": 14,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_集中",
+      "name": "集中",
+      "text": "对方没有发动反击时\n必杀+10"
+    },
+    "description": "精通弓术的狙击手。\n能以强力一箭射穿对手要害。"
+  },
+  {
+    "id": "JID_ボウナイト",
+    "name": "弓骑士",
+    "nameJa": "ボウナイト",
+    "nameEn": "Bow Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "C+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "C+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "C+",
+        "isChoice": true
+      },
+      {
+        "type": "弓",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 7,
+      "mag": 2,
+      "dex": 10,
+      "spd": 8,
+      "def": 3,
+      "res": 3,
+      "lck": 3,
+      "bld": 5,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 20,
+      "spd": 20,
+      "def": 0,
+      "res": 15,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 68,
+      "str": 38,
+      "mag": 23,
+      "dex": 45,
+      "spd": 37,
+      "def": 23,
+      "res": 29,
+      "lck": 30,
+      "bld": 14,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_狙撃",
+      "name": "狙击",
+      "text": "没有移动且自身发动攻击时\n命中+40"
+    },
+    "description": "驭马射箭的弓骑士。\n能以高移动力与弓术将敌人逼入绝境。"
+  },
+  {
+    "id": "JID_ソードアーマー",
+    "name": "重剑兵",
+    "nameJa": "ソードアーマー",
+    "nameEn": "Sword Armor",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "重装",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 8,
+      "mag": 0,
+      "dex": 6,
+      "spd": 1,
+      "def": 12,
+      "res": 0,
+      "lck": 2,
+      "bld": 7,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 20,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 0,
+      "def": 30,
+      "res": 0,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 75,
+      "str": 42,
+      "mag": 16,
+      "dex": 39,
+      "spd": 17,
+      "def": 51,
+      "res": 16,
+      "lck": 25,
+      "bld": 20,
+      "mov": 20
+    },
+    "description": "穿上坚固铠甲的重装剑步兵。\n防守虽高，但不善抵御魔法。"
+  },
+  {
+    "id": "JID_ランスアーマー",
+    "name": "重枪兵",
+    "nameJa": "ランスアーマー",
+    "nameEn": "Lance Armor",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "重装",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 8,
+      "mag": 0,
+      "dex": 6,
+      "spd": 1,
+      "def": 12,
+      "res": 0,
+      "lck": 2,
+      "bld": 7,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 20,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 0,
+      "def": 30,
+      "res": 0,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 75,
+      "str": 42,
+      "mag": 16,
+      "dex": 39,
+      "spd": 17,
+      "def": 51,
+      "res": 16,
+      "lck": 25,
+      "bld": 20,
+      "mov": 20
+    },
+    "description": "穿上坚固铠甲的重装枪步兵。\n防守虽高，但不善抵御魔法。"
+  },
+  {
+    "id": "JID_アクスアーマー",
+    "name": "重斧兵",
+    "nameJa": "アクスアーマー",
+    "nameEn": "Axe Armor",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "重装",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 8,
+      "mag": 0,
+      "dex": 6,
+      "spd": 1,
+      "def": 12,
+      "res": 0,
+      "lck": 2,
+      "bld": 7,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 20,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 0,
+      "def": 30,
+      "res": 0,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 75,
+      "str": 42,
+      "mag": 16,
+      "dex": 39,
+      "spd": 17,
+      "def": 51,
+      "res": 16,
+      "lck": 25,
+      "bld": 20,
+      "mov": 20
+    },
+    "description": "穿上坚固铠甲的重装斧步兵。\n防守虽高，但不善抵御魔法。"
+  },
+  {
+    "id": "JID_ジェネラル",
+    "name": "将军",
+    "nameJa": "ジェネラル",
+    "nameEn": "General",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "重装",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "A+",
+        "isChoice": true
+      }
+    ],
+    "baseStats": {
+      "hp": 28,
+      "str": 11,
+      "mag": 1,
+      "dex": 7,
+      "spd": 2,
+      "def": 14,
+      "res": 1,
+      "lck": 3,
+      "bld": 10,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 25,
+      "str": 20,
+      "mag": 0,
+      "dex": 10,
+      "spd": 0,
+      "def": 30,
+      "res": 0,
+      "lck": 0,
+      "bld": 10
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 86,
+      "str": 47,
+      "mag": 16,
+      "dex": 39,
+      "spd": 17,
+      "def": 55,
+      "res": 16,
+      "lck": 25,
+      "bld": 25,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_入れ替え",
+      "name": "替换",
+      "text": "可使用“替换”指令\n与相邻我方单位交换位置"
+    },
+    "description": "以铜墙铁壁般的防守为傲的重装步兵。\n拥有极高的攻击力与防守力。"
+  },
+  {
+    "id": "JID_グレートナイト",
+    "name": "英勇骑士",
+    "nameJa": "グレートナイト",
+    "nameEn": "Great Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B+"
+      },
+      {
+        "type": "枪",
+        "maxRank": "B+"
+      },
+      {
+        "type": "斧",
+        "maxRank": "B+"
+      }
+    ],
+    "baseStats": {
+      "hp": 26,
+      "str": 9,
+      "mag": 2,
+      "dex": 8,
+      "spd": 5,
+      "def": 13,
+      "res": 2,
+      "lck": 3,
+      "bld": 8,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 20,
+      "str": 15,
+      "mag": 0,
+      "dex": 15,
+      "spd": 0,
+      "def": 25,
+      "res": 10,
+      "lck": 5,
+      "bld": 5
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 75,
+      "str": 42,
+      "mag": 19,
+      "dex": 43,
+      "spd": 25,
+      "def": 51,
+      "res": 22,
+      "lck": 30,
+      "bld": 20,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_護衛",
+      "name": "护卫",
+      "text": "自己位于我方单位与敌人之间时\n所受伤害-3"
+    },
+    "description": "穿上厚重铠甲的重装骑士。\n善于使用多种武器来守护友军。"
+  },
+  {
+    "id": "JID_ソードナイト",
+    "name": "剑骑士",
+    "nameJa": "ソードナイト",
+    "nameEn": "Sword Cavalier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 6,
+      "mag": 1,
+      "dex": 8,
+      "spd": 7,
+      "def": 4,
+      "res": 2,
+      "lck": 2,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 10,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 69,
+      "str": 40,
+      "mag": 21,
+      "dex": 41,
+      "spd": 37,
+      "def": 27,
+      "res": 29,
+      "lck": 30,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "将战马驾驭自如，移动力优异的剑骑士。\n整体能力平均。"
+  },
+  {
+    "id": "JID_ランスナイト",
+    "name": "枪骑士",
+    "nameJa": "ランスナイト",
+    "nameEn": "Lance Cavalier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 6,
+      "mag": 1,
+      "dex": 8,
+      "spd": 7,
+      "def": 4,
+      "res": 2,
+      "lck": 2,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 10,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 69,
+      "str": 40,
+      "mag": 21,
+      "dex": 41,
+      "spd": 37,
+      "def": 27,
+      "res": 29,
+      "lck": 30,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "将战马驾驭自如，移动力优异的枪骑士。\n整体能力平均。"
+  },
+  {
+    "id": "JID_アクスナイト",
+    "name": "斧骑士",
+    "nameJa": "アクスナイト",
+    "nameEn": "Axe Cavalier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 6,
+      "mag": 1,
+      "dex": 8,
+      "spd": 7,
+      "def": 4,
+      "res": 2,
+      "lck": 2,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 10,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 70,
+    "statCaps": {
+      "hp": 69,
+      "str": 40,
+      "mag": 21,
+      "dex": 41,
+      "spd": 37,
+      "def": 27,
+      "res": 29,
+      "lck": 30,
+      "bld": 12,
+      "mov": 20
+    },
+    "description": "将战马驾驭自如，移动力优异的斧骑士。\n整体能力平均。"
+  },
+  {
+    "id": "JID_パラディン",
+    "name": "圣骑士",
+    "nameJa": "パラディン",
+    "nameEn": "Paladin",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "A+",
+        "isChoice": true
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 8,
+      "mag": 2,
+      "dex": 10,
+      "spd": 8,
+      "def": 6,
+      "res": 3,
+      "lck": 3,
+      "bld": 7,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 15,
+      "str": 15,
+      "mag": 0,
+      "dex": 10,
+      "spd": 15,
+      "def": 15,
+      "res": 15,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 77,
+      "str": 45,
+      "mag": 21,
+      "dex": 45,
+      "spd": 37,
+      "def": 35,
+      "res": 29,
+      "lck": 30,
+      "bld": 16,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_回り込み",
+      "name": "迂回",
+      "text": "可使用“迂回”指令\n移动至相邻我方单位的另一侧"
+    },
+    "description": "经验老到的高等骑士。\n移动力极高，连魔法也难伤其分毫。"
+  },
+  {
+    "id": "JID_ウルフナイト",
+    "name": "狼骑士",
+    "nameJa": "ウルフナイト",
+    "nameEn": "Wolf Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "短剑",
+        "maxRank": "A+"
+      }
+    ],
+    "baseStats": {
+      "hp": 23,
+      "str": 6,
+      "mag": 3,
+      "dex": 9,
+      "spd": 10,
+      "def": 4,
+      "res": 4,
+      "lck": 4,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 10,
+      "str": 5,
+      "mag": 0,
+      "dex": 15,
+      "spd": 20,
+      "def": 5,
+      "res": 20,
+      "lck": 20,
+      "bld": 0
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 69,
+      "str": 40,
+      "mag": 26,
+      "dex": 41,
+      "spd": 45,
+      "def": 27,
+      "res": 33,
+      "lck": 34,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_足狙い",
+      "name": "瞄准足部",
+      "text": "使用短剑攻击时\n对方的移动-2，效果持续1回合"
+    },
+    "description": "骑着狼穿梭于战场之中的骑士。\n能使用短剑，并能扰乱敌阵。"
+  },
+  {
+    "id": "JID_マージ",
+    "name": "魔法师",
+    "nameJa": "マージ",
+    "nameEn": "Mage",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "魔法スタイル",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 18,
+      "str": 1,
+      "mag": 7,
+      "dex": 6,
+      "spd": 6,
+      "def": 1,
+      "res": 7,
+      "lck": 2,
+      "bld": 4,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 0,
+      "str": 0,
+      "mag": 25,
+      "dex": 5,
+      "spd": 0,
+      "def": 0,
+      "res": 25,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 43,
+      "str": 26,
+      "mag": 40,
+      "dex": 28,
+      "spd": 30,
+      "def": 20,
+      "res": 40,
+      "lck": 24,
+      "bld": 11,
+      "mov": 20
+    },
+    "description": "使用魔道书施放魔法的魔道士。\n所使的魔法对防守高的敌人有效。"
+  },
+  {
+    "id": "JID_セイジ",
+    "name": "圣者",
+    "nameJa": "セイジ",
+    "nameEn": "Sage",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "魔法スタイル",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "S"
+      },
+      {
+        "type": "杖",
+        "maxRank": "B+"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 1,
+      "mag": 9,
+      "dex": 8,
+      "spd": 7,
+      "def": 3,
+      "res": 9,
+      "lck": 3,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 0,
+      "str": 0,
+      "mag": 30,
+      "dex": 5,
+      "spd": 0,
+      "def": 0,
+      "res": 30,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 43,
+      "str": 26,
+      "mag": 48,
+      "dex": 34,
+      "spd": 30,
+      "def": 20,
+      "res": 44,
+      "lck": 30,
+      "bld": 11,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_魔力増幅",
+      "name": "魔力增幅",
+      "text": "使用魔道书攻击时，攻击力提升\n幅度为周围1格装备魔道书的我方单位总数"
+    },
+    "description": "拥有强大魔力的高等魔道士。\n不仅能使用魔道书，也善于操杖。"
+  },
+  {
+    "id": "JID_マージナイト",
+    "name": "魔法师骑士",
+    "nameJa": "マージナイト",
+    "nameEn": "Mage Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "骑马",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "B+",
+        "isChoice": true
+      },
+      {
+        "type": "魔法",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 7,
+      "dex": 8,
+      "spd": 9,
+      "def": 3,
+      "res": 8,
+      "lck": 2,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 5,
+      "str": 5,
+      "mag": 25,
+      "dex": 0,
+      "spd": 5,
+      "def": 10,
+      "res": 25,
+      "lck": 5,
+      "bld": 0
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 47,
+      "str": 35,
+      "mag": 40,
+      "dex": 28,
+      "spd": 32,
+      "def": 26,
+      "res": 40,
+      "lck": 24,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_背理の法",
+      "name": "背理之法",
+      "text": "自身发动攻击时\n若敌人的攻击类型（物理攻击、魔道书）\n与自身不同，速度+3"
+    },
+    "description": "骑在马上施放魔法的魔法骑士。\n手持武器仍可于肉搏战中有所发挥。"
+  },
+  {
+    "id": "JID_モンク",
+    "name": "僧侣",
+    "nameJa": "モンク",
+    "nameEn": "Martial Monk",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "气功",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "杖",
+        "maxRank": "B"
+      },
+      {
+        "type": "体术",
+        "maxRank": "C"
+      }
+    ],
+    "baseStats": {
+      "hp": 18,
+      "str": 3,
+      "mag": 5,
+      "dex": 6,
+      "spd": 5,
+      "def": 3,
+      "res": 8,
+      "lck": 3,
+      "bld": 3,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 0,
+      "str": 10,
+      "mag": 25,
+      "dex": 0,
+      "spd": 0,
+      "def": 10,
+      "res": 20,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 75,
+    "statCaps": {
+      "hp": 55,
+      "str": 28,
+      "mag": 41,
+      "dex": 26,
+      "spd": 28,
+      "def": 20,
+      "res": 39,
+      "lck": 29,
+      "bld": 13,
+      "mov": 20
+    },
+    "description": "以杖治愈受伤伙伴的僧兵。\n亦精通以气功护身之术。"
+  },
+  {
+    "id": "JID_マスターモンク",
+    "name": "僧侣大师",
+    "nameJa": "マスターモンク",
+    "nameEn": "Martial Master",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "气功",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "杖",
+        "maxRank": "A"
+      },
+      {
+        "type": "体术",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 6,
+      "mag": 5,
+      "dex": 6,
+      "spd": 5,
+      "def": 4,
+      "res": 7,
+      "lck": 4,
+      "bld": 6,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 20,
+      "dex": 0,
+      "spd": 0,
+      "def": 15,
+      "res": 25,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 66,
+      "str": 38,
+      "mag": 41,
+      "dex": 26,
+      "spd": 28,
+      "def": 27,
+      "res": 39,
+      "lck": 29,
+      "bld": 15,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_気の拡散",
+      "name": "气之扩散",
+      "text": "被杖回复HP时\n周围1格的我方单位也能获得50%的HP回复量"
+    },
+    "description": "精通气功的高等僧侣。\n不仅能使用治疗术，也善于体术。"
+  },
+  {
+    "id": "JID_ハイプリースト",
+    "name": "主教",
+    "nameJa": "ハイプリースト",
+    "nameEn": "High Priest",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "魔法スタイル",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "魔法",
+        "maxRank": "B+"
+      },
+      {
+        "type": "杖",
+        "maxRank": "S"
+      },
+      {
+        "type": "体术",
+        "maxRank": "C+"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 3,
+      "mag": 8,
+      "dex": 8,
+      "spd": 6,
+      "def": 3,
+      "res": 10,
+      "lck": 5,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 0,
+      "str": 0,
+      "mag": 25,
+      "dex": 0,
+      "spd": 5,
+      "def": 0,
+      "res": 30,
+      "lck": 30,
+      "bld": 0
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 55,
+      "str": 28,
+      "mag": 45,
+      "dex": 31,
+      "spd": 32,
+      "def": 20,
+      "res": 48,
+      "lck": 38,
+      "bld": 13,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_自己回復",
+      "name": "自己回复",
+      "text": "可选择自己\n为回复杖的使用对象"
+    },
+    "description": "经验老到、精通杖术的祭司。\n能运用强大的治疗之术拯救伙伴的性命。"
+  },
+  {
+    "id": "JID_ソードペガサス",
+    "name": "剑飞马骑士",
+    "nameJa": "ソードペガサス",
+    "nameEn": "Sword Flier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "飞行",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 2,
+      "dex": 7,
+      "spd": 9,
+      "def": 3,
+      "res": 7,
+      "lck": 3,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 5,
+      "dex": 10,
+      "spd": 10,
+      "def": 0,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 68,
+      "str": 40,
+      "mag": 31,
+      "dex": 43,
+      "spd": 38,
+      "def": 27,
+      "res": 22,
+      "lck": 25,
+      "bld": 14,
+      "mov": 20
+    },
+    "description": "驾驭飞马翱翔天际的剑骑士。\n擅长抵御魔法，但不善抵御弓术。"
+  },
+  {
+    "id": "JID_ランスペガサス",
+    "name": "枪飞马骑士",
+    "nameJa": "ランスペガサス",
+    "nameEn": "Lance Flier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "飞行",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 2,
+      "dex": 7,
+      "spd": 9,
+      "def": 3,
+      "res": 7,
+      "lck": 3,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 5,
+      "dex": 10,
+      "spd": 10,
+      "def": 0,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 68,
+      "str": 40,
+      "mag": 31,
+      "dex": 43,
+      "spd": 38,
+      "def": 27,
+      "res": 22,
+      "lck": 25,
+      "bld": 14,
+      "mov": 20
+    },
+    "description": "驾驭飞马翱翔天际的枪骑士。\n擅长抵御魔法，但不善抵御弓术。"
+  },
+  {
+    "id": "JID_アクスペガサス",
+    "name": "斧飞马骑士",
+    "nameJa": "アクスペガサス",
+    "nameEn": "Axe Flier",
+    "aliases": [],
+    "tier": "基础",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "飞行",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "B"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 2,
+      "dex": 7,
+      "spd": 9,
+      "def": 3,
+      "res": 7,
+      "lck": 3,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 5,
+      "dex": 10,
+      "spd": 10,
+      "def": 0,
+      "res": 10,
+      "lck": 10,
+      "bld": 0
+    },
+    "growthTotal": 60,
+    "statCaps": {
+      "hp": 68,
+      "str": 40,
+      "mag": 31,
+      "dex": 43,
+      "spd": 38,
+      "def": 27,
+      "res": 22,
+      "lck": 25,
+      "bld": 14,
+      "mov": 20
+    },
+    "description": "驾驭飞马翱翔天际的斧骑士。\n擅长抵御魔法，但不善抵御弓术。"
+  },
+  {
+    "id": "JID_グリフォンナイト",
+    "name": "格里芬骑士",
+    "nameJa": "グリフォンナイト",
+    "nameEn": "Griffin Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "飞行",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "枪",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "斧",
+        "maxRank": "A+",
+        "isChoice": true
+      },
+      {
+        "type": "杖",
+        "maxRank": "C+"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 7,
+      "mag": 3,
+      "dex": 10,
+      "spd": 11,
+      "def": 4,
+      "res": 9,
+      "lck": 5,
+      "bld": 5,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 0,
+      "str": 10,
+      "mag": 15,
+      "dex": 15,
+      "spd": 20,
+      "def": 0,
+      "res": 15,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 68,
+      "str": 40,
+      "mag": 37,
+      "dex": 48,
+      "spd": 49,
+      "def": 27,
+      "res": 35,
+      "lck": 35,
+      "bld": 14,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_移動補助",
+      "name": "移动辅助",
+      "text": "于自身周围1格内（含所在格）移动时\n地形的移动消耗变为1"
+    },
+    "description": "骑着格里芬翱翔天际的高等骑士。\n整体能力优异，亦能操杖。"
+  },
+  {
+    "id": "JID_ドラゴンナイト",
+    "name": "飞龙骑士",
+    "nameJa": "ドラゴンナイト",
+    "nameEn": "Wyvern Knight",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "飞行",
+    "move": 6,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "B+"
+      },
+      {
+        "type": "枪",
+        "maxRank": "B+"
+      },
+      {
+        "type": "斧",
+        "maxRank": "B+"
+      }
+    ],
+    "baseStats": {
+      "hp": 25,
+      "str": 9,
+      "mag": 1,
+      "dex": 8,
+      "spd": 9,
+      "def": 6,
+      "res": 5,
+      "lck": 3,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 20,
+      "str": 20,
+      "mag": 0,
+      "dex": 10,
+      "spd": 5,
+      "def": 20,
+      "res": 5,
+      "lck": 5,
+      "bld": 5
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 83,
+      "str": 46,
+      "mag": 31,
+      "dex": 43,
+      "spd": 38,
+      "def": 35,
+      "res": 22,
+      "lck": 25,
+      "bld": 18,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_急襲",
+      "name": "急袭",
+      "text": "从对方无法进入的地形发动攻击时\n速度+5"
+    },
+    "description": "骑着飞龙驰骋天际的高等骑士。\n能力优秀，但不善抵御弓术和魔法。"
+  },
+  {
+    "id": "JID_シーフ",
+    "name": "小偷",
+    "nameJa": "シーフ",
+    "nameEn": "Thief",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": false,
+    "isUnique": false,
+    "battleStyle": "隐秘",
+    "move": 5,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "短剑",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 5,
+      "mag": 0,
+      "dex": 10,
+      "spd": 10,
+      "def": 6,
+      "res": 2,
+      "lck": 2,
+      "bld": 4,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 0,
+      "dex": 20,
+      "spd": 15,
+      "def": 15,
+      "res": 5,
+      "lck": 15,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 60,
+      "str": 43,
+      "mag": 22,
+      "dex": 51,
+      "spd": 42,
+      "def": 33,
+      "res": 23,
+      "lck": 30,
+      "bld": 13,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_すり抜け",
+      "name": "穿越",
+      "text": "移动时可穿越敌人"
+    },
+    "description": "精通开锁的盗贼。\n动作灵活，擅长使用短剑。"
+  },
+  {
+    "id": "JID_ダンサー",
+    "name": "舞蹈家",
+    "nameJa": "ダンサー",
+    "nameEn": "Dancer",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": false,
+    "isUnique": true,
+    "battleStyle": "气功",
+    "move": 5,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "体术",
+        "maxRank": "A"
+      }
+    ],
+    "baseStats": {
+      "hp": 21,
+      "str": 5,
+      "mag": 1,
+      "dex": 8,
+      "spd": 8,
+      "def": 2,
+      "res": 5,
+      "lck": 5,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 10,
+      "mag": 0,
+      "dex": 5,
+      "spd": 15,
+      "def": 10,
+      "res": 20,
+      "lck": 20,
+      "bld": 0
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 64,
+      "str": 36,
+      "mag": 31,
+      "dex": 29,
+      "spd": 43,
+      "def": 24,
+      "res": 26,
+      "lck": 39,
+      "bld": 15,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_特別な踊り",
+      "name": "特别舞蹈",
+      "text": "对我方单位使用“起舞”时\n该单位技巧、速度、幸运+3，效果持续1回合"
+    },
+    "description": "舞姿曼妙的舞蹈家。\n能替伙伴打气，使其再次行动。"
+  },
+  {
+    "id": "JID_裏邪竜ノ娘",
+    "name": "邪龙之女",
+    "nameJa": "邪竜ノ娘",
+    "nameEn": "Fell Child",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": true,
+    "isUnique": true,
+    "battleStyle": "龙族",
+    "move": 5,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "枪",
+        "maxRank": "A"
+      },
+      {
+        "type": "特殊",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 5,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 5,
+      "lck": 5,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 10,
+      "str": 15,
+      "mag": 10,
+      "dex": 10,
+      "spd": 15,
+      "def": 15,
+      "res": 15,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 95,
+    "statCaps": {
+      "hp": 65,
+      "str": 39,
+      "mag": 30,
+      "dex": 32,
+      "spd": 45,
+      "def": 33,
+      "res": 31,
+      "lck": 37,
+      "bld": 13,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_裏邪竜ノ娘_兵種スキル",
+      "name": "抑制纹章气",
+      "text": "受到结合技攻击时\n所受伤害-20%"
+    },
+    "description": "继承邪龙血脉。\n手执长枪，能用龙石化成龙参战。"
+  },
+  {
+    "id": "JID_裏邪竜ノ子",
+    "name": "邪龙之子",
+    "nameJa": "邪竜ノ子",
+    "nameEn": "Fell Child",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": true,
+    "isUnique": true,
+    "battleStyle": "龙族",
+    "move": 5,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "斧",
+        "maxRank": "A"
+      },
+      {
+        "type": "特殊",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 5,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 5,
+      "lck": 5,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 15,
+      "str": 20,
+      "mag": 0,
+      "dex": 5,
+      "spd": 5,
+      "def": 20,
+      "res": 10,
+      "lck": 0,
+      "bld": 10
+    },
+    "growthTotal": 85,
+    "statCaps": {
+      "hp": 76,
+      "str": 46,
+      "mag": 13,
+      "dex": 30,
+      "spd": 33,
+      "def": 42,
+      "res": 20,
+      "lck": 19,
+      "bld": 13,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_裏邪竜ノ子_兵種スキル",
+      "name": "增进纹章气",
+      "text": "我军行动阶段开始时\n相邻我方单位的结合计量条+1"
+    },
+    "description": "继承邪龙血脉。\n手执战斧，能用龙石化成龙参战。"
+  },
+  {
+    "id": "JID_メリュジーヌ_味方",
+    "name": "美露莘",
+    "nameJa": "メリュジーヌ",
+    "nameEn": "Melusine",
+    "aliases": [],
+    "tier": "特殊",
+    "isDlc": true,
+    "isUnique": true,
+    "battleStyle": "飞行",
+    "move": 6,
+    "maxLevel": 40,
+    "weapons": [
+      {
+        "type": "剑",
+        "maxRank": "A"
+      },
+      {
+        "type": "魔法",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 22,
+      "str": 7,
+      "mag": 8,
+      "dex": 6,
+      "spd": 8,
+      "def": 6,
+      "res": 9,
+      "lck": 2,
+      "bld": 6,
+      "mov": 6
+    },
+    "growth": {
+      "hp": 10,
+      "str": 10,
+      "mag": 10,
+      "dex": 10,
+      "spd": 15,
+      "def": 10,
+      "res": 10,
+      "lck": 0,
+      "bld": 5
+    },
+    "growthTotal": 80,
+    "statCaps": {
+      "hp": 75,
+      "str": 40,
+      "mag": 39,
+      "dex": 33,
+      "spd": 35,
+      "def": 33,
+      "res": 36,
+      "lck": 27,
+      "bld": 12,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_魔法剣",
+      "name": "魔法剑",
+      "text": "使用剑攻击时，将依对手的\n“防守与魔防的平均值”来计算造成伤害"
+    },
+    "description": "驱使魔龙、妖艳的魔道骑士。\n以强大的魔法与剑技征服战场。"
+  },
+  {
+    "id": "JID_エンチャント",
+    "name": "附魔师",
+    "nameJa": "エンチャント",
+    "nameEn": "Enchanter",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": true,
+    "isUnique": false,
+    "battleStyle": "气功",
+    "move": 5,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "短剑",
+        "maxRank": "B+"
+      },
+      {
+        "type": "体术",
+        "maxRank": "B+"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 5,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 5,
+      "lck": 5,
+      "bld": 5,
+      "mov": 5
+    },
+    "growth": {
+      "hp": 5,
+      "str": 15,
+      "mag": 15,
+      "dex": 15,
+      "spd": 10,
+      "def": 5,
+      "res": 5,
+      "lck": 15,
+      "bld": 5
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 53,
+      "str": 25,
+      "mag": 25,
+      "dex": 43,
+      "spd": 39,
+      "def": 20,
+      "res": 22,
+      "lck": 42,
+      "bld": 11,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_輸送隊",
+      "name": "运输队",
+      "text": "可使用“运输队”指令\n来保管或取出武器和道具"
+    },
+    "description": "灵活运用道具作战的军医。\n除了能使用运输队，还擅长以战术支援伙伴。"
+  },
+  {
+    "id": "JID_マージカノン",
+    "name": "魔法加农炮兵",
+    "nameJa": "マージカノン",
+    "nameEn": "Mage Cannoneer",
+    "aliases": [],
+    "tier": "高级",
+    "isDlc": true,
+    "isUnique": false,
+    "battleStyle": "重装",
+    "move": 4,
+    "maxLevel": 20,
+    "weapons": [
+      {
+        "type": "特殊",
+        "maxRank": "S"
+      }
+    ],
+    "baseStats": {
+      "hp": 20,
+      "str": 5,
+      "mag": 5,
+      "dex": 5,
+      "spd": 5,
+      "def": 5,
+      "res": 5,
+      "lck": 5,
+      "bld": 5,
+      "mov": 4
+    },
+    "growth": {
+      "hp": 15,
+      "str": 10,
+      "mag": 0,
+      "dex": 15,
+      "spd": 5,
+      "def": 20,
+      "res": 5,
+      "lck": 10,
+      "bld": 10
+    },
+    "growthTotal": 90,
+    "statCaps": {
+      "hp": 73,
+      "str": 45,
+      "mag": 23,
+      "dex": 43,
+      "spd": 23,
+      "def": 49,
+      "res": 24,
+      "lck": 31,
+      "bld": 18,
+      "mov": 20
+    },
+    "classSkill": {
+      "id": "SID_全弾発射",
+      "name": "全弹发射",
+      "text": "可使用“全弹发射”指令\n在我军下个行动阶段开始时\n朝指定位置发动必中的范围攻击\n其代价是失去装备的武器"
+    },
+    "description": "随身携带着铁炮，能发射炮弹的重装步兵。\n宛如行动炮台，可从远处发动各种攻击。\n"
+  }
+]

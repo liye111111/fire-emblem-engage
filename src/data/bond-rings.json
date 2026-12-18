@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "RNID_紋章_シーダ_S",
+    "name": "希达",
+    "nameJa": "シーダ",
+    "nameEn": "Caeda",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_伝道師",
+      "name": "传道师",
+      "text": "受到敌人攻击时\n若自身的HP为50%以下，所受伤害-5"
+    },
+    "description": "异界阿卡奈亚陆地中塔利斯王国的公主。 驰骋于沙场上，个性活泼的女天马骑士，独具魅力，讨人喜爱。 与逃亡的马尔斯结识后，一路扶持他，并成为他的未婚妻。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_オグマ_S",
+    "name": "奥古马",
+    "nameJa": "オグマ",
+    "nameEn": "Ogma",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，侍奉塔利斯王室的佣兵队队长。 骁勇剽悍、身经百战的勇士，过去曾是名剑斗士。 剑斗士时期曾受希达公主的救命之恩，自此对希达尊敬爱慕、忠心不二。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_ナバール_S",
+    "name": "拿巴尔",
+    "nameJa": "ナバール",
+    "nameEn": "Navarre",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "dex": 2,
+      "spd": 1,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_必殺剣",
+      "name": "必杀剑",
+      "text": "自身发动攻击时\n若装备剑，必杀+10"
+    },
+    "description": "异界英雄之一，人称“赤色剑士”的用剑好手。 曾经是盗贼的护卫，手持“必杀剑”与马尔斯为敌。 拿女性没辙，曾说过“不砍女人”。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_マリク_S",
+    "name": "马利克",
+    "nameJa": "マリク",
+    "nameEn": "Merric",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "def": 1
+    },
+    "description": "异界英雄之一，人称“风之魔道士”的魔道天才。 在魔道都市卡达因留学，后来继承高等风魔法“埃克斯卡利伯”。 出身于阿利提亚王国贵族之家，是马尔斯王子的儿时玩伴。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_ミネルバ_S",
+    "name": "米奈娃",
+    "nameJa": "ミネルバ",
+    "nameEn": "Minerva",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "def": 1,
+      "lck": 2
+    },
+    "description": "异界阿卡奈亚陆地中马其顿王国的公主。 既高贵又英勇的女性，别名“赤色龙骑士”。 无法接受祖国与多鲁亚帝国联手，不惜背叛出走，与之对战。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_リンダ_S",
+    "name": "琳达",
+    "nameJa": "リンダ",
+    "nameEn": "Linde",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，拥有过人魔道天赋的少女。 阿卡奈亚王国大祭司米罗亚的女儿，性格强势。 继承亡父的高级光魔法“辉光”后，为报仇而讨伐加内夫。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_チキ_S",
+    "name": "琪姬",
+    "nameJa": "チキ",
+    "nameEn": "Tiki",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，神龙族公主。 将龙之力封入石中后化为人形的“龙族”之一。 曾遭到魔王加内夫操控，被马尔斯救助后成为他可靠的伙伴。 《暗黒竜と光の剣》《紋章の謎》等"
+  },
+  {
+    "id": "RNID_紋章_クリス_S",
+    "name": "克里斯",
+    "nameJa": "クリス",
+    "nameEn": "Kris",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "hp": 4,
+      "str": 1,
+      "dex": 1
+    },
+    "description": "异界英雄之一，马尔斯的护卫骑士。 来自阿利提亚王国，原隶属第七小队，后成为骑士。 从此保护马尔斯征战各地，在幕后护他周全。 《新・紋章の謎》"
+  },
+  {
+    "id": "RNID_紋章_カタリナ_S",
+    "name": "卡达丽娜",
+    "nameJa": "カタリナ",
+    "nameEn": "Katarina",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "def": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，见习军师。 为侍奉马尔斯而造访阿利提亚城，并与克里斯一起加入第七小队。 个性稳重，为伙伴着想，但心中藏着不为人知的秘密。 《新・紋章の謎》"
+  },
+  {
+    "id": "RNID_紋章_ローロー_S",
+    "name": "罗罗",
+    "nameJa": "ローロー",
+    "nameEn": "Legion",
+    "emblemId": "GID_マルス",
+    "emblemName": "马尔斯",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，隶属暗杀集团的狂战士。 总是戴着古怪的面具，战斗时会发出诡异的笑声。 有众多外貌一模一样的“兄弟”，会齐心协力暗杀目标。 《新・紋章の謎》"
+  },
+  {
+    "id": "RNID_聖戦_ディアドラ_S",
+    "name": "迪雅朵拉",
+    "nameJa": "ディアドラ",
+    "nameEn": "Deirdre",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "res": 2
+    },
+    "skill": {
+      "id": "SID_回復",
+      "name": "回复",
+      "text": "每回合回复5HP"
+    },
+    "description": "异界英雄之一，来自精灵森林的巫女。 被禁止与人接触的她与西格尔特相识后结为夫妻。 育有一子赛列斯，原本过着幸福无忧的生活，却遭到暗黑教团迫害，最终以悲剧收场。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_アーダン_S",
+    "name": "亚丹",
+    "nameJa": "アーダン",
+    "nameEn": "Arden",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 2,
+      "def": 1
+    },
+    "description": "异界英雄之一，侍奉西格尔特的重装骑士。 隶属希亚费公爵家旗下的“翠绿骑士团”。 战力高但机动性欠佳，身边的人都调侃他“又硬、又强、又慢”。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_アゼル_S",
+    "name": "艾泽尔",
+    "nameJa": "アゼル",
+    "nameEn": "Azelle",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "spd": 1,
+      "def": 1
+    },
+    "description": "异界尤格多拉尔陆地中格兰贝鲁王国贝尔特玛公爵家的勋爵。 传承魔法战士法拉血脉的圣战士后裔，擅长火焰魔法的善良青年。 为了拯救被掳走的心上人爱汀，他全力奋战。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_キュアン_S",
+    "name": "乔安",
+    "nameJa": "キュアン",
+    "nameEn": "Quan",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "spd": 1,
+      "def": 1
+    },
+    "description": "异界尤格多拉尔陆地中伦斯特王国的王子。 传承枪骑士诺华血脉的圣战士后裔，继承了“地枪盖伯尔加”。 西格尔特就读士官学校时结识的朋友，重视友情、富有正义感。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_エスリン_S",
+    "name": "艾丝琳",
+    "nameJa": "エスリン",
+    "nameEn": "Ethlyn",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "hp": 4,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界尤格多拉尔陆地中格兰贝鲁王国希亚费公爵家的女爵。 西格尔特的妹妹，稳重可靠且擅长照顾人。 嫁给其兄挚友乔安王子后，生下了阿尔缇娜和里弗。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_アイラ_S",
+    "name": "艾伊拉",
+    "nameJa": "アイラ",
+    "nameEn": "Ayra",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "spd": 1
+    },
+    "description": "异界尤格多拉尔陆地中伊扎克王国的公主。 剑术高超的女剑士，与西格尔特成为伙伴后并肩作战。 继承了剑圣──圣战士奥德的血脉，能炉火纯青地施展必杀奥义“流星剑”。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_ラケシス_S",
+    "name": "拉克西丝",
+    "nameJa": "ラケシス",
+    "nameEn": "Lachesis",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界尤格多拉尔陆地中诺狄恩王国的公主。 狮子王艾尔多尚的妹妹，美丽动人、品行高尚。 在她心目中，哥哥是最完美的男人。兄妹俩手足情深，于民间传为佳话。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_レヴィン_S",
+    "name": "雷文",
+    "nameJa": "レヴィン",
+    "nameEn": "Lewyn",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界尤格多拉尔陆地中西里西亚王国的王子。 传承风使赛提血脉的圣战士后裔，继承了“风魔法弗鲁赛提”。 是西格尔特的战友。西格尔特丧命后，仍继续守护其子赛列斯。 《聖戦の系譜》《トラキア776》"
+  },
+  {
+    "id": "RNID_聖戦_フュリー_S",
+    "name": "菲莉",
+    "nameJa": "フュリー",
+    "nameEn": "Erinys",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "mag": 1,
+      "dex": 2
+    },
+    "description": "异界英雄之一，效命于西里西亚王国的天马骑士。 人称“四天马骑士”的精锐士兵之一，为了寻找雷文王子奔走四方。 拥有过人的身手，但为人老实，容易受骗。 《聖戦の系譜》"
+  },
+  {
+    "id": "RNID_聖戦_セリス_S",
+    "name": "赛列斯",
+    "nameJa": "セリス",
+    "nameEn": "Seliph",
+    "emblemId": "GID_シグルド",
+    "emblemName": "西格尔特",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "def": 1
+    },
+    "skill": {
+      "id": "SID_百戦練磨",
+      "name": "身经百战",
+      "text": "自身发动攻击时，每打倒1个敌人，必杀+1\n（上限为+10，效果持续至该战斗结束为止）"
+    },
+    "description": "异界英雄之一，人称“光之勋爵”的青年。 西格尔特与迪雅朵拉之子，继承了圣战士巴尔德的血脉。 率领叛军反抗格兰贝鲁帝国，成为尤格多拉尔陆地的救世主。 《聖戦の系譜》《トラキア776》"
+  },
+  {
+    "id": "RNID_外伝_アルム_S",
+    "name": "阿雷武",
+    "nameJa": "アルム",
+    "nameEn": "Alm",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "def": 1
+    },
+    "skill": {
+      "id": "SID_風薙ぎ",
+      "name": "疾风横扫",
+      "text": "使用剑攻击时，一定几率使对方无法反击\n（几率为“幸运”%）"
+    },
+    "description": "拯救了异界瓦伦西亚陆地的英雄。 富有正义感的少年，左手上有圣痕，是预言中的勇士。 与赛莉卡是儿时玩伴，在旅行途中重逢后合力对抗邪神多玛。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_エフィ_S",
+    "name": "艾菲",
+    "nameJa": "エフィ",
+    "nameEn": "Faye",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "mag": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，爱慕阿雷武的少女。 来自阿雷武长大的拉姆村，两人是儿时玩伴。 从小便倾心于阿雷武，梦想是与他共度一生。 《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_ルカ_S",
+    "name": "卢卡",
+    "nameJa": "ルカ",
+    "nameEn": "Lukas",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 1,
+      "def": 2
+    },
+    "description": "异界英雄之一，索菲亚解放军的士兵。 举止稳重的青年，引导阿雷武加入了解放军。 虽出身贵族，却不拘泥于家世，待人一律彬彬有礼。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_シルク_S",
+    "name": "希尔科",
+    "nameJa": "シルク",
+    "nameEn": "Silque",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，信奉女神美拉的虔诚修女。 曾遭盗贼俘虏，在阿雷武的帮助下重获自由，并与阿雷武成为伙伴。 坚定地信仰着美拉，盼望着美拉的教诲能拯救受苦受难的百姓。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_デューテ_S",
+    "name": "迪优特",
+    "nameJa": "デューテ",
+    "nameEn": "Delthea",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "spd": 1,
+      "res": 1
+    },
+    "description": "异界英雄之一，性格开朗的魔道士。 在阿雷武的帮助下摆脱了敌军妖术师的操控，并与阿雷武成为伙伴。 出身于边境村落，不喜欢乡下，梦想是与城里人结下良缘。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_メイ_S",
+    "name": "梅伊",
+    "nameJa": "メイ",
+    "nameEn": "Mae",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "spd": 1,
+      "res": 1
+    },
+    "skill": {
+      "id": "SID_轟雷",
+      "name": "轰雷",
+      "text": "使用雷电、狂雷、托隆攻击时\n伤害为120%"
+    },
+    "description": "异界英雄之一，朝气蓬勃的少女魔道士。 来自诺瓦岛的修道院，与赛莉卡一同踏上旅程，前往美拉神殿。 十分敬慕赛莉卡，时而站在仆从的立场上，时而站在友人的立场上扶持着她。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_ジェニー_S",
+    "name": "杰妮",
+    "nameJa": "ジェニー",
+    "nameEn": "Genny",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "res": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，温文尔雅的修女。 原本侍奉于诺瓦岛上的修道院，后决心与赛莉卡一同踏上旅程。 喜欢悠悠哉哉地过日子，爱好是在家里看书或撰写故事。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_セーバー_S",
+    "name": "赛巴",
+    "nameJa": "セーバー",
+    "nameEn": "Saber",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "res": 1
+    },
+    "description": "异界英雄之一，本领高强的佣兵。 为了横渡海盗肆虐的海洋，赛莉卡所雇佣的保镖。 是个看重金钱的无赖，但也有和善的一面，在旅途上一路劝导并守护初出茅庐的赛莉卡。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_バルボ_S",
+    "name": "巴尔博",
+    "nameJa": "バルボ",
+    "nameEn": "Valbar",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "def": 1
+    },
+    "description": "异界英雄之一，实力过人的重装战士。 身世悲惨，家人惨死于海盗之手，一心为复仇而战。 性格豪爽，擅长照顾人，颇受伙伴仰慕。 《外伝》《Echoes》"
+  },
+  {
+    "id": "RNID_外伝_コンラート_S",
+    "name": "孔拉特",
+    "nameJa": "コンラート",
+    "nameEn": "Conrad",
+    "emblemId": "GID_セリカ",
+    "emblemName": "赛莉卡",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "dex": 2,
+      "def": 1
+    },
+    "description": "异界英雄之一，充满谜团的蒙面骑士。 总是在赛莉卡陷入危机之际，挺身相救。 将样貌藏于白色面具之下，无人知晓其真实身分。 《Echoes》"
+  },
+  {
+    "id": "RNID_暁_サザ_S",
+    "name": "萨札",
+    "nameJa": "サザ",
+    "nameEn": "Sothe",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "dex": 2,
+      "spd": 1,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_瞬殺",
+      "name": "瞬杀",
+      "text": "一定几率使对方的HP变为1（部分强敌除外）\n（几率为“技巧÷2”%）"
+    },
+    "description": "异界英雄之一，米卡雅的义弟。 义贼团“晓团”的成员，致力于拯救遭帝国压迫的人民。 以义弟的身分与米卡雅一同长大，虽然没有血缘关系，却比谁都重视米卡雅。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_ニケ_S",
+    "name": "妮凯",
+    "nameJa": "ニケ",
+    "nameEn": "Nailah",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "def": 1,
+      "lck": 1
+    },
+    "description": "异界堤里乌斯陆地中哈塔莉王国的女王。 拉古兹之一，能变身为巨狼，拥有能将所视之人变成石头的“邪眼”。 与倒在沙漠中的赛利诺斯王国王子拉菲鲁相遇后，两人结为连理。 《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_エリンシア_S",
+    "name": "艾琳西亚",
+    "nameJa": "エリンシア",
+    "nameEn": "Elincia",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "skill": {
+      "id": "SID_慈悲",
+      "name": "慈悲",
+      "text": "对敌人造成致命伤害时\n使其HP剩下1"
+    },
+    "description": "异界堤里乌斯陆地中克里米亚王国的女王。 为人清廉，忠贞爱国，深受百姓爱戴。 心地善良、厌恶争斗，甚至曾在战场上卸下武器，要求停战。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_リアーネ_S",
+    "name": "莉娅妮",
+    "nameJa": "リアーネ",
+    "nameEn": "Leanne",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "res": 1,
+      "lck": 2
+    },
+    "description": "异界堤里乌斯陆地中赛利诺斯王国的公主。 祖国毁于暴徒之手，本人却奇迹似地生还，是唯一的幸存者。 拥有一颗清澈透明、纯真无瑕的心，能以咒歌抚慰疲惫的伙伴。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_ネフェニー_S",
+    "name": "涅菲妮",
+    "nameJa": "ネフェニー",
+    "nameEn": "Nephenee",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "res": 1
+    },
+    "description": "异界英雄之一，克里米亚王国的士兵。 出身农村，为了拯救祖国，成为义勇兵参战。 沉默寡言、谦虚稳重，有着强烈的爱国心。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_サナキ_S",
+    "name": "莎娜琪",
+    "nameJa": "サナキ",
+    "nameEn": "Sanaki",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界堤里乌斯陆地中贝格尼昂帝国的领导人。 第37代皇帝，能听见女神神谕的“神使”。 年纪轻轻便意志坚定、品性高洁，将大国治理得井井有条。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_ネサラ_S",
+    "name": "涅沙罗",
+    "nameJa": "ネサラ",
+    "nameEn": "Naesala",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界堤里乌斯陆地中奇尔沃斯王国的国王。 可变身战斗的“拉古兹”之一，能化身为乌鸦的鸟翼族鸦之民首领。 老谋深算，总是以自己的国家利益为优先。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_ティバーン_S",
+    "name": "狄邦",
+    "nameJa": "ティバーン",
+    "nameEn": "Tibarn",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "def": 1
+    },
+    "description": "异界堤里乌斯陆地中菲尼奇斯王国的国王。 可变身战斗的“拉古兹”之一，能化身为老鹰的鸟翼族鹰之民首领。 凭借实力与声望吸引了许多志同道合的伙伴，人称“鹰王”。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_カイネギス_S",
+    "name": "凯内基斯",
+    "nameJa": "カイネギス",
+    "nameEn": "Caineghis",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "lck": 1
+    },
+    "description": "异界堤里乌斯陆地中加利亚王国的国王。 可变身战斗的“拉古兹”之一，能化身为虎、猫的“兽牙族”首领。 骁勇善战、深谋远虑，致力于让贝欧克与拉古兹建立友谊。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_暁_漆黒の騎士_S",
+    "name": "漆黑骑士",
+    "nameJa": "漆黒の騎士",
+    "nameEn": "Black Knight",
+    "emblemId": "GID_ミカヤ",
+    "emblemName": "米卡雅",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "def": 2
+    },
+    "description": "异界英雄之一，戴因王国最强的大将。 人称“四骏”的精锐之一，全身包覆漆黑铠甲，所向披靡。 杀害了佣兵团团长格莱尔，与团长之子艾克展开生死激战。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_封印_リリーナ_S",
+    "name": "莉莉娜",
+    "nameJa": "リリーナ",
+    "nameEn": "Lilina",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_業火",
+      "name": "业火",
+      "text": "使用火焰、狂焰、火山爆焰攻击时\n伤害为120%"
+    },
+    "description": "异界埃列布陆地中吕基亚地区的奥斯提亚侯爵家的女爵。 魔道天赋惊人的天才少女，是罗伊的儿时玩伴。 以勇猛闻名的海克托尔之女，外表惹人怜爱，内心无比坚强。 《封印の剣》《烈火の剣》"
+  },
+  {
+    "id": "RNID_封印_ウォルト_S",
+    "name": "伍尔特",
+    "nameJa": "ウォルト",
+    "nameEn": "Wolt",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "spd": 1
+    },
+    "description": "异界英雄之一，侍奉罗伊的弓箭手。 性格开朗，努力向上，为成为配得上罗伊的家臣尽心尽力。 母亲是罗伊的乳母，因此和罗伊是同乳兄弟。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_ディーク_S",
+    "name": "迪克",
+    "nameJa": "ディーク",
+    "nameEn": "Dieck",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "dex": 1
+    },
+    "skill": {
+      "id": "SID_剛腕",
+      "name": "铁腕",
+      "text": "使用猛击武器攻击时，命中+20"
+    },
+    "description": "异界英雄之一，费雷侯爵家的佣兵。 佣兵团团长，深受伙伴信赖。 曾为剑斗士，名扬斗技场。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_ルゥ_S",
+    "name": "鲁格",
+    "nameJa": "ルゥ",
+    "nameEn": "Lugh",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，正直的少年。 在孤儿院长大的双胞胎哥哥，是擅长理魔法的魔道士。 心地善良，为守护重要之人决心挺身而战。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_ルトガー_S",
+    "name": "路特加",
+    "nameJa": "ルトガー",
+    "nameEn": "Rutger",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "spd": 1
+    },
+    "description": "异界英雄之一，孤傲寡言的剑士。 遭伯尔尼王国灭族后，为复仇而战。 起初受人雇佣与罗伊为敌，得知罗伊也在对抗伯尔尼后倒戈。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_フィル_S",
+    "name": "菲尔",
+    "nameJa": "フィル",
+    "nameEn": "Fir",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，以剑为生的少女。 人称“剑姬”的女剑士卡菈之女，因崇拜母亲而踏上修行之旅。 认真勤勉，但因为对人不设防，曾一度受骗，当过海盗的爪牙。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_レイ_S",
+    "name": "雷伊",
+    "nameJa": "レイ",
+    "nameEn": "Raigh",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 2,
+      "res": 1
+    },
+    "description": "异界英雄之一，早熟的少年。 在孤儿院长大的双胞胎弟弟，是擅长暗魔法的萨满巫师。 说话毒辣，实际上很为家人着想，为了替院长复仇而战。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_セシリア_S",
+    "name": "瑟西莉亚",
+    "nameJa": "セシリア",
+    "nameEn": "Cecilia",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 2,
+      "res": 1
+    },
+    "description": "异界英雄之一，伊特鲁里亚王国的将军。 人称“三军将”的名将之一，是统率魔道士的“魔道军将”。 冰雪聪明，是传授罗伊战斗之法的师父。 《封印の剣》"
+  },
+  {
+    "id": "RNID_封印_ソフィーヤ_S",
+    "name": "苏菲亚",
+    "nameJa": "ソフィーヤ",
+    "nameEn": "Sophia",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "mag": 1,
+      "res": 2
+    },
+    "description": "异界英雄之一，充满神秘气息的萨满巫师。 拥有常人无法企及的神奇力量，能够预知未来。 指引罗伊前往自己的故乡──人龙共处的“纳巴塔村落”。 《封印の剣》《烈火の剣》"
+  },
+  {
+    "id": "RNID_封印_ファ_S",
+    "name": "法",
+    "nameJa": "ファ",
+    "nameEn": "Fae",
+    "emblemId": "GID_ロイ",
+    "emblemName": "罗伊",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，神龙族的幸存者。 “龙族”之一。为避人耳目，隐居于纳巴塔的隐密村落中。 外表是天真烂漫的年幼孩童，实际上已年过数百岁。 《封印の剣》《烈火の剣》"
+  },
+  {
+    "id": "RNID_トラキア_ナンナ_S",
+    "name": "南娜",
+    "nameJa": "ナンナ",
+    "nameEn": "Nanna",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，拉克西丝女王之女。 和里弗王子一起在伦斯特骑士芬恩的养育下长大。 拥有遗传自母亲的美貌与高贵气质，与伙伴一起为了解放色雷斯而战。 《聖戦の系譜》《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_フィン_S",
+    "name": "芬恩",
+    "nameJa": "フィン",
+    "nameEn": "Finn",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "skill": {
+      "id": "SID_祈り",
+      "name": "祈祷",
+      "text": "受到致命伤害时\n会根据“幸运”%的几率\n回避攻击。（最多50%）"
+    },
+    "description": "异界英雄之一，侍奉里弗的骑士。 伦斯特王国的忠臣，辅佐乔安与里弗两代王子。 带着里弗逃离沦陷的伦斯特王城，并将他悉心抚养长大。 《聖戦の系譜》《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_オーシン_S",
+    "name": "奥辛",
+    "nameJa": "オーシン",
+    "nameEn": "Osian",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "spd": 1,
+      "lck": 1,
+      "bld": 2
+    },
+    "description": "异界英雄之一，费亚纳义勇军的斧战士。 年轻气盛、充满自信的青年，擅长掷斧技“布极”。 容易冲动、行事莽撞，但性格爽朗，是军中的开心果。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_アスベル_S",
+    "name": "亚斯贝尔",
+    "nameJa": "アスベル",
+    "nameEn": "Asbel",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，擅长风魔法的魔道士。 玛奇团团长赛提的弟子，在团长身边学习各种知识。 年幼时曾遇见里弗王子，并发誓“要夺回色雷斯”。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_シヴァ_S",
+    "name": "席巴",
+    "nameJa": "シヴァ",
+    "nameEn": "Shiva",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，流浪剑士。 一身黑衣，操控“必杀剑”的剑术高手。 冷酷无情，但并非毫无血泪，厌恶不珍惜自己性命的人。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_オルエン_S",
+    "name": "欧尔玟",
+    "nameJa": "オルエン",
+    "nameEn": "Olwen",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_ダイムサンダ",
+      "name": "神雷",
+      "text": "自身使用雷电攻击时\n将连续攻击2次\n（狂雷、托隆除外）"
+    },
+    "description": "异界英雄之一，为人认真的魔法骑士。 侍奉弗立吉家的军人，兄长是名将莱茵哈特。 为人率真耿直，得知所属军队的残忍行径后，毅然离开。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_マリータ_S",
+    "name": "玛丽塔",
+    "nameJa": "マリータ",
+    "nameEn": "Mareeta",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，费亚纳义勇军的剑士。 义勇军首领爱薇尔的养女，擅长剑术且好胜心强。 继承剑圣奥德的血脉，精通必杀奥义“月光剑”与“流星剑”。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_リノアン_S",
+    "name": "莉诺安",
+    "nameJa": "リノアン",
+    "nameEn": "Linoan",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界尤格多拉尔陆地中色雷斯半岛的塔拉公爵家的女爵。 温柔聪慧，代替亡父担任城塞都市塔拉的市长。 继承了圣战士之一圣者赫姆的血脉，为反抗帝国暴政，与里弗并肩作战。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_サラ_S",
+    "name": "莎拉",
+    "nameJa": "サラ",
+    "nameEn": "Sara",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 2,
+      "spd": 1
+    },
+    "description": "异界英雄之一，拥有神奇力量的修女。 感受到里弗的呼唤，与他成为伙伴并鼎力相助。 罗普托教团大司教曼福洛伊的孙女，但她很讨厌祖父。 《トラキア776》"
+  },
+  {
+    "id": "RNID_トラキア_セティ_S",
+    "name": "赛提",
+    "nameJa": "セティ",
+    "nameEn": "Ced",
+    "emblemId": "GID_リーフ",
+    "emblemName": "里弗",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界尤格多拉尔陆地中西里西亚王国的王子。 雷文之子，继承了圣战士的血脉以及“风魔法弗鲁赛提”。 为了拯救百姓，成立反帝国组织“玛奇团”，是人民口中的“勇者”。 《聖戦の系譜》《トラキア776》"
+  },
+  {
+    "id": "RNID_覚醒_クロム_S",
+    "name": "库洛武",
+    "nameJa": "クロム",
+    "nameEn": "Chrom",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "dex": 1,
+      "spd": 1
+    },
+    "skill": {
+      "id": "SID_王の器",
+      "name": "帝王之才",
+      "text": "存在发动几率的特技，其发动率+5%"
+    },
+    "description": "异界英雄之一，伊里斯圣王国的王子。 英雄王的后裔，为了保护国家，成立自卫团，为国报效。 与军师鲁弗莱、女儿露琪娜等人一同对抗企图毁灭世界的邪龙津利。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_リズ_S",
+    "name": "莉兹",
+    "nameJa": "リズ",
+    "nameEn": "Lissa",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "res": 1,
+      "lck": 2
+    },
+    "skill": {
+      "id": "SID_いやしの心",
+      "name": "治愈之心",
+      "text": "使用杖回复我方单位时\nHP回复量+5"
+    },
+    "description": "异界英雄之一，伊里斯圣王国的公主。 无论对谁都一视同仁的少女。身为库洛武自卫团的一员，贡献良多。 自卫团中的开心果，是军中最爱蹦蹦跳跳的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_ガイア_S",
+    "name": "盖亚",
+    "nameJa": "ガイア",
+    "nameEn": "Gaius",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，伊里斯圣王国的盗贼。 沉着冷静，只要能拿到酬劳，基本上什么委托都接。 喜欢甜食，全身上下藏着糖果。是军中最常流鼻血的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_ティアモ_S",
+    "name": "蒂亚莫",
+    "nameJa": "ティアモ",
+    "nameEn": "Cordelia",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "def": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，伊里斯圣王国的天马骑士。 拥有万人称羡的美貌，凡事都难不倒她的天才少女。 明知没有结果，仍对库洛武王子芳心暗许，是军中最常叹气的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_ノノ_S",
+    "name": "侬侬",
+    "nameJa": "ノノ",
+    "nameEn": "Nowi",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "def": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，天真无邪的幼龙。 幻化成人形的“龙族”之一。看上去年幼，实际上已年过千岁。 喜欢与同伴玩耍，是军中起床最晚的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_サーリャ_S",
+    "name": "撒拉",
+    "nameJa": "サーリャ",
+    "nameEn": "Tharja",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 2,
+      "def": 1
+    },
+    "description": "异界英雄之一，佩莱吉亚王国的咒术师。 阴沉、善妒，时常独自钻研诡异的咒术。 是军中身材最姣好的人，爱慕鲁弗莱，认为另一半非他不可。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_ウード_S",
+    "name": "伍德",
+    "nameJa": "ウード",
+    "nameEn": "Owain",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "mag": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，莉兹之子。 来自未来的少年少女之一，继承了圣王的血脉，身上有“圣痕”。 爱耍帅，享受万众瞩目的感觉。是军中最容易热血沸腾的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_アズール_S",
+    "name": "阿兹尔",
+    "nameJa": "アズール",
+    "nameEn": "Inigo",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，奥利薇之子。 来自未来的少年少女之一，亲切友善、开朗活泼。 喜欢搭讪女孩子，是军中最爱晚上出去溜达的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_セレナ_S",
+    "name": "瑟琳娜",
+    "nameJa": "セレナ",
+    "nameEn": "Severa",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "spd": 1,
+      "def": 1
+    },
+    "description": "异界英雄之一，蒂亚莫之女。 来自未来的少年少女之一，性格好强，态度高傲。 会装可爱、耍小心机，是军中最常乱买东西的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_覚醒_マーク_S",
+    "name": "马可",
+    "nameJa": "マーク",
+    "nameEn": "Morgan",
+    "emblemId": "GID_ルキナ",
+    "emblemName": "露琪娜",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，鲁弗莱之子。 来自未来的少年少女之一，梦想是成为像鲁弗莱一样的军师。 虽失去记忆，但朝气蓬勃，是军中最自由奔放的人。 《覚醒》"
+  },
+  {
+    "id": "RNID_烈火_エリウッド_S",
+    "name": "艾利乌德",
+    "nameJa": "エリウッド",
+    "nameEn": "Eliwood",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "lck": 2
+    },
+    "skill": {
+      "id": "SID_引き寄せ",
+      "name": "拉近",
+      "text": "可使用“拉近”指令\n将相邻我方单位移动至自身位置\n且自身也移动1格"
+    },
+    "description": "异界埃列布陆地中吕基亚地区的费雷侯爵家的勋爵。 正直坦率的青年，为寻找失踪的父亲而踏上旅途。 被卷入奸贼的巨大阴谋后，与海克托尔、琳一同挺身奋战。 《封印の剣》《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_ヘクトル_S",
+    "name": "海克托尔",
+    "nameJa": "ヘクトル",
+    "nameEn": "Hector",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "def": 1
+    },
+    "description": "异界埃列布陆地中吕基亚地区的奥斯提亚侯爵家的勋爵。 性格豪爽，擅长用斧，以独树一帜的招式战斗，实力非凡。 从小认识艾利乌德，互相发誓终生为友。 《封印の剣》《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_フロリーナ_S",
+    "name": "芙罗利娜",
+    "nameJa": "フロリーナ",
+    "nameEn": "Florina",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，伊利亚地区的见习天马骑士。 性格温顺的少女，心地善良，热爱动物。 胆小内向，不擅长与男性相处，却为了挚友琳一同踏上了旅途。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_ドルカス_S",
+    "name": "多尔卡斯",
+    "nameJa": "ドルカス",
+    "nameEn": "Dorcas",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "dex": 1
+    },
+    "description": "异界英雄之一，边境村落的战士。 为赚取妻子的医药费，而沦为山贼团的爪牙。 受琳救助后成为伙伴。性格稳重，爱护家人。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_セーラ_S",
+    "name": "赛拉",
+    "nameJa": "セーラ",
+    "nameEn": "Serra",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "spd": 1,
+      "res": 1,
+      "lck": 2
+    },
+    "description": "异界英雄之一，侍奉奥斯提亚侯爵家的修女。 擅长钻营的精明之人，为了向权贵卖人情而成为琳的伙伴。 我行我素，常把人耍得团团转，却令人讨厌不起来的少女。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_マシュー_S",
+    "name": "马修",
+    "nameJa": "マシュー",
+    "nameEn": "Matthew",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，侍奉奥斯提亚侯爵家的密探。 性格爽朗洒脱，平易近人。 乍看轻浮，其实是个默默干活的敬业之人，总能准确无误地完成任务。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_レベッカ_S",
+    "name": "蕾贝卡",
+    "nameJa": "レベッカ",
+    "nameEn": "Rebecca",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，某村落的村长之女。 为报答艾利乌德救助村落之恩，成为伙伴，替他战斗效命。 性格开朗又温柔，长年狩猎练就了高超的箭术。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_ニニアン_S",
+    "name": "尼尼安",
+    "nameJa": "ニニアン",
+    "nameEn": "Ninian",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "spd": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，旅行中的舞者。 遭遇盗贼袭击时被艾利乌德与琳所救，之后成为朋友。 看似纤弱，身上却隐藏着能让世界天翻地覆的巨大秘密。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_ニノ_S",
+    "name": "妮诺",
+    "nameJa": "ニノ",
+    "nameEn": "Nino",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 2,
+      "res": 1
+    },
+    "skill": {
+      "id": "SID_ギガスカリバー",
+      "name": "纪加斯卡利伯",
+      "text": "使用埃克斯卡利伯攻击时\n伤害增为120%"
+    },
+    "description": "异界英雄之一，温柔善良的见习魔道士。 暗杀集团“黑牙”首领之女，因被母亲冷落而渴求被爱。 非常重视团内的伙伴，将他们视为家人。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_烈火_ジャファル_S",
+    "name": "贾法尔",
+    "nameJa": "ジャファル",
+    "nameEn": "Jaffar",
+    "emblemId": "GID_リン",
+    "emblemName": "琳",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，暗杀集团“黑牙”的暗杀者。 人称“四牙”的精锐之一，别名“死神”。 情感匮乏的冷酷杀手，在与妮诺相处的过程中逐渐理解人心。 《烈火の剣》"
+  },
+  {
+    "id": "RNID_蒼炎_ミスト_S",
+    "name": "密丝特",
+    "nameJa": "ミスト",
+    "nameEn": "Mist",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "spd": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的操杖士。 艾克的妹妹，拥有纯洁心灵的善良女孩。 积极勤快地照顾大家，总是为哥哥和团员着想。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_ティアマト_S",
+    "name": "狄亚马特",
+    "nameJa": "ティアマト",
+    "nameEn": "Titania",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的副团长。 曾为克里米亚王宫效命，是擅长用斧的资深骑士。 沉静内敛的女子，时而像母亲，时而又像姐姐般照顾艾克与团员。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_シノン_S",
+    "name": "席诺",
+    "nameJa": "シノン",
+    "nameEn": "Shinon",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "def": 1
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的弓箭手。 佣兵团的资深团员，技艺高超，百发百中。 爱讽刺人，讲话尖酸刻薄，但也有会照顾人的一面。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_ガトリー_S",
+    "name": "嘉德列",
+    "nameJa": "ガトリー",
+    "nameEn": "Gatrie",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "def": 2
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的重步兵。 有时会得意忘形，但是个老好人。将同为佣兵的席诺视为大哥。 拿女性没辙，动不动就坠入情网，常常失恋却越挫越勇。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_セネリオ_S",
+    "name": "塞涅里欧",
+    "nameJa": "セネリオ",
+    "nameEn": "Soren",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "dex": 2,
+      "res": 1
+    },
+    "skill": {
+      "id": "SID_旋風",
+      "name": "旋风",
+      "text": "使用烈风攻击时，一定几率连续攻击2次\n（几率为“技巧”%）"
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的魔道士。 拥有冷静的判断力，擅长收集情报，相当于团中参谋。 不擅长交际，与他人保持距离，但是十分信赖艾克。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_ワユ_S",
+    "name": "瓦育",
+    "nameJa": "ワユ",
+    "nameEn": "Mia",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_体当たり",
+      "name": "冲撞",
+      "text": "可使用“冲撞”指令\n推动体格小于自身的相邻我方单位\n使其移动1格"
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的剑士。 心思单纯，直来直往，坦率不做作的活泼少女。 一心想磨炼剑术，只要发现高手，就想一较高下。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_イレース_S",
+    "name": "伊蕾思",
+    "nameJa": "イレース",
+    "nameEn": "Ilyana",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "res": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，擅长雷魔法的魔道士。 原本与旅行商人同行，意外被卷入战斗后加入艾克一伙。 外表娇小纤弱，却是个大胃王，总是饿着肚子。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_レテ_S",
+    "name": "蕾媞",
+    "nameJa": "レテ",
+    "nameEn": "Lethe",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，加利亚王国的兽牙战士。 可变身战斗的“拉古兹”之一，能化身为巨猫的兽牙族少女。 厌恶身为“贝欧克”的艾克等人，对其抱持敌意，却依然奉王命与他们合作。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_ライ_S",
+    "name": "莱伊",
+    "nameJa": "ライ",
+    "nameEn": "Ranulf",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "def": 1
+    },
+    "description": "异界英雄之一，加利亚王国的兽牙战士。 可变身战斗的“拉古兹”之一，能化身为巨猫的随和青年。 看上去人畜无害，其实身手非凡，担任大队长统率兽牙战士。 《蒼炎の軌跡》《暁の女神》"
+  },
+  {
+    "id": "RNID_蒼炎_グレイル_S",
+    "name": "格莱尔",
+    "nameJa": "グレイル",
+    "nameEn": "Greil",
+    "emblemId": "GID_アイク",
+    "emblemName": "艾克",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "def": 1,
+      "bld": 1
+    },
+    "description": "异界英雄之一，格莱尔佣兵团的第一任团长。 广受信赖的一流佣兵，战斗技巧绝佳。 身为艾克与密丝特的父亲，也将团员视为家人。 《蒼炎の軌跡》"
+  },
+  {
+    "id": "RNID_風花_エーデルガルト_S",
+    "name": "艾黛尔贾特",
+    "nameJa": "エーデルガルト",
+    "nameEn": "Edelgard",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 2,
+      "def": 1
+    },
+    "skill": {
+      "id": "SID_閃花",
+      "name": "闪花",
+      "text": "自身发动攻击时\n一定几率使对方陷入冰封状态\n（几率为“造成总伤害”%）"
+    },
+    "description": "异界之地芙朵拉中阿德剌斯忒亚帝国的皇女。 就读于加尔古·玛库大修道院的士官学校，担任黑鹫学级的级长。 意志坚定的高贵少女，期盼能够改革世界。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_フェルディナント_S",
+    "name": "菲尔迪南特",
+    "nameJa": "フェルディナント",
+    "nameEn": "Ferdinand",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，艾吉尔公爵家的嫡子。 黑鹫学级的学生，以自己的贵族身分为傲。 好胜心很强，将皇女艾黛尔贾特视为劲敌。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_ベルナデッタ_S",
+    "name": "贝尔娜提塔",
+    "nameJa": "ベルナデッタ",
+    "nameEn": "Bernadetta",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "dex": 2,
+      "spd": 1
+    },
+    "description": "异界英雄之一，瓦立伯爵家的独生女。 黑鹫学级的学生，十分怕生。 严苛的教育导致她足不出户，上课以外的时间几乎都窝在房里。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_ディミトリ_S",
+    "name": "帝弥托利",
+    "nameJa": "ディミトリ",
+    "nameEn": "Dimitri",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 2,
+      "dex": 1
+    },
+    "skill": {
+      "id": "SID_幻月",
+      "name": "幻月",
+      "text": "可使用“幻月”指令\n与相邻敌人战斗后\n自身朝敌人反向移动1格"
+    },
+    "description": "异界之地芙朵拉中法嘉斯神圣王国的王子。 就读于加尔古·玛库大修道院的士官学校，担任青狮子学级的级长。 彬彬有礼的正直青年，内心深藏着不为人知的黑暗面。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_フェリクス_S",
+    "name": "菲力克斯",
+    "nameJa": "フェリクス",
+    "nameEn": "Felix",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "str": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，伏拉鲁达力乌斯公爵家的嫡子。 青狮子学级的学生，是帝弥托利的儿时玩伴。 一心想磨练自己的剑术，遇见强劲的对手就想较量一番。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_イングリット_S",
+    "name": "英谷莉特",
+    "nameJa": "イングリット",
+    "nameEn": "Ingrid",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "spd": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，贾拉提雅伯爵家的千金。 青狮子学级的学生，性格认真且稳重。 对骑士精神心怀憧憬，梦想有朝一日自己也能成为骑士。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_クロード_S",
+    "name": "库罗德",
+    "nameJa": "クロード",
+    "nameEn": "Claude",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "dex": 2,
+      "spd": 1,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_風神",
+      "name": "风神",
+      "text": "自身的HP为最大值时\n弓的射程+1"
+    },
+    "description": "异界之地芙朵拉中，雷斯塔诸侯同盟盟主里刚公爵家的嫡子。 就读于加尔古·玛库大修道院的士官学校，担任金鹿学级的级长。 给人的感觉有些难以捉摸，但很好相处。也有思虑周详、精明干练的一面。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_ラファエル_S",
+    "name": "拉斐尔",
+    "nameJa": "ラファエル",
+    "nameEn": "Raphael",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 1,
+      "def": 1
+    },
+    "description": "异界英雄之一，雷斯塔商人家的儿子。 金鹿学级的学生，是个体魄强健的大胃王。 不爱听课，热衷于锻炼体魄，为了成为独当一面的骑士而不懈努力。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_リシテア_S",
+    "name": "莉丝缇亚",
+    "nameJa": "リシテア",
+    "nameEn": "Lysithea",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "dex": 1,
+      "spd": 1
+    },
+    "description": "异界英雄之一，科迪利亚伯爵家的长女。 金鹿学级的学生，认真努力，拥有过人的魔道天赋。 热爱甜食，害怕鬼怪，非常讨厌被当成小孩对待。 《风花雪月》"
+  },
+  {
+    "id": "RNID_風花_フレン_S",
+    "name": "芙莲",
+    "nameJa": "フレン",
+    "nameEn": "Flayn",
+    "emblemId": "GID_ベレト",
+    "emblemName": "贝雷特",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "dex": 1,
+      "res": 1
+    },
+    "description": "异界英雄之一，赛罗司圣教会大司教辅佐西提司的妹妹。 并非士官学校的学生，在哥哥的监护下住在大修道院。 不知人间烟火，对万物充满好奇心。 《风花雪月》"
+  },
+  {
+    "id": "RNID_IF_アクア_S",
+    "name": "阿库娅",
+    "nameJa": "アクア",
+    "nameEn": "Azura",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，暗夜王国的公主，被人掳走后在白夜王国长大。 情绪鲜少有起伏，散发着一股梦幻缥缈的气质。 擅长歌舞的“歌姬”，以长枪与舞蹈为武器，活跃于战场。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_リョウマ_S",
+    "name": "龙马",
+    "nameJa": "リョウマ",
+    "nameEn": "Ryoma",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_武士道",
+      "name": "武士道",
+      "text": "自身的等级高于对方时\n必杀+10、造成伤害+2、所受伤害-2"
+    },
+    "description": "异界白夜王国的第一王子。 下任白夜国王，刀神器“雷神刀”的继承人。 推崇武士精神，充满斗志、百折不挠的武士。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_ヒノカ_S",
+    "name": "火乃香",
+    "nameJa": "ヒノカ",
+    "nameEn": "Hinoka",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "spd": 2,
+      "res": 1
+    },
+    "description": "异界白夜王国的第一公主。 性格有如习武之人一般的公主，驱使天马，驰骋沙场。 年幼时神威遭掳，为了带她回国而成为天马武士。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_タクミ_S",
+    "name": "拓海",
+    "nameJa": "タクミ",
+    "nameEn": "Takumi",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 2,
+      "dex": 1
+    },
+    "description": "异界白夜王国的王子。 是位神射手，操控王室代代相传的弓神器“风神弓”。 憎恨威胁祖国的暗夜王国，对神威怀抱复杂的情感。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_サクラ_S",
+    "name": "樱",
+    "nameJa": "サクラ",
+    "nameEn": "Sakura",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "mag": 1,
+      "lck": 2
+    },
+    "description": "异界白夜王国的公主。 白夜王族兄妹的幺女，心地善良、气质优雅。 对任何人都恭敬有礼，但是生性害羞，容易紧张。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_マークス_S",
+    "name": "马克斯",
+    "nameJa": "マークス",
+    "nameEn": "Xander",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "def": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_騎士道",
+      "name": "骑士道",
+      "text": "对手的HP为最大值时\n造成伤害+2、所受伤害-2"
+    },
+    "description": "异界暗夜王国的第一王子。 下任暗夜国王，剑神器“西格弗里德”的继承人。 心怀骑士精神的圣骑士，威严与体贴兼备。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_カミラ_S",
+    "name": "卡美拉",
+    "nameJa": "カミラ",
+    "nameEn": "Camilla",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "spd": 2,
+      "def": 1
+    },
+    "description": "异界暗夜王国的第一公主。 驱使魔龙，亲临战场的美艳女子。 溺爱神威，对其用情至深。欣赏可爱又坚强的女孩。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_レオン_S",
+    "name": "里昂",
+    "nameJa": "レオン",
+    "nameEn": "Leo",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "mag": 2,
+      "res": 1
+    },
+    "description": "异界暗夜王国的王子。 擅长暗魔法的精英，使用魔道书神器“布伦希尔德”。 天资聪颖，任何事都难不倒他。但也有迷糊的一面，比如说把法袍穿反。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_エリーゼ_S",
+    "name": "艾丽泽",
+    "nameJa": "エリーゼ",
+    "nameEn": "Elise",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 1,
+      "lck": 2
+    },
+    "description": "异界暗夜王国的公主。 暗夜王族兄妹的幺女，天真烂漫、活泼开朗。 最喜欢自己的哥哥姐姐们，也十分仰慕神威。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_IF_ジョーカー_S",
+    "name": "乔克",
+    "nameJa": "ジョーカー",
+    "nameEn": "Jakob",
+    "emblemId": "GID_カムイ",
+    "emblemName": "神威",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "dex": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，侍奉神威的管家。 聪明伶俐、无所不能，从照顾起居、保养武器到战斗都能一手包办。 对主君神威忠心不二，待其他人则态度冷漠。 《白夜王国》《暗夜王国》等"
+  },
+  {
+    "id": "RNID_聖魔_ゼト_S",
+    "name": "赛特",
+    "nameJa": "ゼト",
+    "nameEn": "Seth",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "def": 1
+    },
+    "description": "异界英雄之一，侍奉路奈斯王室的骑士。 统率骑士团的年轻将军，别名“纯银的骑士”。 格拉多帝国遭到侵略时，保护艾莉可，协助她脱逃。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ロス_S",
+    "name": "罗斯",
+    "nameJa": "ロス",
+    "nameEn": "Ross",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，战士贾西亚之子。 资历尚浅的路奈斯王国战士，是充满干劲与斗志的活泼少年。 十分尊敬父亲，总是向他看齐，精进自我。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ルーテ_S",
+    "name": "卢特",
+    "nameJa": "ルーテ",
+    "nameEn": "Lute",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "mag": 2,
+      "res": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，天才魔道士。 魔道天资出色且学富五车，口头禅是“因为我很优秀”。 措辞独特，难以分辨其真心。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ヨシュア_S",
+    "name": "约书亚",
+    "nameJa": "ヨシュア",
+    "nameEn": "Joshua",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "dex": 1,
+      "spd": 2
+    },
+    "description": "异界英雄之一，潇洒不羁的剑士。 生性好赌，甚至以掷硬币来做重大决定。 原为格拉多帝国雇佣的佣兵，却因掷硬币的结果背叛了其雇主。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ターナ_S",
+    "name": "塔娜",
+    "nameJa": "ターナ",
+    "nameEn": "Tana",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "str": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界麦格维尔陆地中弗莱利亚王国的公主。 地位虽高却活泼好动，于天马之上挥枪奋战。 和艾莉可是好朋友，为了帮助她而离开王城，前去支援。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_アメリア_S",
+    "name": "亚美利雅",
+    "nameJa": "アメリア",
+    "nameEn": "Amelia",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "lck": 1
+    },
+    "description": "异界英雄之一，格拉多帝国的见习士兵。 虽然涉世未深，但性情率直、努力不懈的少女。 误以为艾莉可与艾夫拉姆是穷凶极恶的坏蛋，怀着误解参战。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ヒーニアス_S",
+    "name": "西尼亚斯",
+    "nameJa": "ヒーニアス",
+    "nameEn": "Innes",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_必的",
+      "name": "必中目标",
+      "text": "自身发动攻击时，有一定几率必定命中\n（几率为“技巧”%）"
+    },
+    "description": "异界麦格维尔陆地中弗莱利亚王国的王子。 自尊心强、聪颖过人，以神射手著称。 沉着冷静，讲话一针见血，看似冷酷无情，实则心地善良。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ジスト_S",
+    "name": "吉斯特",
+    "nameJa": "ジスト",
+    "nameEn": "Gerik",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "hp": 5,
+      "str": 1,
+      "dex": 1
+    },
+    "description": "异界英雄之一，吉斯特佣兵团团长。 身经百战、声名远播的佣兵，人称“沙漠之虎”。 重情重义，擅长照顾人，深受众人信赖。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_マリカ_S",
+    "name": "玛莉卡",
+    "nameJa": "マリカ",
+    "nameEn": "Marisa",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "dex": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "skill": {
+      "id": "SID_滅殺",
+      "name": "灭杀",
+      "text": "触发必杀攻击时\n30%几率对敌人造成致命伤害\n（部分强敌除外）"
+    },
+    "description": "异界英雄之一，隶属吉斯特佣兵团的剑士。 剑术高超，令人闻风丧胆，别号“绯闪”。 沉默寡言，鲜少表露情绪。对队长吉斯特深信不疑。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_聖魔_ラーチェル_S",
+    "name": "拉切尔",
+    "nameJa": "ラーチェル",
+    "nameEn": "L'Arachel",
+    "emblemId": "GID_エイリーク",
+    "emblemName": "艾莉可",
+    "rank": "S",
+    "stats": {
+      "mag": 1,
+      "spd": 2,
+      "lck": 1
+    },
+    "description": "异界英雄之一，拯救众人的正义少女。 游遍麦格维尔陆地，击败各处现身的魔物。 真实身分是罗斯通圣教国的圣公主，带着两位随从一同奋战。 《聖魔の光石》"
+  },
+  {
+    "id": "RNID_DLC1コモン_1_S",
+    "name": "阿尔冯斯",
+    "nameJa": "アルフォンス",
+    "nameEn": "Alfonse",
+    "emblemId": "",
+    "emblemName": "",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "str": 2,
+      "def": 1
+    },
+    "skill": {
+      "id": "SID_絆の指輪_アルフォンス",
+      "name": "攻击纹章",
+      "text": "使相邻我方单位的攻击力+2"
+    },
+    "description": "异界之国——亚斯克王国的王子。 隶属护国特务机关“纯白义勇队”，个性温和且老实的青年。 意志坚定、百折不挠，一心寻求胜利。 《Heroes》"
+  },
+  {
+    "id": "RNID_DLC1コモン_2_S",
+    "name": "夏蓉",
+    "nameJa": "シャロン",
+    "nameEn": "Sharena",
+    "emblemId": "",
+    "emblemName": "",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "spd": 1,
+      "def": 2
+    },
+    "skill": {
+      "id": "SID_絆の指輪_シャロン",
+      "name": "防守鼓舞",
+      "text": "我军行动阶段开始时\n相邻我方单位的防守+2"
+    },
+    "description": "异界之国──亚斯克王国的公主。 隶属护国特务机关“纯白义勇队”，活泼开朗的少女。 天真烂漫、平易近人，希望能和异界英雄打成一片。 《Heroes》"
+  },
+  {
+    "id": "RNID_DLC1コモン_3_S",
+    "name": "安娜",
+    "nameJa": "アンナ",
+    "nameEn": "Anna",
+    "emblemId": "",
+    "emblemName": "",
+    "rank": "S",
+    "stats": {
+      "hp": 2,
+      "spd": 2,
+      "res": 1
+    },
+    "skill": {
+      "id": "SID_絆の指輪_アンナ",
+      "name": "魔防纹章",
+      "text": "相邻我方单位的魔防+2"
+    },
+    "description": "异界之国──亚斯克王国的战士。 护国特务机关“纯白义勇队”的队长，经验老道的女子。 善于照顾他人的可靠人物。但扯上金钱就会失去理智。 《Heroes》"
+  },
+  {
+    "id": "RNID_金属カラー_S",
+    "name": "MID_BONDSRING_金属カラー_S",
+    "emblemId": "",
+    "emblemName": "",
+    "rank": "S",
+    "stats": {},
+    "description": ""
+  }
+]

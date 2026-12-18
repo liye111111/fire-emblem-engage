@@ -1,0 +1,3940 @@
+[
+  {
+    "id": "PID_リュール",
+    "slug": "alear",
+    "name": "琉尔",
+    "nameJa": "リュール",
+    "nameEn": "Alear",
+    "aliases": [
+      "牙膏",
+      "神龙",
+      "主角",
+      "琉尔"
+    ],
+    "faction": "里特司",
+    "isDlc": false,
+    "gender": "自定义",
+    "portrait": "/img/chr/alear.webp",
+    "initialClassId": "JID_神竜ノ子",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 3,
+      "spd": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 3,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 60,
+      "str": 35,
+      "mag": 20,
+      "dex": 45,
+      "spd": 50,
+      "def": 40,
+      "res": 25,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 305,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": 0,
+      "dex": 1,
+      "spd": 1,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_神竜の結束",
+      "name": "神龙团结",
+      "text": "相邻我方单位的造成伤害+3\n所受伤害-1"
+    },
+    "gifts": {
+      "liked": [],
+      "disliked": []
+    },
+    "supportIds": [],
+    "summary": "全队核心支援与高速龙族单位，个人特技「神龙之团结」提供稳定相邻增伤减伤，搭神威/贝雷特辅助或转翼龙骑士输出皆佳。"
+  },
+  {
+    "id": "PID_ヴァンドレ",
+    "slug": "vander",
+    "name": "凡德雷",
+    "nameJa": "ヴァンドレ",
+    "nameEn": "Vander",
+    "aliases": [],
+    "faction": "里特司",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 11,
+      "day": 26,
+      "label": "11月26日"
+    },
+    "portrait": "/img/chr/vander.webp",
+    "initialClassId": "JID_パラディン",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 500,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 4,
+      "str": -2,
+      "mag": 1,
+      "dex": -5,
+      "spd": -7,
+      "def": -3,
+      "res": 1,
+      "lck": 1,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 60,
+      "str": 25,
+      "mag": 10,
+      "dex": 25,
+      "spd": 35,
+      "def": 35,
+      "res": 20,
+      "lck": 10,
+      "bld": 5
+    },
+    "growthTotal": 225,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -1,
+      "dex": 1,
+      "spd": -2,
+      "def": 3,
+      "res": -2,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_白の忠誠",
+      "name": "白之忠诚",
+      "text": "与主角相邻时\n主角与自身的必杀+5"
+    },
+    "gifts": {
+      "liked": [
+        "IID_神竜聖書",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_強い香りの香水",
+        "IID_卓上遊び用絵札",
+        "IID_激辛調味料",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール"
+    ]
+  },
+  {
+    "id": "PID_クラン",
+    "slug": "clanne",
+    "name": "柯岚",
+    "nameJa": "クラン",
+    "nameEn": "Clanne",
+    "aliases": [],
+    "faction": "里特司",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 3,
+      "day": 10,
+      "label": "3月10日"
+    },
+    "portrait": "/img/chr/clanne.webp",
+    "initialClassId": "JID_マージ",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "魔法"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 0,
+      "mag": 1,
+      "dex": 5,
+      "spd": 3,
+      "def": 3,
+      "res": 0,
+      "lck": 2,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 40,
+      "str": 35,
+      "mag": 10,
+      "dex": 40,
+      "spd": 50,
+      "def": 30,
+      "res": 25,
+      "lck": 20,
+      "bld": 5
+    },
+    "growthTotal": 255,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -1,
+      "dex": 2,
+      "spd": 2,
+      "def": -2,
+      "res": -1,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_碧の信仰",
+      "name": "碧之信仰",
+      "text": "与主角相邻时\n主角与自身的命中+10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_神竜聖書",
+        "IID_エレオスの歴史書",
+        "IID_シロツメクサ",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_虫取り網",
+        "IID_日よけ帽子",
+        "IID_釣り用の餌",
+        "IID_多機能ナイフ",
+        "IID_生き物図鑑",
+        "IID_怪しいお札",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ"
+    ]
+  },
+  {
+    "id": "PID_フラン",
+    "slug": "framme",
+    "name": "芙岚",
+    "nameJa": "フラン",
+    "nameEn": "Framme",
+    "aliases": [],
+    "faction": "里特司",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 3,
+      "day": 10,
+      "label": "3月10日"
+    },
+    "portrait": "/img/chr/framme.webp",
+    "initialClassId": "JID_モンク",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "体术"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 2,
+      "spd": 2,
+      "def": 1,
+      "res": 0,
+      "lck": 2,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 55,
+      "str": 30,
+      "mag": 25,
+      "dex": 35,
+      "spd": 55,
+      "def": 25,
+      "res": 30,
+      "lck": 25,
+      "bld": 0
+    },
+    "growthTotal": 280,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 1,
+      "dex": -1,
+      "spd": 2,
+      "def": -1,
+      "res": -1,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_緋い声援",
+      "name": "绯红声援",
+      "text": "与主角相邻时\n主角与自身的回避+10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_神竜聖書",
+        "IID_強い香りの香水",
+        "IID_日よけ帽子",
+        "IID_キクの花",
+        "IID_手作りの花輪",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_クラン"
+    ]
+  },
+  {
+    "id": "PID_アルフレッド",
+    "slug": "alfred",
+    "name": "阿尔弗雷德",
+    "nameJa": "アルフレッド",
+    "nameEn": "Alfred",
+    "aliases": [],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 8,
+      "day": 8,
+      "label": "8月8日"
+    },
+    "portrait": "/img/chr/alfred.webp",
+    "initialClassId": "JID_アヴニール下級",
+    "initialLevel": 5,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 3,
+      "spd": -1,
+      "def": 0,
+      "res": 0,
+      "lck": 2,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 65,
+      "str": 40,
+      "mag": 5,
+      "dex": 35,
+      "spd": 40,
+      "def": 40,
+      "res": 20,
+      "lck": 40,
+      "bld": 10
+    },
+    "growthTotal": 295,
+    "statCapMods": {
+      "hp": 0,
+      "str": 2,
+      "mag": -1,
+      "dex": 1,
+      "spd": 0,
+      "def": 2,
+      "res": -2,
+      "lck": -1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_自己研鑽",
+      "name": "自己钻研",
+      "text": "不展开战斗及不使用道具便待命时\n力量+2，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_神竜聖書",
+        "IID_日よけ帽子",
+        "IID_レンズマメの花",
+        "IID_シロツメクサ",
+        "IID_角笛",
+        "IID_手作りの花輪",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_激辛調味料",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ"
+    ]
+  },
+  {
+    "id": "PID_ブシュロン",
+    "slug": "boucheron",
+    "name": "布修隆",
+    "nameJa": "ブシュロン",
+    "nameEn": "Boucheron",
+    "aliases": [],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 5,
+      "day": 11,
+      "label": "5月11日"
+    },
+    "portrait": "/img/chr/boucheron.webp",
+    "initialClassId": "JID_アクスファイター",
+    "initialLevel": 4,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 1,
+      "spd": 1,
+      "def": 2,
+      "res": 1,
+      "lck": 4,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 85,
+      "str": 20,
+      "mag": 0,
+      "dex": 50,
+      "spd": 45,
+      "def": 35,
+      "res": 20,
+      "lck": 15,
+      "bld": 20
+    },
+    "growthTotal": 290,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": 0,
+      "dex": 2,
+      "spd": 2,
+      "def": -2,
+      "res": 0,
+      "lck": -2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_涙腺崩壊",
+      "name": "泪腺崩坏",
+      "text": "自身的战斗中\n若有我方单位参与连锁攻击\n自身的造成伤害+2"
+    },
+    "gifts": {
+      "liked": [
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_神竜聖書",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_釣り用の餌",
+        "IID_風景の絵葉書",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_アルフレッド"
+    ]
+  },
+  {
+    "id": "PID_エーティエ",
+    "slug": "etie",
+    "name": "艾媞耶",
+    "nameJa": "エーティエ",
+    "nameEn": "Etie",
+    "aliases": [],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 10,
+      "day": 1,
+      "label": "10月1日"
+    },
+    "portrait": "/img/chr/etie.webp",
+    "initialClassId": "JID_アーチャー",
+    "initialLevel": 4,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "弓"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 3,
+      "mag": 0,
+      "dex": 1,
+      "spd": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 45,
+      "str": 40,
+      "mag": 0,
+      "dex": 25,
+      "spd": 35,
+      "def": 25,
+      "res": 30,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 230,
+    "statCapMods": {
+      "hp": 0,
+      "str": 2,
+      "mag": -2,
+      "dex": 2,
+      "spd": 0,
+      "def": 0,
+      "res": -1,
+      "lck": -1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_筋肉増強剤",
+      "name": "肌肉增强剂",
+      "text": "使用HP回复道具时\n力量+2，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_神竜聖書",
+        "IID_レンズマメの花",
+        "IID_手作りの花輪",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_アルフレッド",
+      "PID_ブシュロン"
+    ]
+  },
+  {
+    "id": "PID_セリーヌ",
+    "slug": "celine",
+    "name": "锡莉奴",
+    "nameJa": "セリーヌ",
+    "nameEn": "Céline",
+    "aliases": [],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 12,
+      "day": 18,
+      "label": "12月18日"
+    },
+    "portrait": "/img/chr/celine.webp",
+    "initialClassId": "JID_フロラージュ下級",
+    "initialLevel": 5,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "魔法"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 1,
+      "mag": 0,
+      "dex": 3,
+      "spd": 0,
+      "def": 1,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 50,
+      "str": 35,
+      "mag": 25,
+      "dex": 30,
+      "spd": 45,
+      "def": 30,
+      "res": 40,
+      "lck": 50,
+      "bld": 5
+    },
+    "growthTotal": 310,
+    "statCapMods": {
+      "hp": 0,
+      "str": -2,
+      "mag": 2,
+      "dex": -2,
+      "spd": 1,
+      "def": -3,
+      "res": 1,
+      "lck": 3,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_平和の花",
+      "name": "和平之花",
+      "text": "周围2格内的我方单位\n使用HP回复道具时，回复量为150%"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_神竜聖書",
+        "IID_エレオスの歴史書",
+        "IID_強い香りの香水",
+        "IID_レンズマメの花",
+        "IID_手作りの花輪",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_装飾入りの短剣",
+        "IID_激辛調味料",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_アルフレッド",
+      "PID_エーティエ"
+    ]
+  },
+  {
+    "id": "PID_ルイ",
+    "slug": "louis",
+    "name": "路易",
+    "nameJa": "ルイ",
+    "nameEn": "Louis",
+    "aliases": [
+      "重甲",
+      "路易哥"
+    ],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 11,
+      "day": 4,
+      "label": "11月4日"
+    },
+    "portrait": "/img/chr/louis.webp",
+    "initialClassId": "JID_ランスアーマー",
+    "initialLevel": 6,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 3,
+      "mag": 0,
+      "dex": 4,
+      "spd": 1,
+      "def": 1,
+      "res": 0,
+      "lck": 1,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 75,
+      "str": 40,
+      "mag": 0,
+      "dex": 25,
+      "spd": 25,
+      "def": 50,
+      "res": 20,
+      "lck": 25,
+      "bld": 15
+    },
+    "growthTotal": 275,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": 0,
+      "dex": -1,
+      "spd": -2,
+      "def": 3,
+      "res": -2,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_花園の門番",
+      "name": "花园门卫",
+      "text": "若周围2格内有2位我方女性单位相邻\n所受伤害-2"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_世界各国の詩集",
+        "IID_神竜聖書",
+        "IID_レンズマメの花",
+        "IID_シロツメクサ",
+        "IID_手作りの花輪",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_多機能ナイフ",
+        "IID_激辛調味料",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_セリーヌ"
+    ],
+    "summary": "前中期物理铁壁，搭西格尔德弥补移动力，能轻松接管多路物理兵线。"
+  },
+  {
+    "id": "PID_クロエ",
+    "slug": "chloe",
+    "name": "克萝艾",
+    "nameJa": "クロエ",
+    "nameEn": "Chloé",
+    "aliases": [
+      "天马",
+      "克萝艾"
+    ],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 4,
+      "day": 27,
+      "label": "4月27日"
+    },
+    "portrait": "/img/chr/chloe.webp",
+    "initialClassId": "JID_ランスペガサス",
+    "initialLevel": 6,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 2,
+      "mag": 0,
+      "dex": 4,
+      "spd": 1,
+      "def": 0,
+      "res": 1,
+      "lck": 6,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 75,
+      "str": 25,
+      "mag": 35,
+      "dex": 40,
+      "spd": 55,
+      "def": 30,
+      "res": 25,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 315,
+    "statCapMods": {
+      "hp": 0,
+      "str": -2,
+      "mag": 1,
+      "dex": 0,
+      "spd": 3,
+      "def": -1,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_絵になる二人",
+      "name": "二人如画",
+      "text": "若周围2格内有2位我方男女单位相邻\n造成伤害+2"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_動物用のマタタビ",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_神竜聖書",
+        "IID_虫取り網",
+        "IID_日よけ帽子",
+        "IID_木彫りのクマ",
+        "IID_激辛調味料",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_摘みたての茶葉",
+        "IID_シロツメクサ",
+        "IID_可愛いエプロン",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_セリーヌ",
+      "PID_ルイ"
+    ],
+    "summary": "前期极强高速飞行单位，转狮鹫骑士（配合炎之枪/杖）或魔法骑士贯穿中后期。"
+  },
+  {
+    "id": "PID_ディアマンド",
+    "slug": "diamant",
+    "name": "帝亚曼德",
+    "nameJa": "ディアマンド",
+    "nameEn": "Diamant",
+    "aliases": [
+      "大王子"
+    ],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 4,
+      "day": 6,
+      "label": "4月6日"
+    },
+    "portrait": "/img/chr/diamant.webp",
+    "initialClassId": "JID_スュクセサール下級",
+    "initialLevel": 11,
+    "internalLevel": 0,
+    "initialSp": 800,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 2,
+      "mag": 0,
+      "dex": 4,
+      "spd": 1,
+      "def": 1,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 75,
+      "str": 30,
+      "mag": 15,
+      "dex": 20,
+      "spd": 40,
+      "def": 40,
+      "res": 25,
+      "lck": 20,
+      "bld": 15
+    },
+    "growthTotal": 280,
+    "statCapMods": {
+      "hp": 0,
+      "str": 2,
+      "mag": -1,
+      "dex": -1,
+      "spd": 0,
+      "def": 2,
+      "res": -1,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_真っ向勝負",
+      "name": "正面对决",
+      "text": "自身发动攻击时，\n若对方可反击，则双方的命中+15"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_釣り用の餌",
+        "IID_多機能ナイフ",
+        "IID_高級な羽根ペン",
+        "IID_装飾入りの短剣",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_アルフレッド"
+    ],
+    "summary": "专属职业「继承者」体格优秀且可用 S 剑，搭配艾克适合正面抗线。"
+  },
+  {
+    "id": "PID_アンバー",
+    "slug": "amber",
+    "name": "安巴",
+    "nameJa": "アンバー",
+    "nameEn": "Amber",
+    "aliases": [],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 2,
+      "day": 3,
+      "label": "2月3日"
+    },
+    "portrait": "/img/chr/amber.webp",
+    "initialClassId": "JID_ランスナイト",
+    "initialLevel": 11,
+    "internalLevel": 0,
+    "initialSp": 800,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 4,
+      "mag": 1,
+      "dex": 2,
+      "spd": 1,
+      "def": 1,
+      "res": 0,
+      "lck": 3,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 65,
+      "str": 45,
+      "mag": 0,
+      "dex": 25,
+      "spd": 30,
+      "def": 35,
+      "res": 5,
+      "lck": 35,
+      "bld": 15
+    },
+    "growthTotal": 255,
+    "statCapMods": {
+      "hp": 0,
+      "str": 2,
+      "mag": -1,
+      "dex": -1,
+      "spd": -1,
+      "def": 1,
+      "res": -1,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_名乗り上げ",
+      "name": "报上名号",
+      "text": "若自身与敌人\n周围1格内无其他单位\n命中+20、回避-10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_厳選ヨーグルト",
+        "IID_こだわりの焼き芋",
+        "IID_塗る筋肉増強剤",
+        "IID_動物用のマタタビ",
+        "IID_虫取り網",
+        "IID_シロツメクサ",
+        "IID_多機能ナイフ",
+        "IID_木彫りのクマ",
+        "IID_生き物図鑑",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_難しい哲学書",
+        "IID_可愛いエプロン",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_激辛調味料",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_アルフレッド",
+      "PID_クロエ",
+      "PID_ディアマンド"
+    ]
+  },
+  {
+    "id": "PID_ジェーデ",
+    "slug": "jade",
+    "name": "洁德",
+    "nameJa": "ジェーデ",
+    "nameEn": "Jade",
+    "aliases": [],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 12,
+      "day": 7,
+      "label": "12月7日"
+    },
+    "portrait": "/img/chr/jade.webp",
+    "initialClassId": "JID_アクスアーマー",
+    "initialLevel": 12,
+    "internalLevel": 0,
+    "initialSp": 800,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 2,
+      "str": 2,
+      "mag": 1,
+      "dex": 4,
+      "spd": 1,
+      "def": 2,
+      "res": 3,
+      "lck": 1,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 55,
+      "str": 35,
+      "mag": 25,
+      "dex": 35,
+      "spd": 30,
+      "def": 40,
+      "res": 30,
+      "lck": 20,
+      "bld": 10
+    },
+    "growthTotal": 280,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -1,
+      "dex": 0,
+      "spd": 0,
+      "def": 2,
+      "res": 0,
+      "lck": -1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_瞑想",
+      "name": "冥想",
+      "text": "不展开战斗及不使用道具便待命时\n魔防+2，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_塗る筋肉増強剤",
+        "IID_動物用のマタタビ",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_虫取り網",
+        "IID_日よけ帽子",
+        "IID_木彫りのクマ",
+        "IID_高級な羽根ペン",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_上質なハンカチ",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_エーティエ",
+      "PID_ルイ",
+      "PID_ディアマンド",
+      "PID_アンバー"
+    ]
+  },
+  {
+    "id": "PID_スタルーク",
+    "slug": "alcryst",
+    "name": "史塔卢克",
+    "nameJa": "スタルーク",
+    "nameEn": "Alcryst",
+    "aliases": [
+      "二王子",
+      "月光弓"
+    ],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 10,
+      "day": 15,
+      "label": "10月15日"
+    },
+    "portrait": "/img/chr/alcryst.webp",
+    "initialClassId": "JID_ティラユール下級",
+    "initialLevel": 10,
+    "internalLevel": 0,
+    "initialSp": 500,
+    "innateProficiencies": [
+      "弓"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 1,
+      "mag": 0,
+      "dex": 3,
+      "spd": 1,
+      "def": 1,
+      "res": 0,
+      "lck": 5,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 65,
+      "str": 30,
+      "mag": 10,
+      "dex": 40,
+      "spd": 45,
+      "def": 30,
+      "res": 20,
+      "lck": 15,
+      "bld": 10
+    },
+    "growthTotal": 265,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -1,
+      "dex": 3,
+      "spd": 0,
+      "def": 1,
+      "res": -2,
+      "lck": -1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_僕が守ります！",
+      "name": "由我守护！",
+      "text": "周围2格内的我方单位受到攻击时\n力量+3，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_塗る筋肉増強剤",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_釣り用の餌",
+        "IID_高級な羽根ペン",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ブシュロン",
+      "PID_セリーヌ",
+      "PID_ディアマンド"
+    ],
+    "summary": "专属职业习得「月光」，配合高必杀弓（必杀弓+神威/琳刻印）可秒杀高防 Boss。"
+  },
+  {
+    "id": "PID_ラピス",
+    "slug": "lapis",
+    "name": "菈琵思",
+    "nameJa": "ラピス",
+    "nameEn": "Lapis",
+    "aliases": [],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 5,
+      "day": 25,
+      "label": "5月25日"
+    },
+    "portrait": "/img/chr/lapis.webp",
+    "initialClassId": "JID_ソードファイター",
+    "initialLevel": 10,
+    "internalLevel": 0,
+    "initialSp": 500,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 4,
+      "mag": 0,
+      "dex": 2,
+      "spd": 1,
+      "def": 1,
+      "res": 1,
+      "lck": 3,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 55,
+      "str": 25,
+      "mag": 20,
+      "dex": 35,
+      "spd": 55,
+      "def": 35,
+      "res": 30,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 285,
+    "statCapMods": {
+      "hp": 0,
+      "str": -2,
+      "mag": -2,
+      "dex": 2,
+      "spd": 3,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_戦果委譲",
+      "name": "战果转让",
+      "text": "周围1格内有我方单位时\n命中+10、回避+10、必杀-10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_こだわりの焼き芋",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_動物用のマタタビ",
+        "IID_よく切れる彫刻刀",
+        "IID_虫取り網",
+        "IID_シロツメクサ",
+        "IID_多機能ナイフ",
+        "IID_木彫りのクマ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_ブシュロン",
+      "PID_エーティエ",
+      "PID_セリーヌ",
+      "PID_スタルーク"
+    ]
+  },
+  {
+    "id": "PID_シトリニカ",
+    "slug": "citrinne",
+    "name": "希特丽妮卡",
+    "nameJa": "シトリニカ",
+    "nameEn": "Citrinne",
+    "aliases": [],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 11,
+      "day": 9,
+      "label": "11月9日"
+    },
+    "portrait": "/img/chr/citrinne.webp",
+    "initialClassId": "JID_マージ",
+    "initialLevel": 10,
+    "internalLevel": 0,
+    "initialSp": 500,
+    "innateProficiencies": [
+      "魔法"
+    ],
+    "baseOffsets": {
+      "hp": 2,
+      "str": 0,
+      "mag": 4,
+      "dex": 5,
+      "spd": 1,
+      "def": 0,
+      "res": 1,
+      "lck": 6,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 45,
+      "str": 10,
+      "mag": 40,
+      "dex": 25,
+      "spd": 30,
+      "def": 20,
+      "res": 40,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 240,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": 3,
+      "dex": 0,
+      "spd": -1,
+      "def": -2,
+      "res": 2,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_大盤振る舞い",
+      "name": "盛宴款待",
+      "text": "使用HP回复道具时\n周围1格的我方单位也能获得等量HP"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_塗る筋肉増強剤",
+        "IID_不思議な童話絵本",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_ユリの花",
+        "IID_手作りの花輪",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_シロツメクサ",
+        "IID_可愛いエプロン",
+        "IID_多機能ナイフ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_クロエ",
+      "PID_ディアマンド",
+      "PID_スタルーク",
+      "PID_ラピス"
+    ]
+  },
+  {
+    "id": "PID_アイビー",
+    "slug": "ivy",
+    "name": "艾比",
+    "nameJa": "アイビー",
+    "nameEn": "Ivy",
+    "aliases": [
+      "大公主",
+      "艾比姐"
+    ],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 11,
+      "day": 17,
+      "label": "11月17日"
+    },
+    "portrait": "/img/chr/ivy.webp",
+    "initialClassId": "JID_リンドブルム下級",
+    "initialLevel": 17,
+    "internalLevel": 0,
+    "initialSp": 1000,
+    "innateProficiencies": [
+      "魔法"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 2,
+      "mag": 4,
+      "dex": 7,
+      "spd": 3,
+      "def": 1,
+      "res": 1,
+      "lck": 1,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 55,
+      "str": 25,
+      "mag": 30,
+      "dex": 25,
+      "spd": 40,
+      "def": 30,
+      "res": 35,
+      "lck": 15,
+      "bld": 10
+    },
+    "growthTotal": 265,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 2,
+      "dex": -2,
+      "spd": 0,
+      "def": 2,
+      "res": 2,
+      "lck": -3,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_執着",
+      "name": "执着",
+      "text": "与相同敌人连续战斗时\n命中+20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_神竜聖書",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_シロツメクサ",
+        "IID_高級な羽根ペン",
+        "IID_風景の絵葉書",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_動物用のマタタビ",
+        "IID_強い香りの香水",
+        "IID_虫取り網",
+        "IID_釣り用の餌",
+        "IID_木彫りのクマ",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_生き物図鑑",
+        "IID_怪しいお札",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_アルフレッド",
+      "PID_ルイ",
+      "PID_ディアマンド",
+      "PID_スタルーク"
+    ],
+    "summary": "唯一飞行魔道+杖专属职业，机动与火力兼备，补命中/速度（如琳或命中刻印）后为绝对主力。"
+  },
+  {
+    "id": "PID_ゼルコバ",
+    "slug": "zelkov",
+    "name": "杰尔科巴",
+    "nameJa": "ゼルコバ",
+    "nameEn": "Zelkov",
+    "aliases": [],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 8,
+      "day": 2,
+      "label": "8月2日"
+    },
+    "portrait": "/img/chr/zelkov.webp",
+    "initialClassId": "JID_シーフ",
+    "initialLevel": 17,
+    "internalLevel": 0,
+    "initialSp": 1000,
+    "innateProficiencies": [
+      "短剑"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 4,
+      "mag": 1,
+      "dex": 3,
+      "spd": 3,
+      "def": 2,
+      "res": 1,
+      "lck": 1,
+      "bld": 3
+    },
+    "growth": {
+      "hp": 65,
+      "str": 35,
+      "mag": 15,
+      "dex": 40,
+      "spd": 35,
+      "def": 35,
+      "res": 15,
+      "lck": 25,
+      "bld": 10
+    },
+    "growthTotal": 275,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": -1,
+      "dex": 2,
+      "spd": 0,
+      "def": 0,
+      "res": -1,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_『次』はない",
+      "name": "没有“下次”",
+      "text": "受到敌人攻击时\n敌人的命中-10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_よく切れる彫刻刀",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_シロツメクサ",
+        "IID_多機能ナイフ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_風景の絵葉書",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_ブシュロン",
+      "PID_ルイ",
+      "PID_アンバー",
+      "PID_シトリニカ",
+      "PID_アイビー"
+    ]
+  },
+  {
+    "id": "PID_カゲツ",
+    "slug": "kagetsu",
+    "name": "花月",
+    "nameJa": "カゲツ",
+    "nameEn": "Kagetsu",
+    "aliases": [
+      "剑圣",
+      "物理天花板"
+    ],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 12,
+      "day": 22,
+      "label": "12月22日"
+    },
+    "portrait": "/img/chr/kagetsu.webp",
+    "initialClassId": "JID_ソードマスター",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 1000,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 5,
+      "mag": 1,
+      "dex": 3,
+      "spd": 1,
+      "def": 2,
+      "res": 2,
+      "lck": 5,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 60,
+      "str": 30,
+      "mag": 15,
+      "dex": 50,
+      "spd": 50,
+      "def": 40,
+      "res": 25,
+      "lck": 40,
+      "bld": 10
+    },
+    "growthTotal": 320,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": -1,
+      "dex": 2,
+      "spd": 2,
+      "def": 0,
+      "res": -2,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_光彩奪目！",
+      "name": "光彩夺目！",
+      "text": "自身发动攻击时\n敌人的回避-10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_多機能ナイフ",
+        "IID_装飾入りの短剣",
+        "IID_卓上遊び用絵札",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_摘みたての茶葉",
+        "IID_厳選ヨーグルト",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_可愛いエプロン",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_ブシュロン",
+      "PID_セリーヌ",
+      "PID_ディアマンド",
+      "PID_ジェーデ",
+      "PID_アイビー",
+      "PID_ゼルコバ"
+    ],
+    "summary": "超难模式物理面板天花板，入队即成型。转翼龙骑士/勇士配合琳或艾莉可几乎全期乱杀。"
+  },
+  {
+    "id": "PID_オルテンシア",
+    "slug": "hortensia",
+    "name": "奥尔坦希亚",
+    "nameJa": "オルテンシア",
+    "nameEn": "Hortensia",
+    "aliases": [
+      "二公主",
+      "奶妈天花板"
+    ],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 6,
+      "day": 3,
+      "label": "6月3日"
+    },
+    "portrait": "/img/chr/hortensia.webp",
+    "initialClassId": "JID_スレイプニル下級",
+    "initialLevel": 19,
+    "internalLevel": 0,
+    "initialSp": 1500,
+    "innateProficiencies": [
+      "杖"
+    ],
+    "baseOffsets": {
+      "hp": 2,
+      "str": 1,
+      "mag": 3,
+      "dex": 6,
+      "spd": 2,
+      "def": 0,
+      "res": 2,
+      "lck": 2,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 40,
+      "str": 20,
+      "mag": 20,
+      "dex": 35,
+      "spd": 50,
+      "def": 25,
+      "res": 55,
+      "lck": 50,
+      "bld": 0
+    },
+    "growthTotal": 295,
+    "statCapMods": {
+      "hp": 0,
+      "str": -2,
+      "mag": 0,
+      "dex": 0,
+      "spd": 1,
+      "def": -3,
+      "res": 3,
+      "lck": 2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_煌めく理力",
+      "name": "辉煌原力",
+      "text": "使用回复杖时，射程+1"
+    },
+    "gifts": {
+      "liked": [
+        "IID_強い香りの香水",
+        "IID_日よけ帽子",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_シカ角の耳飾り",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_摘みたての茶葉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_虫取り網",
+        "IID_シロツメクサ",
+        "IID_釣り用の餌",
+        "IID_激辛調味料",
+        "IID_生き物図鑑",
+        "IID_大きなお皿",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_セリーヌ",
+      "PID_クロエ",
+      "PID_スタルーク",
+      "PID_アイビー"
+    ],
+    "summary": "全游戏最强飞行杖辅，专属职业与个人特技叠加提供超远杖射程与省耐久，搭米卡雅堪称战略核心。"
+  },
+  {
+    "id": "PID_ロサード",
+    "slug": "rosado",
+    "name": "罗萨德",
+    "nameJa": "ロサード",
+    "nameEn": "Rosado",
+    "aliases": [],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 1,
+      "day": 19,
+      "label": "1月19日"
+    },
+    "portrait": "/img/chr/rosado.webp",
+    "initialClassId": "JID_ドラゴンナイト",
+    "initialLevel": 3,
+    "internalLevel": 17,
+    "initialSp": 1800,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": -2,
+      "mag": 1,
+      "dex": 3,
+      "spd": 3,
+      "def": 3,
+      "res": 0,
+      "lck": 1,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 75,
+      "str": 45,
+      "mag": 25,
+      "dex": 40,
+      "spd": 45,
+      "def": 30,
+      "res": 30,
+      "lck": 20,
+      "bld": 5
+    },
+    "growthTotal": 315,
+    "statCapMods": {
+      "hp": 0,
+      "str": 3,
+      "mag": -2,
+      "dex": 1,
+      "spd": 0,
+      "def": 1,
+      "res": -2,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_微笑み",
+      "name": "微笑",
+      "text": "若敌人为男性单位，敌人的回避-20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_強い香りの香水",
+        "IID_日よけ帽子",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ルイ",
+      "PID_ジェーデ",
+      "PID_ラピス",
+      "PID_オルテンシア"
+    ]
+  },
+  {
+    "id": "PID_ゴルドマリー",
+    "slug": "goldmary",
+    "name": "戈尔德玛莉",
+    "nameJa": "ゴルドマリー",
+    "nameEn": "Goldmary",
+    "aliases": [],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 7,
+      "day": 18,
+      "label": "7月18日"
+    },
+    "portrait": "/img/chr/goldmary.webp",
+    "initialClassId": "JID_ブレイブヒーロー",
+    "initialLevel": 3,
+    "internalLevel": 17,
+    "initialSp": 1800,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 3,
+      "mag": 1,
+      "dex": 5,
+      "spd": 6,
+      "def": 3,
+      "res": 5,
+      "lck": 5,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 65,
+      "str": 30,
+      "mag": 5,
+      "dex": 25,
+      "spd": 25,
+      "def": 55,
+      "res": 25,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 260,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -3,
+      "dex": 0,
+      "spd": 0,
+      "def": 2,
+      "res": -1,
+      "lck": 2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_溜め息",
+      "name": "叹息",
+      "text": "若敌人为男性单位，敌人的命中-20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_強い香りの香水",
+        "IID_日よけ帽子",
+        "IID_ルピナスの花",
+        "IID_シロツメクサ",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_装飾入りの短剣",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_フラン",
+      "PID_ブシュロン",
+      "PID_エーティエ",
+      "PID_ラピス",
+      "PID_オルテンシア",
+      "PID_ロサード"
+    ]
+  },
+  {
+    "id": "PID_ミスティラ",
+    "slug": "timerra",
+    "name": "蜜丝提拉",
+    "nameJa": "ミスティラ",
+    "nameEn": "Timerra",
+    "aliases": [],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 8,
+      "day": 29,
+      "label": "8月29日"
+    },
+    "portrait": "/img/chr/timerra.webp",
+    "initialClassId": "JID_ピッチフォーク下級",
+    "initialLevel": 18,
+    "internalLevel": 0,
+    "initialSp": 1500,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 2,
+      "str": 2,
+      "mag": 1,
+      "dex": 4,
+      "spd": 3,
+      "def": 3,
+      "res": 2,
+      "lck": 2,
+      "bld": -1
+    },
+    "growth": {
+      "hp": 55,
+      "str": 25,
+      "mag": 25,
+      "dex": 45,
+      "spd": 45,
+      "def": 30,
+      "res": 30,
+      "lck": 30,
+      "bld": 10
+    },
+    "growthTotal": 295,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": -1,
+      "dex": 3,
+      "spd": 0,
+      "def": 2,
+      "res": -3,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_ソルムの騒音",
+      "name": "索尔姆的噪音",
+      "text": "周围3格内，敌人的必杀-5"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_動物用のマタタビ",
+        "IID_強い香りの香水",
+        "IID_虫取り網",
+        "IID_角笛",
+        "IID_木彫りのクマ",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_不思議な童話絵本",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_アルフレッド",
+      "PID_ディアマンド",
+      "PID_ジェーデ",
+      "PID_アイビー"
+    ]
+  },
+  {
+    "id": "PID_メリン",
+    "slug": "merrin",
+    "name": "玫琳",
+    "nameJa": "メリン",
+    "nameEn": "Merrin",
+    "aliases": [
+      "狼骑"
+    ],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 9,
+      "day": 24,
+      "label": "9月24日"
+    },
+    "portrait": "/img/chr/merrin.webp",
+    "initialClassId": "JID_ウルフナイト",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 1500,
+    "innateProficiencies": [
+      "短剑"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 4,
+      "mag": 2,
+      "dex": 4,
+      "spd": 1,
+      "def": 2,
+      "res": 2,
+      "lck": 5,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 55,
+      "str": 25,
+      "mag": 25,
+      "dex": 40,
+      "spd": 50,
+      "def": 30,
+      "res": 30,
+      "lck": 25,
+      "bld": 10
+    },
+    "growthTotal": 290,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": -1,
+      "dex": 1,
+      "spd": 2,
+      "def": -1,
+      "res": 0,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_エスコート",
+      "name": "护航",
+      "text": "若自身周围2格内\n有2位以上的我方女性单位\n该单位与自身的命中、回避+5\n"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_動物用のマタタビ",
+        "IID_よく切れる彫刻刀",
+        "IID_虫取り網",
+        "IID_角笛",
+        "IID_多機能ナイフ",
+        "IID_木彫りのクマ",
+        "IID_装飾入りの短剣",
+        "IID_シカ角の耳飾り",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_可愛いエプロン",
+        "IID_激辛調味料",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クロエ",
+      "PID_アンバー",
+      "PID_シトリニカ",
+      "PID_カゲツ",
+      "PID_ロサード",
+      "PID_ミスティラ"
+    ],
+    "summary": "入队面板优秀的高速狼骑士，短剑与剑双修，转翼龙/魔法骑士或留狼骑都很顺手。"
+  },
+  {
+    "id": "PID_パネトネ",
+    "slug": "panette",
+    "name": "帕涅托涅",
+    "nameJa": "パネトネ",
+    "nameEn": "Panette",
+    "aliases": [
+      "潘姐",
+      "暴击姐",
+      "帕姐"
+    ],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 10,
+      "day": 23,
+      "label": "10月23日"
+    },
+    "portrait": "/img/chr/panette.webp",
+    "initialClassId": "JID_ベルセルク",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 1500,
+    "innateProficiencies": [
+      "短剑"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 3,
+      "mag": 1,
+      "dex": 5,
+      "spd": 2,
+      "def": 2,
+      "res": 2,
+      "lck": 5,
+      "bld": -1
+    },
+    "growth": {
+      "hp": 75,
+      "str": 45,
+      "mag": 10,
+      "dex": 40,
+      "spd": 25,
+      "def": 30,
+      "res": 15,
+      "lck": 20,
+      "bld": 15
+    },
+    "growthTotal": 275,
+    "statCapMods": {
+      "hp": 0,
+      "str": 3,
+      "mag": -1,
+      "dex": 0,
+      "spd": 0,
+      "def": 0,
+      "res": -1,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_戦の血",
+      "name": "战之血",
+      "text": "HP未达最大值时\n必杀+10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_よく切れる彫刻刀",
+        "IID_虫取り網",
+        "IID_多機能ナイフ",
+        "IID_装飾入りの短剣",
+        "IID_シカ角の耳飾り",
+        "IID_激辛調味料",
+        "IID_生き物図鑑",
+        "IID_怪しいお札",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_摘みたての茶葉",
+        "IID_キクの花",
+        "IID_レンズマメの花",
+        "IID_ユリの花",
+        "IID_コマツナの花",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ブシュロン",
+      "PID_エーティエ",
+      "PID_アンバー",
+      "PID_アイビー",
+      "PID_ゴルドマリー",
+      "PID_ミスティラ",
+      "PID_メリン"
+    ],
+    "summary": "极高力量与必杀特技，经典「埋伏+怒」配艾克或里弗、必杀斧/必杀刃刻印即可单人反手清场。"
+  },
+  {
+    "id": "PID_フォガート",
+    "slug": "fogado",
+    "name": "佛贾特",
+    "nameJa": "フォガート",
+    "nameEn": "Fogado",
+    "aliases": [],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 2,
+      "day": 14,
+      "label": "2月14日"
+    },
+    "portrait": "/img/chr/fogado.webp",
+    "initialClassId": "JID_クピードー下級",
+    "initialLevel": 17,
+    "internalLevel": 0,
+    "initialSp": 1200,
+    "innateProficiencies": [
+      "弓"
+    ],
+    "baseOffsets": {
+      "hp": 2,
+      "str": 2,
+      "mag": 2,
+      "dex": 3,
+      "spd": 2,
+      "def": 1,
+      "res": 2,
+      "lck": 2,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 60,
+      "str": 30,
+      "mag": 25,
+      "dex": 30,
+      "spd": 55,
+      "def": 30,
+      "res": 35,
+      "lck": 25,
+      "bld": 10
+    },
+    "growthTotal": 300,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": -1,
+      "dex": 0,
+      "spd": 3,
+      "def": -1,
+      "res": 1,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_人たらし",
+      "name": "八面玲珑",
+      "text": "与相同敌人连续战斗时\n敌人的必杀-10"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_コマツナの花",
+        "IID_角笛",
+        "IID_手作りの花輪",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_こだわりの焼き芋",
+        "IID_不思議な童話絵本",
+        "IID_釣り用の餌",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_エーティエ",
+      "PID_セリーヌ",
+      "PID_スタルーク",
+      "PID_ラピス",
+      "PID_オルテンシア",
+      "PID_ロサード",
+      "PID_ミスティラ"
+    ]
+  },
+  {
+    "id": "PID_パンドロ",
+    "slug": "pandreo",
+    "name": "庞德罗",
+    "nameJa": "パンドロ",
+    "nameEn": "Pandreo",
+    "aliases": [
+      "神父",
+      "潘神",
+      "派对神父"
+    ],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 1,
+      "day": 6,
+      "label": "1月6日"
+    },
+    "portrait": "/img/chr/pandreo.webp",
+    "initialClassId": "JID_ハイプリースト",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 1200,
+    "innateProficiencies": [
+      "杖"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 3,
+      "mag": 2,
+      "dex": 1,
+      "spd": 2,
+      "def": 2,
+      "res": 2,
+      "lck": 3,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 60,
+      "str": 5,
+      "mag": 30,
+      "dex": 45,
+      "spd": 45,
+      "def": 15,
+      "res": 55,
+      "lck": 30,
+      "bld": 15
+    },
+    "growthTotal": 300,
+    "statCapMods": {
+      "hp": 0,
+      "str": -3,
+      "mag": 2,
+      "dex": 0,
+      "spd": -1,
+      "def": -2,
+      "res": 3,
+      "lck": 2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_大集会",
+      "name": "大集会",
+      "text": "自身的命中、回避提升\n幅度为周围2格内的敌我双方单位总数×3"
+    },
+    "gifts": {
+      "liked": [
+        "IID_厳選ヨーグルト",
+        "IID_不思議な童話絵本",
+        "IID_神竜聖書",
+        "IID_角笛",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_日よけ帽子",
+        "IID_激辛調味料",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_ルイ",
+      "PID_スタルーク",
+      "PID_ロサード",
+      "PID_パネトネ",
+      "PID_フォガート"
+    ],
+    "summary": "个人特技自带高命中回避，速度与魔力均衡，转魔法骑士或贤者表现极稳。"
+  },
+  {
+    "id": "PID_ボネ",
+    "slug": "bunet",
+    "name": "波聂",
+    "nameJa": "ボネ",
+    "nameEn": "Bunet",
+    "aliases": [],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 5,
+      "day": 30,
+      "label": "5月30日"
+    },
+    "portrait": "/img/chr/bunet.webp",
+    "initialClassId": "JID_グレートナイト",
+    "initialLevel": 1,
+    "internalLevel": 15,
+    "initialSp": 1200,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 0,
+      "mag": 1,
+      "dex": -1,
+      "spd": -3,
+      "def": -2,
+      "res": 1,
+      "lck": 2,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 65,
+      "str": 30,
+      "mag": 10,
+      "dex": 40,
+      "spd": 35,
+      "def": 45,
+      "res": 25,
+      "lck": 40,
+      "bld": 10
+    },
+    "growthTotal": 300,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": -3,
+      "dex": 1,
+      "spd": 0,
+      "def": 2,
+      "res": -1,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_料理再現",
+      "name": "料理再现",
+      "text": "食用便当时，一定几率获得相同的便当\n（几率为“幸运”%）"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_硬い干し肉",
+        "IID_厳選ヨーグルト",
+        "IID_こだわりの焼き芋",
+        "IID_日よけ帽子",
+        "IID_コマツナの花",
+        "IID_シロツメクサ",
+        "IID_手作りの花輪",
+        "IID_シカ角の耳飾り",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_強い香りの香水",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_アルフレッド",
+      "PID_クロエ",
+      "PID_ジェーデ",
+      "PID_カゲツ",
+      "PID_メリン",
+      "PID_フォガート",
+      "PID_パンドロ"
+    ]
+  },
+  {
+    "id": "PID_アンナ",
+    "slug": "anna",
+    "name": "安娜",
+    "nameJa": "アンナ",
+    "nameEn": "Anna",
+    "aliases": [
+      "奸商",
+      "赚钱姐",
+      "小安娜"
+    ],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 6,
+      "day": 8,
+      "label": "6月8日"
+    },
+    "portrait": "/img/chr/anna.webp",
+    "initialClassId": "JID_アクスファイター",
+    "initialLevel": 5,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "弓"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 0,
+      "mag": 0,
+      "dex": 2,
+      "spd": 0,
+      "def": 0,
+      "res": 3,
+      "lck": 0,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 55,
+      "str": 15,
+      "mag": 50,
+      "dex": 50,
+      "spd": 50,
+      "def": 20,
+      "res": 35,
+      "lck": 45,
+      "bld": 5
+    },
+    "growthTotal": 325,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 1,
+      "dex": 1,
+      "spd": 1,
+      "def": -2,
+      "res": -1,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_一攫千金",
+      "name": "一夕致富",
+      "text": "打倒敌人时，一定几率获得500G\n（几率为“幸运”%）"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_厳選ヨーグルト",
+        "IID_よく切れる彫刻刀",
+        "IID_シロツメクサ",
+        "IID_可愛いエプロン",
+        "IID_多機能ナイフ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_虫取り網",
+        "IID_釣り用の餌",
+        "IID_激辛調味料",
+        "IID_生き物図鑑",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_フラン",
+      "PID_ラピス",
+      "PID_ゼルコバ",
+      "PID_オルテンシア",
+      "PID_ミスティラ",
+      "PID_ボネ"
+    ],
+    "summary": "全角色最高魔力成长（50%）且高幸运，转魔法骑士/贤者兼顾主力法系输出与击杀刷钱。"
+  },
+  {
+    "id": "PID_ジャン",
+    "slug": "jean",
+    "name": "贾恩",
+    "nameJa": "ジャン",
+    "nameEn": "Jean",
+    "aliases": [],
+    "faction": "费列聂",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 3,
+      "day": 31,
+      "label": "3月31日"
+    },
+    "portrait": "/img/chr/jean.webp",
+    "initialClassId": "JID_モンク",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 300,
+    "innateProficiencies": [
+      "体术"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 1,
+      "mag": 0,
+      "dex": 4,
+      "spd": 2,
+      "def": 1,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "growth": {
+      "hp": 50,
+      "str": 20,
+      "mag": 20,
+      "dex": 35,
+      "spd": 40,
+      "def": 25,
+      "res": 20,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 240,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 2,
+      "dex": -1,
+      "spd": -1,
+      "def": 0,
+      "res": 0,
+      "lck": 1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_努力の才",
+      "name": "努力才能",
+      "text": "等级提升时\n基本能力值较容易上升"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_神竜聖書",
+        "IID_エレオスの歴史書",
+        "IID_虫取り網",
+        "IID_木彫りのクマ",
+        "IID_高級な羽根ペン",
+        "IID_生き物図鑑",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_日よけ帽子",
+        "IID_卓上遊び用絵札",
+        "IID_激辛調味料",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_セリーヌ",
+      "PID_クロエ",
+      "PID_ジェーデ",
+      "PID_ゼルコバ",
+      "PID_ボネ"
+    ]
+  },
+  {
+    "id": "PID_ユナカ",
+    "slug": "yunaka",
+    "name": "尤娜卡",
+    "nameJa": "ユナカ",
+    "nameEn": "Yunaka",
+    "aliases": [
+      "雅皮",
+      "盗贼姐",
+      "闪避T"
+    ],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 7,
+      "day": 28,
+      "label": "7月28日"
+    },
+    "portrait": "/img/chr/yunaka.webp",
+    "initialClassId": "JID_シーフ",
+    "initialLevel": 6,
+    "internalLevel": 0,
+    "initialSp": 500,
+    "innateProficiencies": [
+      "短剑"
+    ],
+    "baseOffsets": {
+      "hp": 0,
+      "str": 1,
+      "mag": 4,
+      "dex": 2,
+      "spd": 0,
+      "def": 2,
+      "res": 3,
+      "lck": 5,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 50,
+      "str": 35,
+      "mag": 25,
+      "dex": 40,
+      "spd": 45,
+      "def": 15,
+      "res": 45,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 285,
+    "statCapMods": {
+      "hp": 0,
+      "str": -1,
+      "mag": 0,
+      "dex": 1,
+      "spd": 2,
+      "def": -2,
+      "res": 2,
+      "lck": -1,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_殺しの技術",
+      "name": "杀人技术",
+      "text": "于回避地形发动攻击时\n必杀+15"
+    },
+    "gifts": {
+      "liked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_角笛",
+        "IID_多機能ナイフ",
+        "IID_装飾入りの短剣",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_動物用のマタタビ",
+        "IID_不思議な童話絵本",
+        "IID_強い香りの香水",
+        "IID_虫取り網",
+        "IID_木彫りのクマ",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_生き物図鑑",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_アルフレッド",
+      "PID_エーティエ",
+      "PID_ルイ",
+      "PID_シトリニカ",
+      "PID_ゼルコバ",
+      "PID_ゴルドマリー",
+      "PID_メリン",
+      "PID_パネトネ",
+      "PID_フォガート"
+    ],
+    "summary": "隐秘地形双倍回避叠加个人特技必杀加成，前中期地形战极强，搭神威放雾稳定拉扯。"
+  },
+  {
+    "id": "PID_セアダス",
+    "slug": "seadall",
+    "name": "赛安达斯",
+    "nameJa": "セアダス",
+    "nameEn": "Seadall",
+    "aliases": [
+      "舞男",
+      "舞娘",
+      "再动"
+    ],
+    "faction": "索尔姆",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 4,
+      "day": 21,
+      "label": "4月21日"
+    },
+    "portrait": "/img/chr/seadall.webp",
+    "initialClassId": "JID_ダンサー",
+    "initialLevel": 15,
+    "internalLevel": 0,
+    "initialSp": 1500,
+    "innateProficiencies": [
+      "体术"
+    ],
+    "baseOffsets": {
+      "hp": 4,
+      "str": 3,
+      "mag": 1,
+      "dex": 3,
+      "spd": 1,
+      "def": 4,
+      "res": 1,
+      "lck": 1,
+      "bld": 2
+    },
+    "growth": {
+      "hp": 55,
+      "str": 25,
+      "mag": 15,
+      "dex": 25,
+      "spd": 50,
+      "def": 25,
+      "res": 25,
+      "lck": 35,
+      "bld": 10
+    },
+    "growthTotal": 265,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": -2,
+      "dex": -1,
+      "spd": 2,
+      "def": 0,
+      "res": 0,
+      "lck": 2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_神秘の踊り",
+      "name": "神秘舞蹈",
+      "text": "回合开始时\n回复自身周围2格内的我方单位\n回复量为各单位HP最大值的10%"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_強い香りの香水",
+        "IID_日よけ帽子",
+        "IID_シロツメクサ",
+        "IID_角笛",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クロエ",
+      "PID_アンバー",
+      "PID_スタルーク",
+      "PID_シトリニカ",
+      "PID_カゲツ",
+      "PID_ロサード",
+      "PID_ミスティラ",
+      "PID_パンドロ",
+      "PID_ユナカ"
+    ],
+    "summary": "全队唯一舞者（再行动），几乎所有难度必上场；继承「再移动」即可极大提升全队上限。"
+  },
+  {
+    "id": "PID_リンデン",
+    "slug": "lindon",
+    "name": "霖丹",
+    "nameJa": "リンデン",
+    "nameEn": "Lindon",
+    "aliases": [],
+    "faction": "伊尔席翁",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 6,
+      "day": 29,
+      "label": "6月29日"
+    },
+    "portrait": "/img/chr/lindon.webp",
+    "initialClassId": "JID_セイジ",
+    "initialLevel": 5,
+    "internalLevel": 18,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "杖"
+    ],
+    "baseOffsets": {
+      "hp": 3,
+      "str": 1,
+      "mag": 4,
+      "dex": 7,
+      "spd": 3,
+      "def": 3,
+      "res": 3,
+      "lck": 2,
+      "bld": 3
+    },
+    "growth": {
+      "hp": 65,
+      "str": 25,
+      "mag": 25,
+      "dex": 25,
+      "spd": 40,
+      "def": 25,
+      "res": 40,
+      "lck": 15,
+      "bld": 10
+    },
+    "growthTotal": 270,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 2,
+      "dex": -1,
+      "spd": 0,
+      "def": -2,
+      "res": 2,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_歴戦の勘",
+      "name": "身经百战的直觉",
+      "text": "自身装备的武器等级\n低于对方时，必杀+20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_摘みたての茶葉",
+        "IID_こだわりの焼き芋",
+        "IID_よく切れる彫刻刀",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_シロツメクサ",
+        "IID_高級な羽根ペン",
+        "IID_風景の絵葉書",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_上質なハンカチ",
+        "IID_装飾入りの短剣",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_ブシュロン",
+      "PID_ジェーデ",
+      "PID_オルテンシア",
+      "PID_ジャン"
+    ]
+  },
+  {
+    "id": "PID_ザフィーア",
+    "slug": "saphir",
+    "name": "札菲亚",
+    "nameJa": "ザフィーア",
+    "nameEn": "Saphir",
+    "aliases": [],
+    "faction": "布罗帝亚",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 1,
+      "day": 17,
+      "label": "1月17日"
+    },
+    "portrait": "/img/chr/saphir.webp",
+    "initialClassId": "JID_ウォーリアー",
+    "initialLevel": 7,
+    "internalLevel": 19,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 4,
+      "str": 3,
+      "mag": 1,
+      "dex": 10,
+      "spd": 4,
+      "def": 7,
+      "res": 5,
+      "lck": 8,
+      "bld": 4
+    },
+    "growth": {
+      "hp": 80,
+      "str": 35,
+      "mag": 0,
+      "dex": 25,
+      "spd": 30,
+      "def": 30,
+      "res": 5,
+      "lck": 20,
+      "bld": 10
+    },
+    "growthTotal": 235,
+    "statCapMods": {
+      "hp": 0,
+      "str": 2,
+      "mag": -2,
+      "dex": 0,
+      "spd": 1,
+      "def": 1,
+      "res": -2,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_勝利への意思",
+      "name": "求胜意志",
+      "text": "HP为50%以下时\n命中、回避+20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_厳選ヨーグルト",
+        "IID_こだわりの焼き芋",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_釣り用の餌",
+        "IID_多機能ナイフ",
+        "IID_装飾入りの短剣",
+        "IID_卓上遊び用絵札",
+        "IID_大きなお皿",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_強い香りの香水",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_ルイ",
+      "PID_ディアマンド",
+      "PID_スタルーク",
+      "PID_ゴルドマリー",
+      "PID_パネトネ",
+      "PID_リンデン"
+    ]
+  },
+  {
+    "id": "PID_ヴェイル",
+    "slug": "veyle",
+    "name": "贝珥",
+    "nameJa": "ヴェイル",
+    "nameEn": "Veyle",
+    "aliases": [
+      "贝珥",
+      "邪龙妹"
+    ],
+    "faction": "格拉多伦",
+    "isDlc": false,
+    "gender": "女",
+    "birthday": {
+      "month": 9,
+      "day": 12,
+      "label": "9月12日"
+    },
+    "portrait": "/img/chr/veyle.webp",
+    "initialClassId": "JID_邪竜ノ娘",
+    "initialLevel": 35,
+    "internalLevel": 0,
+    "initialSp": 2500,
+    "innateProficiencies": [
+      "魔法"
+    ],
+    "baseOffsets": {
+      "hp": 1,
+      "str": 8,
+      "mag": 4,
+      "dex": 8,
+      "spd": 8,
+      "def": 6,
+      "res": 10,
+      "lck": 8,
+      "bld": 3
+    },
+    "growth": {
+      "hp": 40,
+      "str": 25,
+      "mag": 45,
+      "dex": 35,
+      "spd": 30,
+      "def": 25,
+      "res": 35,
+      "lck": 20,
+      "bld": 0
+    },
+    "growthTotal": 255,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 3,
+      "dex": 0,
+      "spd": -1,
+      "def": 0,
+      "res": 3,
+      "lck": -2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_邪竜の救済",
+      "name": "邪龙的救济",
+      "text": "相邻我方单位造成的伤害+1\n所受伤害-3"
+    },
+    "gifts": {
+      "liked": [
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_キクの花",
+        "IID_レンズマメの花",
+        "IID_ユリの花",
+        "IID_コマツナの花",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_卓上遊び用絵札",
+        "IID_激辛調味料",
+        "IID_美しい蝋燭",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_強い香りの香水",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_クラン",
+      "PID_アルフレッド",
+      "PID_ディアマンド",
+      "PID_シトリニカ",
+      "PID_アイビー",
+      "PID_オルテンシア",
+      "PID_ミスティラ",
+      "PID_メリン",
+      "PID_パンドロ",
+      "PID_セアダス"
+    ],
+    "summary": "后期强力龙族魔法单位，搭神威/塞涅里欧（DLC）可打龙族特效或高必杀反手。"
+  },
+  {
+    "id": "PID_モーヴ",
+    "slug": "mauvier",
+    "name": "莫布",
+    "nameJa": "モーヴ",
+    "nameEn": "Mauvier",
+    "aliases": [],
+    "faction": "格拉多伦",
+    "isDlc": false,
+    "gender": "男",
+    "birthday": {
+      "month": 9,
+      "day": 13,
+      "label": "9月13日"
+    },
+    "portrait": "/img/chr/mauvier.webp",
+    "initialClassId": "JID_ロイヤルナイト",
+    "initialLevel": 12,
+    "internalLevel": 0,
+    "initialSp": 2500,
+    "innateProficiencies": [
+      "杖"
+    ],
+    "baseOffsets": {
+      "hp": 7,
+      "str": 3,
+      "mag": 6,
+      "dex": 4,
+      "spd": 3,
+      "def": 6,
+      "res": 6,
+      "lck": 6,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 70,
+      "str": 35,
+      "mag": 40,
+      "dex": 40,
+      "spd": 35,
+      "def": 50,
+      "res": 45,
+      "lck": 15,
+      "bld": 15
+    },
+    "growthTotal": 345,
+    "statCapMods": {
+      "hp": 0,
+      "str": 1,
+      "mag": 2,
+      "dex": 1,
+      "spd": -2,
+      "def": 1,
+      "res": 1,
+      "lck": -2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_次への備え",
+      "name": "蓄势待发",
+      "text": "不展开战斗及不使用道具便待命时\n防守+2，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_キクの花",
+        "IID_レンズマメの花",
+        "IID_ユリの花",
+        "IID_コマツナの花",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_多機能ナイフ",
+        "IID_装飾入りの短剣",
+        "IID_激辛調味料",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_シカ角の耳飾り",
+        "IID_卓上遊び用絵札",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴァンドレ",
+      "PID_セリーヌ",
+      "PID_アンバー",
+      "PID_アイビー",
+      "PID_ロサード",
+      "PID_パンドロ",
+      "PID_ボネ",
+      "PID_アンナ",
+      "PID_リンデン",
+      "PID_ヴェイル"
+    ]
+  },
+  {
+    "id": "PID_エル",
+    "slug": "nel",
+    "name": "爱尔",
+    "nameJa": "エル",
+    "nameEn": "Nel",
+    "aliases": [
+      "爱尔",
+      "DLC龙女",
+      "邪龙之女"
+    ],
+    "faction": "邪龙之章",
+    "isDlc": true,
+    "gender": "女",
+    "birthday": {
+      "month": 2,
+      "day": 24,
+      "label": "2月24日"
+    },
+    "portrait": "/img/chr/nel.webp",
+    "initialClassId": "JID_裏邪竜ノ娘",
+    "initialLevel": 20,
+    "internalLevel": 0,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "枪"
+    ],
+    "baseOffsets": {
+      "hp": 5,
+      "str": 3,
+      "mag": 2,
+      "dex": 4,
+      "spd": 5,
+      "def": 3,
+      "res": 3,
+      "lck": 5,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 55,
+      "str": 30,
+      "mag": 25,
+      "dex": 40,
+      "spd": 45,
+      "def": 30,
+      "res": 35,
+      "lck": 30,
+      "bld": 10
+    },
+    "growthTotal": 300,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 0,
+      "spd": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_守護者",
+      "name": "守护者",
+      "text": "拉法尔受到敌人攻击时\n必杀+10，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_硬い干し肉",
+        "IID_動物用のマタタビ",
+        "IID_よく切れる彫刻刀",
+        "IID_神竜聖書",
+        "IID_虫取り網",
+        "IID_キクの花",
+        "IID_レンズマメの花",
+        "IID_ユリの花",
+        "IID_コマツナの花",
+        "IID_ルピナスの花",
+        "IID_シロツメクサ",
+        "IID_手作りの花輪",
+        "IID_多機能ナイフ",
+        "IID_木彫りのクマ",
+        "IID_装飾入りの短剣",
+        "IID_激辛調味料",
+        "IID_風景の絵葉書",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_摘みたての茶葉",
+        "IID_不思議な童話絵本",
+        "IID_強い香りの香水",
+        "IID_可愛いエプロン",
+        "IID_釣り用の餌",
+        "IID_上質なハンカチ",
+        "IID_シカ角の耳飾り",
+        "IID_美しい蝋燭",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ディアマンド",
+      "PID_ミスティラ",
+      "PID_ヴェイル"
+    ],
+    "summary": "DLC「邪龙之章」通关加入，专属职业可龙化与使用龙石，与拉法尔同场可触发个人特技。"
+  },
+  {
+    "id": "PID_ラファール",
+    "slug": "rafal",
+    "name": "拉法尔",
+    "nameJa": "ラファール",
+    "nameEn": "Rafal",
+    "aliases": [
+      "拉法尔",
+      "伊尔",
+      "DLC龙子"
+    ],
+    "faction": "邪龙之章",
+    "isDlc": true,
+    "gender": "男",
+    "birthday": {
+      "month": 12,
+      "day": 31,
+      "label": "12月31日"
+    },
+    "portrait": "/img/chr/rafal.webp",
+    "initialClassId": "JID_裏邪竜ノ子",
+    "initialLevel": 20,
+    "internalLevel": 0,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 6,
+      "str": 6,
+      "mag": 0,
+      "dex": 4,
+      "spd": 4,
+      "def": 6,
+      "res": 2,
+      "lck": 5,
+      "bld": 2
+    },
+    "growth": {
+      "hp": 70,
+      "str": 40,
+      "mag": 10,
+      "dex": 40,
+      "spd": 35,
+      "def": 45,
+      "res": 20,
+      "lck": 10,
+      "bld": 10
+    },
+    "growthTotal": 280,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "dex": 0,
+      "spd": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_負けず嫌い",
+      "name": "争强好胜",
+      "text": "周围2格内的我方单位\n打倒敌人时，必杀+10\n效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_こだわりの焼き芋",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_上質なハンカチ",
+        "IID_高級な羽根ペン",
+        "IID_卓上遊び用絵札",
+        "IID_風景の絵葉書",
+        "IID_美しい蝋燭",
+        "IID_怪しいお札",
+        "IID_大きなお皿",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_よく切れる彫刻刀",
+        "IID_多機能ナイフ",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_アルフレッド",
+      "PID_アイビー",
+      "PID_モーヴ"
+    ],
+    "summary": "DLC「邪龙之章」通关加入，高力高防龙族单位，个人特技可回复结合槽。"
+  },
+  {
+    "id": "PID_セレスティア",
+    "slug": "zelestia",
+    "name": "赛勒斯提雅",
+    "nameJa": "セレスティア",
+    "nameEn": "Zelestia",
+    "aliases": [],
+    "faction": "邪龙之章",
+    "isDlc": true,
+    "gender": "女",
+    "birthday": {
+      "month": 11,
+      "day": 21,
+      "label": "11月21日"
+    },
+    "portrait": "/img/chr/zelestia.webp",
+    "initialClassId": "JID_メリュジーヌ_味方",
+    "initialLevel": 20,
+    "internalLevel": 0,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "剑"
+    ],
+    "baseOffsets": {
+      "hp": 5,
+      "str": 3,
+      "mag": 3,
+      "dex": 3,
+      "spd": 2,
+      "def": 3,
+      "res": 3,
+      "lck": 1,
+      "bld": 2
+    },
+    "growth": {
+      "hp": 60,
+      "str": 35,
+      "mag": 35,
+      "dex": 35,
+      "spd": 50,
+      "def": 30,
+      "res": 35,
+      "lck": 20,
+      "bld": 5
+    },
+    "growthTotal": 305,
+    "statCapMods": {
+      "hp": 0,
+      "str": 0,
+      "mag": 1,
+      "dex": 0,
+      "spd": 2,
+      "def": 1,
+      "res": 1,
+      "lck": -3,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_ムードメーカー",
+      "name": "开心果",
+      "text": "打倒敌人时，周围2格内的我方单位\n命中+20，效果持续1回合"
+    },
+    "gifts": {
+      "liked": [
+        "IID_こだわりの焼き芋",
+        "IID_動物用のマタタビ",
+        "IID_虫取り網",
+        "IID_日よけ帽子",
+        "IID_角笛",
+        "IID_手作りの花輪",
+        "IID_可愛いエプロン",
+        "IID_木彫りのクマ",
+        "IID_卓上遊び用絵札",
+        "IID_生き物図鑑",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_厳選ヨーグルト",
+        "IID_よく切れる彫刻刀",
+        "IID_不思議な童話絵本",
+        "IID_世界各国の詩集",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_怪しいお札",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴェイル",
+      "PID_モーヴ"
+    ]
+  },
+  {
+    "id": "PID_グレゴリー",
+    "slug": "gregory",
+    "name": "孤雷葛里",
+    "nameJa": "グレゴリー",
+    "nameEn": "Gregory",
+    "aliases": [],
+    "faction": "邪龙之章",
+    "isDlc": true,
+    "gender": "男",
+    "birthday": {
+      "month": 9,
+      "day": 17,
+      "label": "9月17日"
+    },
+    "portrait": "/img/chr/gregory.webp",
+    "initialClassId": "JID_セイジ",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "杖"
+    ],
+    "baseOffsets": {
+      "hp": 5,
+      "str": 3,
+      "mag": 6,
+      "dex": 1,
+      "spd": 1,
+      "def": 3,
+      "res": 6,
+      "lck": 1,
+      "bld": 2
+    },
+    "growth": {
+      "hp": 55,
+      "str": 30,
+      "mag": 50,
+      "dex": 20,
+      "spd": 25,
+      "def": 35,
+      "res": 50,
+      "lck": 25,
+      "bld": 5
+    },
+    "growthTotal": 295,
+    "statCapMods": {
+      "hp": 0,
+      "str": -2,
+      "mag": 3,
+      "dex": -2,
+      "spd": -2,
+      "def": 0,
+      "res": 3,
+      "lck": 2,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_生存戦略",
+      "name": "生存战略",
+      "text": "自身周围3格内的敌方单位\n多于我方单位时，回避+20"
+    },
+    "gifts": {
+      "liked": [
+        "IID_動物用のマタタビ",
+        "IID_よく切れる彫刻刀",
+        "IID_キクの花",
+        "IID_レンズマメの花",
+        "IID_ユリの花",
+        "IID_コマツナの花",
+        "IID_ルピナスの花",
+        "IID_手作りの花輪",
+        "IID_木彫りのクマ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_風景の絵葉書",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_硬い干し肉",
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_装飾入りの短剣",
+        "IID_激辛調味料",
+        "IID_怪しいお札",
+        "IID_包帯",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴェイル",
+      "PID_モーヴ"
+    ]
+  },
+  {
+    "id": "PID_マデリーン",
+    "slug": "madeline",
+    "name": "玛德琳",
+    "nameJa": "マデリーン",
+    "nameEn": "Madeline",
+    "aliases": [],
+    "faction": "邪龙之章",
+    "isDlc": true,
+    "gender": "女",
+    "birthday": {
+      "month": 4,
+      "day": 4,
+      "label": "4月4日"
+    },
+    "portrait": "/img/chr/madeline.webp",
+    "initialClassId": "JID_ジェネラル",
+    "initialLevel": 1,
+    "internalLevel": 0,
+    "initialSp": 2000,
+    "innateProficiencies": [
+      "斧"
+    ],
+    "baseOffsets": {
+      "hp": 4,
+      "str": 3,
+      "mag": 1,
+      "dex": 2,
+      "spd": 2,
+      "def": 3,
+      "res": 3,
+      "lck": 1,
+      "bld": 1
+    },
+    "growth": {
+      "hp": 75,
+      "str": 50,
+      "mag": 20,
+      "dex": 15,
+      "spd": 15,
+      "def": 55,
+      "res": 25,
+      "lck": 25,
+      "bld": 10
+    },
+    "growthTotal": 290,
+    "statCapMods": {
+      "hp": 0,
+      "str": 3,
+      "mag": 0,
+      "dex": -2,
+      "spd": -2,
+      "def": 3,
+      "res": -1,
+      "lck": 0,
+      "bld": 0
+    },
+    "personalSkill": {
+      "id": "SID_理想の騎士像",
+      "name": "理想中的骑士",
+      "text": "受到敌人攻击时\n若有我方单位与自身相邻\n所受伤害-2"
+    },
+    "gifts": {
+      "liked": [
+        "IID_鍛錬用の重り石",
+        "IID_塗る筋肉増強剤",
+        "IID_難しい哲学書",
+        "IID_エレオスの歴史書",
+        "IID_日よけ帽子",
+        "IID_高級な羽根ペン",
+        "IID_風景の絵葉書",
+        "IID_包帯",
+        "IID_守り神の宝石"
+      ],
+      "disliked": [
+        "IID_よく切れる彫刻刀",
+        "IID_強い香りの香水",
+        "IID_虫取り網",
+        "IID_シロツメクサ",
+        "IID_可愛いエプロン",
+        "IID_釣り用の餌",
+        "IID_多機能ナイフ",
+        "IID_裁縫セット",
+        "IID_ヤギの毛糸玉",
+        "IID_上質なハンカチ",
+        "IID_装飾入りの短剣",
+        "IID_生き物図鑑",
+        "IID_大きなお皿",
+        "IID_馬糞"
+      ]
+    },
+    "supportIds": [
+      "PID_リュール",
+      "PID_ヴェイル",
+      "PID_モーヴ"
+    ]
+  }
+]

@@ -1,0 +1,5830 @@
+{
+  "characters": {
+    "PID_リュール": {
+      "ja": "リュール",
+      "en": "Alear"
+    },
+    "PID_ヴァンドレ": {
+      "ja": "ヴァンドレ",
+      "en": "Vander"
+    },
+    "PID_クラン": {
+      "ja": "クラン",
+      "en": "Clanne"
+    },
+    "PID_フラン": {
+      "ja": "フラン",
+      "en": "Framme"
+    },
+    "PID_アルフレッド": {
+      "ja": "アルフレッド",
+      "en": "Alfred"
+    },
+    "PID_ブシュロン": {
+      "ja": "ブシュロン",
+      "en": "Boucheron"
+    },
+    "PID_エーティエ": {
+      "ja": "エーティエ",
+      "en": "Etie"
+    },
+    "PID_セリーヌ": {
+      "ja": "セリーヌ",
+      "en": "Céline"
+    },
+    "PID_ルイ": {
+      "ja": "ルイ",
+      "en": "Louis"
+    },
+    "PID_クロエ": {
+      "ja": "クロエ",
+      "en": "Chloé"
+    },
+    "PID_ディアマンド": {
+      "ja": "ディアマンド",
+      "en": "Diamant"
+    },
+    "PID_アンバー": {
+      "ja": "アンバー",
+      "en": "Amber"
+    },
+    "PID_ジェーデ": {
+      "ja": "ジェーデ",
+      "en": "Jade"
+    },
+    "PID_スタルーク": {
+      "ja": "スタルーク",
+      "en": "Alcryst"
+    },
+    "PID_ラピス": {
+      "ja": "ラピス",
+      "en": "Lapis"
+    },
+    "PID_シトリニカ": {
+      "ja": "シトリニカ",
+      "en": "Citrinne"
+    },
+    "PID_アイビー": {
+      "ja": "アイビー",
+      "en": "Ivy"
+    },
+    "PID_ゼルコバ": {
+      "ja": "ゼルコバ",
+      "en": "Zelkov"
+    },
+    "PID_カゲツ": {
+      "ja": "カゲツ",
+      "en": "Kagetsu"
+    },
+    "PID_オルテンシア": {
+      "ja": "オルテンシア",
+      "en": "Hortensia"
+    },
+    "PID_ロサード": {
+      "ja": "ロサード",
+      "en": "Rosado"
+    },
+    "PID_ゴルドマリー": {
+      "ja": "ゴルドマリー",
+      "en": "Goldmary"
+    },
+    "PID_ミスティラ": {
+      "ja": "ミスティラ",
+      "en": "Timerra"
+    },
+    "PID_メリン": {
+      "ja": "メリン",
+      "en": "Merrin"
+    },
+    "PID_パネトネ": {
+      "ja": "パネトネ",
+      "en": "Panette"
+    },
+    "PID_フォガート": {
+      "ja": "フォガート",
+      "en": "Fogado"
+    },
+    "PID_パンドロ": {
+      "ja": "パンドロ",
+      "en": "Pandreo"
+    },
+    "PID_ボネ": {
+      "ja": "ボネ",
+      "en": "Bunet"
+    },
+    "PID_アンナ": {
+      "ja": "アンナ",
+      "en": "Anna"
+    },
+    "PID_ジャン": {
+      "ja": "ジャン",
+      "en": "Jean"
+    },
+    "PID_ユナカ": {
+      "ja": "ユナカ",
+      "en": "Yunaka"
+    },
+    "PID_セアダス": {
+      "ja": "セアダス",
+      "en": "Seadall"
+    },
+    "PID_リンデン": {
+      "ja": "リンデン",
+      "en": "Lindon"
+    },
+    "PID_ザフィーア": {
+      "ja": "ザフィーア",
+      "en": "Saphir"
+    },
+    "PID_ヴェイル": {
+      "ja": "ヴェイル",
+      "en": "Veyle"
+    },
+    "PID_モーヴ": {
+      "ja": "モーヴ",
+      "en": "Mauvier"
+    },
+    "PID_エル": {
+      "ja": "エル",
+      "en": "Nel"
+    },
+    "PID_ラファール": {
+      "ja": "ラファール",
+      "en": "Rafal"
+    },
+    "PID_セレスティア": {
+      "ja": "セレスティア",
+      "en": "Zelestia"
+    },
+    "PID_グレゴリー": {
+      "ja": "グレゴリー",
+      "en": "Gregory"
+    },
+    "PID_マデリーン": {
+      "ja": "マデリーン",
+      "en": "Madeline"
+    }
+  },
+  "classes": {
+    "JID_神竜ノ子": {
+      "ja": "神竜ノ子",
+      "en": "Dragon Child"
+    },
+    "JID_神竜ノ王": {
+      "ja": "神竜ノ王",
+      "en": "Divine Dragon"
+    },
+    "JID_邪竜ノ娘": {
+      "ja": "邪竜ノ娘",
+      "en": "Fell Child"
+    },
+    "JID_アヴニール下級": {
+      "ja": "ノーブル",
+      "en": "Noble"
+    },
+    "JID_アヴニール": {
+      "ja": "アヴニール",
+      "en": "Avenir"
+    },
+    "JID_フロラージュ下級": {
+      "ja": "ノーブル",
+      "en": "Noble"
+    },
+    "JID_フロラージュ": {
+      "ja": "フロラージュ",
+      "en": "Vidame"
+    },
+    "JID_スュクセサール下級": {
+      "ja": "ロード",
+      "en": "Lord"
+    },
+    "JID_スュクセサール": {
+      "ja": "スュクセサール",
+      "en": "Successeur"
+    },
+    "JID_ティラユール下級": {
+      "ja": "ロード",
+      "en": "Lord"
+    },
+    "JID_ティラユール": {
+      "ja": "ティラユール",
+      "en": "Tireur d'élite"
+    },
+    "JID_リンドブルム下級": {
+      "ja": "テイマー",
+      "en": "Wing Tamer"
+    },
+    "JID_リンドブルム": {
+      "ja": "リンドブルム",
+      "en": "Lindwurm"
+    },
+    "JID_スレイプニル下級": {
+      "ja": "テイマー",
+      "en": "Wing Tamer"
+    },
+    "JID_スレイプニル": {
+      "ja": "スレイプニル",
+      "en": "Sleipnir Rider"
+    },
+    "JID_ピッチフォーク下級": {
+      "ja": "ヴィジランテ",
+      "en": "Sentinel"
+    },
+    "JID_ピッチフォーク": {
+      "ja": "ピッチフォーク",
+      "en": "Picket"
+    },
+    "JID_クピードー下級": {
+      "ja": "ヴィジランテ",
+      "en": "Sentinel"
+    },
+    "JID_クピードー": {
+      "ja": "クピードー",
+      "en": "Cupido"
+    },
+    "JID_ソードファイター": {
+      "ja": "ソードファイター",
+      "en": "Sword Fighter"
+    },
+    "JID_ソードマスター": {
+      "ja": "ソードマスター",
+      "en": "Swordmaster"
+    },
+    "JID_ブレイブヒーロー": {
+      "ja": "ブレイブヒーロー",
+      "en": "Hero"
+    },
+    "JID_ランスファイター": {
+      "ja": "ランスファイター",
+      "en": "Lance Fighter"
+    },
+    "JID_ハルバーディア": {
+      "ja": "ハルバーディア",
+      "en": "Halberdier"
+    },
+    "JID_ロイヤルナイト": {
+      "ja": "ロイヤルナイト",
+      "en": "Royal Knight"
+    },
+    "JID_アクスファイター": {
+      "ja": "アクスファイター",
+      "en": "Axe Fighter"
+    },
+    "JID_ベルセルク": {
+      "ja": "ベルセルク",
+      "en": "Berserker"
+    },
+    "JID_ウォーリアー": {
+      "ja": "ウォーリアー",
+      "en": "Warrior"
+    },
+    "JID_アーチャー": {
+      "ja": "アーチャー",
+      "en": "Archer"
+    },
+    "JID_スナイパー": {
+      "ja": "スナイパー",
+      "en": "Sniper"
+    },
+    "JID_ボウナイト": {
+      "ja": "ボウナイト",
+      "en": "Bow Knight"
+    },
+    "JID_ソードアーマー": {
+      "ja": "ソードアーマー",
+      "en": "Sword Armor"
+    },
+    "JID_ランスアーマー": {
+      "ja": "ランスアーマー",
+      "en": "Lance Armor"
+    },
+    "JID_アクスアーマー": {
+      "ja": "アクスアーマー",
+      "en": "Axe Armor"
+    },
+    "JID_ジェネラル": {
+      "ja": "ジェネラル",
+      "en": "General"
+    },
+    "JID_グレートナイト": {
+      "ja": "グレートナイト",
+      "en": "Great Knight"
+    },
+    "JID_ソードナイト": {
+      "ja": "ソードナイト",
+      "en": "Sword Cavalier"
+    },
+    "JID_ランスナイト": {
+      "ja": "ランスナイト",
+      "en": "Lance Cavalier"
+    },
+    "JID_アクスナイト": {
+      "ja": "アクスナイト",
+      "en": "Axe Cavalier"
+    },
+    "JID_パラディン": {
+      "ja": "パラディン",
+      "en": "Paladin"
+    },
+    "JID_ウルフナイト": {
+      "ja": "ウルフナイト",
+      "en": "Wolf Knight"
+    },
+    "JID_マージ": {
+      "ja": "マージ",
+      "en": "Mage"
+    },
+    "JID_セイジ": {
+      "ja": "セイジ",
+      "en": "Sage"
+    },
+    "JID_マージナイト": {
+      "ja": "マージナイト",
+      "en": "Mage Knight"
+    },
+    "JID_モンク": {
+      "ja": "モンク",
+      "en": "Martial Monk"
+    },
+    "JID_マスターモンク": {
+      "ja": "マスターモンク",
+      "en": "Martial Master"
+    },
+    "JID_ハイプリースト": {
+      "ja": "ハイプリースト",
+      "en": "High Priest"
+    },
+    "JID_ソードペガサス": {
+      "ja": "ソードペガサス",
+      "en": "Sword Flier"
+    },
+    "JID_ランスペガサス": {
+      "ja": "ランスペガサス",
+      "en": "Lance Flier"
+    },
+    "JID_アクスペガサス": {
+      "ja": "アクスペガサス",
+      "en": "Axe Flier"
+    },
+    "JID_グリフォンナイト": {
+      "ja": "グリフォンナイト",
+      "en": "Griffin Knight"
+    },
+    "JID_ドラゴンナイト": {
+      "ja": "ドラゴンナイト",
+      "en": "Wyvern Knight"
+    },
+    "JID_シーフ": {
+      "ja": "シーフ",
+      "en": "Thief"
+    },
+    "JID_ダンサー": {
+      "ja": "ダンサー",
+      "en": "Dancer"
+    },
+    "JID_裏邪竜ノ娘": {
+      "ja": "邪竜ノ娘",
+      "en": "Fell Child"
+    },
+    "JID_裏邪竜ノ子": {
+      "ja": "邪竜ノ子",
+      "en": "Fell Child"
+    },
+    "JID_メリュジーヌ_味方": {
+      "ja": "メリュジーヌ",
+      "en": "Melusine"
+    },
+    "JID_エンチャント": {
+      "ja": "エンチャント",
+      "en": "Enchanter"
+    },
+    "JID_マージカノン": {
+      "ja": "マージカノン",
+      "en": "Mage Cannoneer"
+    }
+  },
+  "emblems": {
+    "GID_マルス": {
+      "ja": "マルス",
+      "en": "Marth"
+    },
+    "GID_セリカ": {
+      "ja": "セリカ",
+      "en": "Celica"
+    },
+    "GID_シグルド": {
+      "ja": "シグルド",
+      "en": "Sigurd"
+    },
+    "GID_リーフ": {
+      "ja": "リーフ",
+      "en": "Leif"
+    },
+    "GID_ロイ": {
+      "ja": "ロイ",
+      "en": "Roy"
+    },
+    "GID_リン": {
+      "ja": "リン",
+      "en": "Lyn"
+    },
+    "GID_エイリーク": {
+      "ja": "エイリーク",
+      "en": "Eirika"
+    },
+    "GID_エフラム": {
+      "ja": "エフラム",
+      "en": "Ephraim"
+    },
+    "GID_アイク": {
+      "ja": "アイク",
+      "en": "Ike"
+    },
+    "GID_ミカヤ": {
+      "ja": "ミカヤ",
+      "en": "Micaiah"
+    },
+    "GID_ルキナ": {
+      "ja": "ルキナ",
+      "en": "Lucina"
+    },
+    "GID_カムイ": {
+      "ja": "カムイ",
+      "en": "Corrin"
+    },
+    "GID_ベレト": {
+      "ja": "ベレト",
+      "en": "Byleth"
+    },
+    "GID_リュール": {
+      "ja": "リュール",
+      "en": "Alear"
+    },
+    "GID_チキ": {
+      "ja": "チキ",
+      "en": "Tiki"
+    },
+    "GID_ヘクトル": {
+      "ja": "ヘクトル",
+      "en": "Hector"
+    },
+    "GID_セネリオ": {
+      "ja": "セネリオ",
+      "en": "Soren"
+    },
+    "GID_クロム": {
+      "ja": "クロム",
+      "en": "Chrom"
+    },
+    "GID_ルフレ": {
+      "ja": "ルフレ",
+      "en": "Robin"
+    },
+    "GID_カミラ": {
+      "ja": "カミラ",
+      "en": "Camilla"
+    },
+    "GID_エーデルガルト": {
+      "ja": "エーデルガルト",
+      "en": "Edelgard"
+    },
+    "GID_ディミトリ": {
+      "ja": "ディミトリ",
+      "en": "Dimitri"
+    },
+    "GID_クロード": {
+      "ja": "クロード",
+      "en": "Claude"
+    },
+    "GID_ヴェロニカ": {
+      "ja": "ヴェロニカ",
+      "en": "Veronica"
+    }
+  },
+  "gifts": {
+    "IID_摘みたての茶葉": {
+      "ja": "摘みたての茶葉",
+      "en": "Tea Leaves"
+    },
+    "IID_硬い干し肉": {
+      "ja": "硬い干し肉",
+      "en": "Dried Meat"
+    },
+    "IID_厳選ヨーグルト": {
+      "ja": "厳選ヨーグルト",
+      "en": "Yogurt"
+    },
+    "IID_こだわりの焼き芋": {
+      "ja": "こだわりの焼き芋",
+      "en": "Roasted Yam"
+    },
+    "IID_鍛錬用の重り石": {
+      "ja": "鍛錬用の重り石",
+      "en": "Training Weight"
+    },
+    "IID_塗る筋肉増強剤": {
+      "ja": "塗る筋肉増強剤",
+      "en": "Muscle Balm"
+    },
+    "IID_動物用のマタタビ": {
+      "ja": "動物用のマタタビ",
+      "en": "Animal Treats"
+    },
+    "IID_よく切れる彫刻刀": {
+      "ja": "よく切れる彫刻刀",
+      "en": "Sharp Chisel"
+    },
+    "IID_不思議な童話絵本": {
+      "ja": "不思議な童話絵本",
+      "en": "Fairy-Tale Book"
+    },
+    "IID_世界各国の詩集": {
+      "ja": "世界各国の詩集",
+      "en": "Poetry Book"
+    },
+    "IID_難しい哲学書": {
+      "ja": "難しい哲学書",
+      "en": "Philosophy Book"
+    },
+    "IID_神竜聖書": {
+      "ja": "神竜聖書",
+      "en": "Dragon Scripture"
+    },
+    "IID_エレオスの歴史書": {
+      "ja": "エレオスの歴史書",
+      "en": "Elyos History"
+    },
+    "IID_強い香りの香水": {
+      "ja": "強い香りの香水",
+      "en": "Strong Perfume"
+    },
+    "IID_虫取り網": {
+      "ja": "虫取り網",
+      "en": "Butterfly Net"
+    },
+    "IID_日よけ帽子": {
+      "ja": "日よけ帽子",
+      "en": "Sun Visor"
+    },
+    "IID_キクの花": {
+      "ja": "キクの花",
+      "en": "Chrysanthemum"
+    },
+    "IID_レンズマメの花": {
+      "ja": "レンズマメの花",
+      "en": "Lentil Flower"
+    },
+    "IID_ユリの花": {
+      "ja": "ユリの花",
+      "en": "Lily"
+    },
+    "IID_コマツナの花": {
+      "ja": "コマツナの花",
+      "en": "Desert Marigold"
+    },
+    "IID_ルピナスの花": {
+      "ja": "ルピナスの花",
+      "en": "Lupine Flower"
+    },
+    "IID_シロツメクサ": {
+      "ja": "シロツメクサ",
+      "en": "White Clover"
+    },
+    "IID_角笛": {
+      "ja": "角笛",
+      "en": "Horn"
+    },
+    "IID_手作りの花輪": {
+      "ja": "手作りの花輪",
+      "en": "Flower Wreath"
+    },
+    "IID_可愛いエプロン": {
+      "ja": "可愛いエプロン",
+      "en": "Cute Apron"
+    },
+    "IID_釣り用の餌": {
+      "ja": "釣り用の餌",
+      "en": "Fishing Bait"
+    },
+    "IID_多機能ナイフ": {
+      "ja": "多機能ナイフ",
+      "en": "Utility Knife"
+    },
+    "IID_木彫りのクマ": {
+      "ja": "木彫りのクマ",
+      "en": "Bear Carving"
+    },
+    "IID_裁縫セット": {
+      "ja": "裁縫セット",
+      "en": "Sewing Kit"
+    },
+    "IID_ヤギの毛糸玉": {
+      "ja": "羊の毛糸玉",
+      "en": "Sheep Wool"
+    },
+    "IID_上質なハンカチ": {
+      "ja": "上質なハンカチ",
+      "en": "Quality Kerchief"
+    },
+    "IID_高級な羽根ペン": {
+      "ja": "高級な羽根ペン",
+      "en": "Fine Quill Pen"
+    },
+    "IID_装飾入りの短剣": {
+      "ja": "装飾入りの短剣",
+      "en": "Fancy Dagger"
+    },
+    "IID_シカ角の耳飾り": {
+      "ja": "シカ角の耳飾り",
+      "en": "Antler Earrings"
+    },
+    "IID_卓上遊び用絵札": {
+      "ja": "卓上遊び用絵札",
+      "en": "Playing Cards"
+    },
+    "IID_激辛調味料": {
+      "ja": "激辛調味料",
+      "en": "Spicy Seasonings"
+    },
+    "IID_風景の絵葉書": {
+      "ja": "風景の絵葉書",
+      "en": "Landscape Art"
+    },
+    "IID_美しい蝋燭": {
+      "ja": "美しい蝋燭",
+      "en": "Lovely Candle"
+    },
+    "IID_生き物図鑑": {
+      "ja": "生き物図鑑",
+      "en": "Field Guide"
+    },
+    "IID_怪しいお札": {
+      "ja": "怪しいお札",
+      "en": "Spooky Scroll"
+    },
+    "IID_大きなお皿": {
+      "ja": "大きなお皿",
+      "en": "Large Plate"
+    },
+    "IID_包帯": {
+      "ja": "包帯",
+      "en": "Bandages"
+    },
+    "IID_綺麗な石ころ": {
+      "ja": "綺麗な石ころ",
+      "en": "Pretty Pebble"
+    },
+    "IID_守り神の宝石": {
+      "ja": "守り神の宝石",
+      "en": "Spirit Gem"
+    },
+    "IID_馬糞": {
+      "ja": "馬糞",
+      "en": "Horse Manure"
+    }
+  },
+  "items": {
+    "IID_ほそみの剣": {
+      "ja": "ほそみの剣",
+      "en": "Slim Sword"
+    },
+    "IID_鉄の剣": {
+      "ja": "てつの剣",
+      "en": "Iron Sword"
+    },
+    "IID_鋼の剣": {
+      "ja": "はがねの剣",
+      "en": "Steel Sword"
+    },
+    "IID_銀の剣": {
+      "ja": "ぎんの剣",
+      "en": "Silver Sword"
+    },
+    "IID_アーマーキラー": {
+      "ja": "アーマーキラー",
+      "en": "Armorslayer"
+    },
+    "IID_キルソード": {
+      "ja": "キルソード",
+      "en": "Killing Edge"
+    },
+    "IID_いかづちの剣": {
+      "ja": "いかづちの剣",
+      "en": "Levin Sword"
+    },
+    "IID_倭刀": {
+      "ja": "倭刀",
+      "en": "Wo Dao"
+    },
+    "IID_ドラゴンキラー": {
+      "ja": "ドラゴンキラー",
+      "en": "Wyrmslayer"
+    },
+    "IID_勇者の剣": {
+      "ja": "勇者の剣",
+      "en": "Brave Sword"
+    },
+    "IID_リベラシオン": {
+      "ja": "リベラシオン",
+      "en": "Libération"
+    },
+    "IID_リベラシオン_M000": {
+      "ja": "リベラシオン",
+      "en": "Libération"
+    },
+    "IID_ヴィレグランツ": {
+      "ja": "ヴィレグランツ",
+      "en": "Wille Glanz"
+    },
+    "IID_クラドホルグ": {
+      "ja": "クラドホルグ",
+      "en": "Caladbolg"
+    },
+    "IID_鉄の大剣": {
+      "ja": "てつの大剣",
+      "en": "Iron Blade"
+    },
+    "IID_鋼の大剣": {
+      "ja": "はがねの大剣",
+      "en": "Steel Blade"
+    },
+    "IID_銀の大剣": {
+      "ja": "ぎんの大剣",
+      "en": "Silver Blade"
+    },
+    "IID_ゲオルギオス": {
+      "ja": "ゲオルギオス",
+      "en": "Georgios"
+    },
+    "IID_フォルクヴァング": {
+      "ja": "フォルクヴァング",
+      "en": "Fólkvangr"
+    },
+    "IID_チョコレート剣": {
+      "ja": "ビターブレード",
+      "en": "Biting Blade"
+    },
+    "IID_リベラシオン改": {
+      "ja": "リベラシオン",
+      "en": "Libération"
+    },
+    "IID_リベラシオン改_ノーマル": {
+      "ja": "リベラシオン",
+      "en": "Libération"
+    },
+    "IID_ほそみの槍": {
+      "ja": "ほそみの槍",
+      "en": "Slim Lance"
+    },
+    "IID_鉄の槍": {
+      "ja": "てつの槍",
+      "en": "Iron Lance"
+    },
+    "IID_鋼の槍": {
+      "ja": "はがねの槍",
+      "en": "Steel Lance"
+    },
+    "IID_銀の槍": {
+      "ja": "ぎんの槍",
+      "en": "Silver Lance"
+    },
+    "IID_手槍": {
+      "ja": "手槍",
+      "en": "Javelin"
+    },
+    "IID_ナイトキラー": {
+      "ja": "ナイトキラー",
+      "en": "Ridersbane"
+    },
+    "IID_キラーランス": {
+      "ja": "キラーランス",
+      "en": "Killer Lance"
+    },
+    "IID_ほのおの槍": {
+      "ja": "炎の槍",
+      "en": "Flame Lance"
+    },
+    "IID_スレンドスピア": {
+      "ja": "スレンドスピア",
+      "en": "Spear"
+    },
+    "IID_勇者の槍": {
+      "ja": "勇者の槍",
+      "en": "Brave Lance"
+    },
+    "IID_ブリューナク": {
+      "ja": "ブリューナク",
+      "en": "Brionac"
+    },
+    "IID_鉄の大槍": {
+      "ja": "てつの大槍",
+      "en": "Iron Greatlance"
+    },
+    "IID_鋼の大槍": {
+      "ja": "はがねの大槍",
+      "en": "Steel Greatlance"
+    },
+    "IID_銀の大槍": {
+      "ja": "ぎんの大槍",
+      "en": "Silver Greatlance"
+    },
+    "IID_ヴェノマス": {
+      "ja": "ヴェノマス",
+      "en": "Venomous"
+    },
+    "IID_トライゾン": {
+      "ja": "トライゾン",
+      "en": "Représailles"
+    },
+    "IID_フェンサリル": {
+      "ja": "フェンサリル",
+      "en": "Fensalir"
+    },
+    "IID_ソフトクリーム槍": {
+      "ja": "ツイスター",
+      "en": "Swirlance"
+    },
+    "IID_ショートアクス": {
+      "ja": "ショートアクス",
+      "en": "Compact Axe"
+    },
+    "IID_鉄の斧": {
+      "ja": "てつの斧",
+      "en": "Iron Axe"
+    },
+    "IID_鋼の斧": {
+      "ja": "はがねの斧",
+      "en": "Steel Axe"
+    },
+    "IID_銀の斧": {
+      "ja": "ぎんの斧",
+      "en": "Silver Axe"
+    },
+    "IID_手斧": {
+      "ja": "手斧",
+      "en": "Hand Axe"
+    },
+    "IID_ハンマー": {
+      "ja": "ハンマー",
+      "en": "Hammer"
+    },
+    "IID_ポールアクス": {
+      "ja": "ポールアクス",
+      "en": "Poleaxe"
+    },
+    "IID_キラーアクス": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_トマホーク": {
+      "ja": "トマホーク",
+      "en": "Tomahawk"
+    },
+    "IID_勇者の斧": {
+      "ja": "勇者の斧",
+      "en": "Brave Axe"
+    },
+    "IID_フラガラッハ": {
+      "ja": "フラガラッハ",
+      "en": "Fragarach"
+    },
+    "IID_鉄の大斧": {
+      "ja": "てつの大斧",
+      "en": "Iron Greataxe"
+    },
+    "IID_鋼の大斧": {
+      "ja": "はがねの大斧",
+      "en": "Steel Greataxe"
+    },
+    "IID_銀の大斧": {
+      "ja": "ぎんの大斧",
+      "en": "Silver Greataxe"
+    },
+    "IID_かぜの大斧": {
+      "ja": "風の大斧",
+      "en": "Hurricane Axe"
+    },
+    "IID_ウコンバサラ": {
+      "ja": "ウコンバサラ",
+      "en": "Ukonvasara"
+    },
+    "IID_ルヴァンシュ": {
+      "ja": "ルバンシュ",
+      "en": "Revanche"
+    },
+    "IID_ルヴァンシュ_E005": {
+      "ja": "ルバンシュ",
+      "en": "Revanche"
+    },
+    "IID_ノーアトゥーン": {
+      "ja": "ノーアトゥーン",
+      "en": "Nóatún"
+    },
+    "IID_ロリポップ斧": {
+      "ja": "ロリポックス",
+      "en": "Lollichop"
+    },
+    "IID_ショートボウ": {
+      "ja": "ショートボウ",
+      "en": "Mini Bow"
+    },
+    "IID_鉄の弓": {
+      "ja": "てつの弓",
+      "en": "Iron Bow"
+    },
+    "IID_鋼の弓": {
+      "ja": "はがねの弓",
+      "en": "Steel Bow"
+    },
+    "IID_銀の弓": {
+      "ja": "ぎんの弓",
+      "en": "Silver Bow"
+    },
+    "IID_長弓": {
+      "ja": "長弓",
+      "en": "Longbow"
+    },
+    "IID_キラーボウ": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_光の弓": {
+      "ja": "光の弓",
+      "en": "Radiant Bow"
+    },
+    "IID_勇者の弓": {
+      "ja": "勇者の弓",
+      "en": "Brave Bow"
+    },
+    "IID_レンダウィル": {
+      "ja": "レンダウィル",
+      "en": "Lendabair"
+    },
+    "IID_クロワッサン弓": {
+      "ja": "アルクロワッサン",
+      "en": "Croissbow"
+    },
+    "IID_ショートナイフ": {
+      "ja": "ショートナイフ",
+      "en": "Short Knife"
+    },
+    "IID_鉄のナイフ": {
+      "ja": "てつのナイフ",
+      "en": "Iron Dagger"
+    },
+    "IID_鋼のナイフ": {
+      "ja": "はがねのナイフ",
+      "en": "Steel Dagger"
+    },
+    "IID_銀のナイフ": {
+      "ja": "ぎんのナイフ",
+      "en": "Silver Dagger"
+    },
+    "IID_カルド": {
+      "ja": "カルド",
+      "en": "Kard"
+    },
+    "IID_スティレット": {
+      "ja": "スティレット",
+      "en": "Stiletto"
+    },
+    "IID_ペシュカド": {
+      "ja": "ペシュカド",
+      "en": "Peshkatz"
+    },
+    "IID_ミセリコルデ": {
+      "ja": "ミセリコルデ",
+      "en": "Misericorde"
+    },
+    "IID_シンクエディア": {
+      "ja": "シンクエディア",
+      "en": "Cinquedea"
+    },
+    "IID_カルンウェナン": {
+      "ja": "カルンウェナン",
+      "en": "Carnwenhan"
+    },
+    "IID_おだんご短剣": {
+      "ja": "ダンブラザーズ",
+      "en": "Confectioknife"
+    },
+    "IID_サージ": {
+      "ja": "サージ",
+      "en": "Surge"
+    },
+    "IID_ファイアー": {
+      "ja": "ファイアー",
+      "en": "Fire"
+    },
+    "IID_サンダー": {
+      "ja": "サンダー",
+      "en": "Thunder"
+    },
+    "IID_ウィンド": {
+      "ja": "ウインド",
+      "en": "Wind"
+    },
+    "IID_エルサージ": {
+      "ja": "エルサージ",
+      "en": "Elsurge"
+    },
+    "IID_エルファイアー": {
+      "ja": "エルファイアー",
+      "en": "Elfire"
+    },
+    "IID_エルサンダー": {
+      "ja": "エルサンダー",
+      "en": "Elthunder"
+    },
+    "IID_エルウィンド": {
+      "ja": "エルウインド",
+      "en": "Elwind"
+    },
+    "IID_ボルガノン": {
+      "ja": "ボルガノン",
+      "en": "Bolganone"
+    },
+    "IID_トロン": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_トロン_セピア専用": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_エクスカリバー": {
+      "ja": "エクスカリバー",
+      "en": "Excalibur"
+    },
+    "IID_エクスカリバー_グリ専用": {
+      "ja": "エクスカリバー",
+      "en": "Excalibur"
+    },
+    "IID_ノヴァ": {
+      "ja": "ノヴァ",
+      "en": "Nova"
+    },
+    "IID_メティオ": {
+      "ja": "メティオ",
+      "en": "Meteor"
+    },
+    "IID_メティオ_G004": {
+      "ja": "メティオ",
+      "en": "Meteor"
+    },
+    "IID_オヴスキュリテ": {
+      "ja": "オヴスキュリテ",
+      "en": "Obscurité"
+    },
+    "IID_オヴスキュリテ_M000": {
+      "ja": "オヴスキュリテ",
+      "en": "Obscurité"
+    },
+    "IID_ティラミス魔道書": {
+      "ja": "ティラミストーム",
+      "en": "Tiramistorm"
+    },
+    "IID_ライブ": {
+      "ja": "ライブ",
+      "en": "Heal"
+    },
+    "IID_リライブ": {
+      "ja": "リライブ",
+      "en": "Mend"
+    },
+    "IID_リブロー": {
+      "ja": "リブロー",
+      "en": "Physic"
+    },
+    "IID_リブロー_G004": {
+      "ja": "リブロー",
+      "en": "Physic"
+    },
+    "IID_リカバー": {
+      "ja": "リカバー",
+      "en": "Recover"
+    },
+    "IID_リザーブ": {
+      "ja": "リザーブ",
+      "en": "Fortify"
+    },
+    "IID_レスト": {
+      "ja": "レスト",
+      "en": "Restore"
+    },
+    "IID_ワープ": {
+      "ja": "ワープ",
+      "en": "Warp"
+    },
+    "IID_リワープ": {
+      "ja": "リワープ",
+      "en": "Rewarp"
+    },
+    "IID_レスキュー": {
+      "ja": "レスキュー",
+      "en": "Rescue"
+    },
+    "IID_レスキュー_M019": {
+      "ja": "レスキュー",
+      "en": "Rescue"
+    },
+    "IID_ドロー": {
+      "ja": "ドロー",
+      "en": "Entrap"
+    },
+    "IID_トーチ": {
+      "ja": "トーチ",
+      "en": "Illume"
+    },
+    "IID_フリーズ": {
+      "ja": "フリーズ",
+      "en": "Freeze"
+    },
+    "IID_フリーズ_S010": {
+      "ja": "フリーズ",
+      "en": "Freeze"
+    },
+    "IID_サイレス": {
+      "ja": "サイレス",
+      "en": "Silence"
+    },
+    "IID_サイレス_S010": {
+      "ja": "サイレス",
+      "en": "Silence"
+    },
+    "IID_アイスロック": {
+      "ja": "アイスロック",
+      "en": "Obstruct"
+    },
+    "IID_コラプス": {
+      "ja": "コラプス",
+      "en": "Fracture"
+    },
+    "IID_コラプス_M014": {
+      "ja": "コラプス",
+      "en": "Fracture"
+    },
+    "IID_コラプス_S010": {
+      "ja": "コラプス",
+      "en": "Fracture"
+    },
+    "IID_ノードゥス": {
+      "ja": "ノードゥス",
+      "en": "Nodus"
+    },
+    "IID_カップケーキ杖": {
+      "ja": "ティータイム",
+      "en": "Treat"
+    },
+    "IID_初心の法": {
+      "ja": "見習の体術",
+      "en": "Initiate Art"
+    },
+    "IID_鉄身の法": {
+      "ja": "基本の体術",
+      "en": "Iron-Body Art"
+    },
+    "IID_鋼身の法": {
+      "ja": "上級の体術",
+      "en": "Steel-Hand Art"
+    },
+    "IID_銀身の法": {
+      "ja": "達人の体術",
+      "en": "Silver-Spirit Art"
+    },
+    "IID_護身の法": {
+      "ja": "護身の体術",
+      "en": "Shielding Art"
+    },
+    "IID_閃進の法": {
+      "ja": "閃進の体術",
+      "en": "Flashing Fist Art"
+    },
+    "IID_覇神の法": {
+      "ja": "覇神の体術",
+      "en": "Divine Fist Art"
+    },
+    "IID_ロールケーキ体術": {
+      "ja": "勁氣の体術",
+      "en": "Scrollcake"
+    },
+    "IID_火のブレス": {
+      "ja": "火のブレス",
+      "en": "Fire Breath"
+    },
+    "IID_炎塊": {
+      "ja": "炎塊",
+      "en": "Fireball"
+    },
+    "IID_ソンブル_物理攻撃": {
+      "ja": "邪竜ノ強撃",
+      "en": "Fell Assault"
+    },
+    "IID_ソンブル_魔法攻撃": {
+      "ja": "邪竜ノ波動",
+      "en": "Fell Surge"
+    },
+    "IID_ソンブル_回転アタック": {
+      "ja": "邪竜旋転乱舞",
+      "en": "Whirling Death"
+    },
+    "IID_ソンブル_ビーム": {
+      "ja": "邪竜吼号砲",
+      "en": "Howling Beam"
+    },
+    "IID_ソンブル_エンゲージブレイク": {
+      "ja": "エンゲージブレイク",
+      "en": "Disengage"
+    },
+    "IID_弾_物理": {
+      "ja": "ノーマルシェル",
+      "en": "Standard Blast"
+    },
+    "IID_弾_魔法": {
+      "ja": "マジックシェル",
+      "en": "Magic Blast"
+    },
+    "IID_弾_フリーズ": {
+      "ja": "フリーズシェル",
+      "en": "Freeze Blast"
+    },
+    "IID_弾_サイレス": {
+      "ja": "サイレスシェル",
+      "en": "Silence Blast"
+    },
+    "IID_弾_ブレイク": {
+      "ja": "ブレイクシェル",
+      "en": "Break Blast"
+    },
+    "IID_弾_毒": {
+      "ja": "ヴェノムシェル",
+      "en": "Venom Blast"
+    },
+    "IID_弾_飛行特効": {
+      "ja": "トルネードシェル",
+      "en": "Tornado Blast"
+    },
+    "IID_弾_重装特効": {
+      "ja": "クラッシュシェル",
+      "en": "Armor Blast"
+    },
+    "IID_弾_騎馬特効": {
+      "ja": "ヘビーシェル",
+      "en": "Rider Blast"
+    },
+    "IID_弾_竜特効": {
+      "ja": "バスターシェル",
+      "en": "Wyrm Blast"
+    },
+    "IID_弾_異形特効": {
+      "ja": "ピースシェル",
+      "en": "Holy Blast"
+    },
+    "IID_弾_物理_強": {
+      "ja": "ソリッドシェル",
+      "en": "Mighty Blast"
+    },
+    "IID_弾_魔法_強": {
+      "ja": "ブーストシェル",
+      "en": "Eldritch Blast"
+    },
+    "IID_弾_防御無視": {
+      "ja": "ピアシングシェル",
+      "en": "Piercing Blast"
+    },
+    "IID_牙": {
+      "ja": "牙",
+      "en": "Fangs"
+    },
+    "IID_氷のブレス": {
+      "ja": "氷のブレス",
+      "en": "Freezing Breath"
+    },
+    "IID_氷塊": {
+      "ja": "氷塊",
+      "en": "Iceball"
+    },
+    "IID_火炎砲台": {
+      "ja": "火炎砲台",
+      "en": "Flame Cannon"
+    },
+    "IID_火炎砲台_M019": {
+      "ja": "火炎砲台",
+      "en": "Flame Cannon"
+    },
+    "IID_火炎砲台_S013": {
+      "ja": "火炎砲台",
+      "en": "Flame Cannon"
+    },
+    "IID_傷薬": {
+      "ja": "傷薬",
+      "en": "Vulnerary"
+    },
+    "IID_毒消し": {
+      "ja": "毒消し薬",
+      "en": "Antitoxin"
+    },
+    "IID_特効薬": {
+      "ja": "特効薬",
+      "en": "Elixir"
+    },
+    "IID_聖水": {
+      "ja": "聖水",
+      "en": "Pure Water"
+    },
+    "IID_たいまつ": {
+      "ja": "たいまつ",
+      "en": "Torch"
+    },
+    "IID_天使の衣": {
+      "ja": "天使の衣",
+      "en": "Seraph Robe"
+    },
+    "IID_力のしずく": {
+      "ja": "力のしずく",
+      "en": "Energy Drop"
+    },
+    "IID_精霊の粉": {
+      "ja": "精霊の粉",
+      "en": "Spirit Dust"
+    },
+    "IID_秘伝の書": {
+      "ja": "秘伝の書",
+      "en": "Secret Book"
+    },
+    "IID_はやての羽": {
+      "ja": "はやての羽",
+      "en": "Speedwing"
+    },
+    "IID_女神の像": {
+      "ja": "女神の像",
+      "en": "Goddess Icon"
+    },
+    "IID_竜の盾": {
+      "ja": "竜の盾",
+      "en": "Dracoshield"
+    },
+    "IID_魔よけ": {
+      "ja": "魔よけ",
+      "en": "Talisman"
+    },
+    "IID_ブーツ": {
+      "ja": "ブーツ",
+      "en": "Boots"
+    },
+    "IID_スキルの書・守": {
+      "ja": "スキルの書・守",
+      "en": "Novice Book"
+    },
+    "IID_スキルの書・破": {
+      "ja": "スキルの書・破",
+      "en": "Adept Book"
+    },
+    "IID_スキルの書・離": {
+      "ja": "スキルの書・離",
+      "en": "Expert Book"
+    },
+    "IID_HPの薬": {
+      "ja": "ＨＰの薬",
+      "en": "HP Tonic"
+    },
+    "IID_力の薬": {
+      "ja": "力の薬",
+      "en": "Strength Tonic"
+    },
+    "IID_技の薬": {
+      "ja": "技の薬",
+      "en": "Dexterity Tonic"
+    },
+    "IID_速さの薬": {
+      "ja": "速さの薬",
+      "en": "Speed Tonic"
+    },
+    "IID_幸運の薬": {
+      "ja": "幸運の薬",
+      "en": "Luck Tonic"
+    },
+    "IID_守備の薬": {
+      "ja": "守備の薬",
+      "en": "Defense Tonic"
+    },
+    "IID_魔力の薬": {
+      "ja": "魔力の薬",
+      "en": "Magic Tonic"
+    },
+    "IID_魔防の薬": {
+      "ja": "魔防の薬",
+      "en": "Resistance Tonic"
+    },
+    "IID_マスタープルフ": {
+      "ja": "マスタープルフ",
+      "en": "Master Seal"
+    },
+    "IID_チェンジプルフ": {
+      "ja": "チェンジプルフ",
+      "en": "Second Seal"
+    },
+    "IID_約束の指輪": {
+      "ja": "約束の指輪",
+      "en": "Pact Ring"
+    },
+    "IID_竜の時水晶": {
+      "ja": "竜の時水晶",
+      "en": "Time Crystal"
+    },
+    "IID_シルバーカード": {
+      "ja": "シルバーカード",
+      "en": "Silver Card"
+    },
+    "IID_ヴァンドレのお弁当": {
+      "ja": "ヴァンドレ弁当",
+      "en": "Vander's Meal"
+    },
+    "IID_クランのお弁当": {
+      "ja": "クラン弁当",
+      "en": "Clanne's Meal"
+    },
+    "IID_フランのお弁当": {
+      "ja": "フラン弁当",
+      "en": "Framme's Meal"
+    },
+    "IID_アルフレッドのお弁当": {
+      "ja": "アルフレッド弁当",
+      "en": "Alfred's Meal"
+    },
+    "IID_ブシュロンのお弁当": {
+      "ja": "ブシュロン弁当",
+      "en": "Boucheron's Meal"
+    },
+    "IID_エーティエのお弁当": {
+      "ja": "エーティエ弁当",
+      "en": "Etie's Meal"
+    },
+    "IID_セリーヌのお弁当": {
+      "ja": "セリーヌ弁当",
+      "en": "Céline's Meal"
+    },
+    "IID_ルイのお弁当": {
+      "ja": "ルイ弁当",
+      "en": "Louis's Meal"
+    },
+    "IID_クロエのお弁当": {
+      "ja": "クロエ弁当",
+      "en": "Chloé's Meal"
+    },
+    "IID_ディアマンドのお弁当": {
+      "ja": "ディアマンド弁当",
+      "en": "Diamant's Meal"
+    },
+    "IID_アンバーのお弁当": {
+      "ja": "アンバー弁当",
+      "en": "Amber's Meal"
+    },
+    "IID_ジェーデのお弁当": {
+      "ja": "ジェーデ弁当",
+      "en": "Jade's Meal"
+    },
+    "IID_スタルークのお弁当": {
+      "ja": "スタルーク弁当",
+      "en": "Alcryst's Meal"
+    },
+    "IID_ラピスのお弁当": {
+      "ja": "ラピス弁当",
+      "en": "Lapis's Meal"
+    },
+    "IID_シトリニカのお弁当": {
+      "ja": "シトリニカ弁当",
+      "en": "Citrinne's Meal"
+    },
+    "IID_アイビーのお弁当": {
+      "ja": "アイビー弁当",
+      "en": "Ivy's Meal"
+    },
+    "IID_ゼルコバのお弁当": {
+      "ja": "ゼルコバ弁当",
+      "en": "Zelkov's Meal"
+    },
+    "IID_カゲツのお弁当": {
+      "ja": "カゲツ弁当",
+      "en": "Kagetsu's Meal"
+    },
+    "IID_オルテンシアのお弁当": {
+      "ja": "オルテンシア弁当",
+      "en": "Hortensia's Meal"
+    },
+    "IID_ロサードのお弁当": {
+      "ja": "ロサード弁当",
+      "en": "Rosado's Meal"
+    },
+    "IID_ゴルドマリーのお弁当": {
+      "ja": "ゴルドマリー弁当",
+      "en": "Goldmary's Meal"
+    },
+    "IID_ミスティラのお弁当": {
+      "ja": "ミスティラ弁当",
+      "en": "Timerra's Meal"
+    },
+    "IID_メリンのお弁当": {
+      "ja": "メリン弁当",
+      "en": "Merrin's Meal"
+    },
+    "IID_パネトネのお弁当": {
+      "ja": "パネトネ弁当",
+      "en": "Panette's Meal"
+    },
+    "IID_フォガートのお弁当": {
+      "ja": "フォガート弁当",
+      "en": "Fogado's Meal"
+    },
+    "IID_パンドロのお弁当": {
+      "ja": "パンドロ弁当",
+      "en": "Pandreo's Meal"
+    },
+    "IID_ボネのお弁当": {
+      "ja": "ボネ弁当",
+      "en": "Bunet's Meal"
+    },
+    "IID_アンナのお弁当": {
+      "ja": "アンナ弁当",
+      "en": "Anna's Meal"
+    },
+    "IID_ジャンのお弁当": {
+      "ja": "ジャン弁当",
+      "en": "Jean's Meal"
+    },
+    "IID_ユナカのお弁当": {
+      "ja": "ユナカ弁当",
+      "en": "Yunaka's Meal"
+    },
+    "IID_セアダスのお弁当": {
+      "ja": "セアダス弁当",
+      "en": "Seadall's Meal"
+    },
+    "IID_リンデンのお弁当": {
+      "ja": "リンデン弁当",
+      "en": "Lindon's Meal"
+    },
+    "IID_ザフィーアのお弁当": {
+      "ja": "ザフィーア弁当",
+      "en": "Saphir's Meal"
+    },
+    "IID_ヴェイルのお弁当": {
+      "ja": "ヴェイル弁当",
+      "en": "Veyle's Meal"
+    },
+    "IID_モーヴのお弁当": {
+      "ja": "モーヴ弁当",
+      "en": "Mauvier's Meal"
+    },
+    "IID_てつの晶石": {
+      "ja": "てつの晶石",
+      "en": "Iron Ingot"
+    },
+    "IID_はがねの晶石": {
+      "ja": "はがねの晶石",
+      "en": "Steel Ingot"
+    },
+    "IID_ぎんの晶石": {
+      "ja": "ぎんの晶石",
+      "en": "Silver Ingot"
+    },
+    "IID_素材_威力": {
+      "ja": "威力の紋晶石",
+      "en": "Mt Crystal"
+    },
+    "IID_素材_必殺": {
+      "ja": "必殺の紋晶石",
+      "en": "Crit Crystal"
+    },
+    "IID_素材_技": {
+      "ja": "技の紋晶石",
+      "en": "Dex Crystal"
+    },
+    "IID_素材_速さ": {
+      "ja": "速さの紋晶石",
+      "en": "Spd Crystal"
+    },
+    "IID_素材_守備": {
+      "ja": "守備の紋晶石",
+      "en": "Def Crystal"
+    },
+    "IID_素材_魔防": {
+      "ja": "魔防の紋晶石",
+      "en": "Res Crystal"
+    },
+    "IID_素材_命中": {
+      "ja": "命中の紋晶石",
+      "en": "Hit Crystal"
+    },
+    "IID_素材_回避": {
+      "ja": "回避の紋晶石",
+      "en": "Avo Crystal"
+    },
+    "IID_素材_必避": {
+      "ja": "必避の紋晶石",
+      "en": "Ddg Crystal"
+    },
+    "IID_素材_竜特効": {
+      "ja": "竜特効の書",
+      "en": "Dragon Bane"
+    },
+    "IID_素材_騎馬特効": {
+      "ja": "騎馬特効の書",
+      "en": "Rider Bane"
+    },
+    "IID_素材_重装特効": {
+      "ja": "重装特効の書",
+      "en": "Armor Bane"
+    },
+    "IID_素材_飛行特効": {
+      "ja": "飛行特効の書",
+      "en": "Flier Bane"
+    },
+    "IID_素材_異形特効": {
+      "ja": "異形特効の書",
+      "en": "Corrupted Bane"
+    },
+    "IID_牛肉": {
+      "ja": "牛肉",
+      "en": "Beef"
+    },
+    "IID_豚肉": {
+      "ja": "豚肉",
+      "en": "Pork"
+    },
+    "IID_鶏肉": {
+      "ja": "鶏肉",
+      "en": "Chicken"
+    },
+    "IID_羊肉": {
+      "ja": "羊肉",
+      "en": "Mutton"
+    },
+    "IID_タマネギ": {
+      "ja": "タマネギ",
+      "en": "Onion"
+    },
+    "IID_キャベツ": {
+      "ja": "キャベツ",
+      "en": "Cabbage"
+    },
+    "IID_ハーブ": {
+      "ja": "ハーブ",
+      "en": "Herb"
+    },
+    "IID_トマト": {
+      "ja": "トマト",
+      "en": "Tomato"
+    },
+    "IID_芋": {
+      "ja": "芋",
+      "en": "Potato"
+    },
+    "IID_幻の野菜": {
+      "ja": "幻の野菜",
+      "en": "Rare Vegetable"
+    },
+    "IID_小麦": {
+      "ja": "小麦粉",
+      "en": "Wheat Flour"
+    },
+    "IID_リンゴ": {
+      "ja": "リンゴ",
+      "en": "Apple"
+    },
+    "IID_オレンジ": {
+      "ja": "オレンジ",
+      "en": "Orange"
+    },
+    "IID_モモ": {
+      "ja": "モモ",
+      "en": "Peach"
+    },
+    "IID_ブドウ": {
+      "ja": "ブドウ",
+      "en": "Grapes"
+    },
+    "IID_ベリー": {
+      "ja": "ベリー",
+      "en": "Berries"
+    },
+    "IID_幻の果物": {
+      "ja": "幻の果物",
+      "en": "Rare Fruit"
+    },
+    "IID_木の実": {
+      "ja": "木の実",
+      "en": "Nuts"
+    },
+    "IID_ニシン": {
+      "ja": "ニシン",
+      "en": "Herring"
+    },
+    "IID_コイ": {
+      "ja": "コイ",
+      "en": "Carp"
+    },
+    "IID_サケ": {
+      "ja": "サケ",
+      "en": "Salmon"
+    },
+    "IID_タラ": {
+      "ja": "タラ",
+      "en": "Cod"
+    },
+    "IID_ウナギ": {
+      "ja": "ウナギ",
+      "en": "Eel"
+    },
+    "IID_イワシ": {
+      "ja": "イワシ",
+      "en": "Sardines"
+    },
+    "IID_すり身": {
+      "ja": "すり身",
+      "en": "Minced Fish"
+    },
+    "IID_干物": {
+      "ja": "干物",
+      "en": "Dried Fish"
+    },
+    "IID_刺身": {
+      "ja": "刺身",
+      "en": "Sashimi"
+    },
+    "IID_幻の魚": {
+      "ja": "幻の魚",
+      "en": "Rare Fish"
+    },
+    "IID_ミルク": {
+      "ja": "ミルク",
+      "en": "Milk"
+    },
+    "IID_タマゴ": {
+      "ja": "卵",
+      "en": "Eggs"
+    },
+    "IID_米": {
+      "ja": "米",
+      "en": "Rice"
+    },
+    "IID_豆": {
+      "ja": "豆",
+      "en": "Beans"
+    },
+    "IID_スパイス": {
+      "ja": "スパイス",
+      "en": "Spices"
+    },
+    "IID_摘みたての茶葉": {
+      "ja": "摘みたての茶葉",
+      "en": "Tea Leaves"
+    },
+    "IID_硬い干し肉": {
+      "ja": "硬い干し肉",
+      "en": "Dried Meat"
+    },
+    "IID_厳選ヨーグルト": {
+      "ja": "厳選ヨーグルト",
+      "en": "Yogurt"
+    },
+    "IID_こだわりの焼き芋": {
+      "ja": "こだわりの焼き芋",
+      "en": "Roasted Yam"
+    },
+    "IID_鍛錬用の重り石": {
+      "ja": "鍛錬用の重り石",
+      "en": "Training Weight"
+    },
+    "IID_塗る筋肉増強剤": {
+      "ja": "塗る筋肉増強剤",
+      "en": "Muscle Balm"
+    },
+    "IID_動物用のマタタビ": {
+      "ja": "動物用のマタタビ",
+      "en": "Animal Treats"
+    },
+    "IID_よく切れる彫刻刀": {
+      "ja": "よく切れる彫刻刀",
+      "en": "Sharp Chisel"
+    },
+    "IID_不思議な童話絵本": {
+      "ja": "不思議な童話絵本",
+      "en": "Fairy-Tale Book"
+    },
+    "IID_世界各国の詩集": {
+      "ja": "世界各国の詩集",
+      "en": "Poetry Book"
+    },
+    "IID_難しい哲学書": {
+      "ja": "難しい哲学書",
+      "en": "Philosophy Book"
+    },
+    "IID_神竜聖書": {
+      "ja": "神竜聖書",
+      "en": "Dragon Scripture"
+    },
+    "IID_エレオスの歴史書": {
+      "ja": "エレオスの歴史書",
+      "en": "Elyos History"
+    },
+    "IID_強い香りの香水": {
+      "ja": "強い香りの香水",
+      "en": "Strong Perfume"
+    },
+    "IID_虫取り網": {
+      "ja": "虫取り網",
+      "en": "Butterfly Net"
+    },
+    "IID_日よけ帽子": {
+      "ja": "日よけ帽子",
+      "en": "Sun Visor"
+    },
+    "IID_キクの花": {
+      "ja": "キクの花",
+      "en": "Chrysanthemum"
+    },
+    "IID_レンズマメの花": {
+      "ja": "レンズマメの花",
+      "en": "Lentil Flower"
+    },
+    "IID_ユリの花": {
+      "ja": "ユリの花",
+      "en": "Lily"
+    },
+    "IID_コマツナの花": {
+      "ja": "コマツナの花",
+      "en": "Desert Marigold"
+    },
+    "IID_ルピナスの花": {
+      "ja": "ルピナスの花",
+      "en": "Lupine Flower"
+    },
+    "IID_シロツメクサ": {
+      "ja": "シロツメクサ",
+      "en": "White Clover"
+    },
+    "IID_角笛": {
+      "ja": "角笛",
+      "en": "Horn"
+    },
+    "IID_手作りの花輪": {
+      "ja": "手作りの花輪",
+      "en": "Flower Wreath"
+    },
+    "IID_可愛いエプロン": {
+      "ja": "可愛いエプロン",
+      "en": "Cute Apron"
+    },
+    "IID_釣り用の餌": {
+      "ja": "釣り用の餌",
+      "en": "Fishing Bait"
+    },
+    "IID_多機能ナイフ": {
+      "ja": "多機能ナイフ",
+      "en": "Utility Knife"
+    },
+    "IID_木彫りのクマ": {
+      "ja": "木彫りのクマ",
+      "en": "Bear Carving"
+    },
+    "IID_裁縫セット": {
+      "ja": "裁縫セット",
+      "en": "Sewing Kit"
+    },
+    "IID_ヤギの毛糸玉": {
+      "ja": "羊の毛糸玉",
+      "en": "Sheep Wool"
+    },
+    "IID_上質なハンカチ": {
+      "ja": "上質なハンカチ",
+      "en": "Quality Kerchief"
+    },
+    "IID_高級な羽根ペン": {
+      "ja": "高級な羽根ペン",
+      "en": "Fine Quill Pen"
+    },
+    "IID_装飾入りの短剣": {
+      "ja": "装飾入りの短剣",
+      "en": "Fancy Dagger"
+    },
+    "IID_シカ角の耳飾り": {
+      "ja": "シカ角の耳飾り",
+      "en": "Antler Earrings"
+    },
+    "IID_卓上遊び用絵札": {
+      "ja": "卓上遊び用絵札",
+      "en": "Playing Cards"
+    },
+    "IID_激辛調味料": {
+      "ja": "激辛調味料",
+      "en": "Spicy Seasonings"
+    },
+    "IID_風景の絵葉書": {
+      "ja": "風景の絵葉書",
+      "en": "Landscape Art"
+    },
+    "IID_美しい蝋燭": {
+      "ja": "美しい蝋燭",
+      "en": "Lovely Candle"
+    },
+    "IID_生き物図鑑": {
+      "ja": "生き物図鑑",
+      "en": "Field Guide"
+    },
+    "IID_怪しいお札": {
+      "ja": "怪しいお札",
+      "en": "Spooky Scroll"
+    },
+    "IID_大きなお皿": {
+      "ja": "大きなお皿",
+      "en": "Large Plate"
+    },
+    "IID_包帯": {
+      "ja": "包帯",
+      "en": "Bandages"
+    },
+    "IID_綺麗な石ころ": {
+      "ja": "綺麗な石ころ",
+      "en": "Pretty Pebble"
+    },
+    "IID_守り神の宝石": {
+      "ja": "守り神の宝石",
+      "en": "Spirit Gem"
+    },
+    "IID_馬糞": {
+      "ja": "馬糞",
+      "en": "Horse Manure"
+    },
+    "IID_釣り竿Ⅰ": {
+      "ja": "小魚用の釣り竿",
+      "en": "Modest Rod"
+    },
+    "IID_釣り竿Ⅱ": {
+      "ja": "頑丈な釣り竿",
+      "en": "Sturdy Rod"
+    },
+    "IID_釣り竿Ⅲ": {
+      "ja": "万能の釣り竿",
+      "en": "Supreme Rod"
+    },
+    "IID_マルス_レイピア": {
+      "ja": "レイピア",
+      "en": "Rapier"
+    },
+    "IID_マルス_レイピア_通常": {
+      "ja": "レイピア",
+      "en": "Rapier"
+    },
+    "IID_マルス_メリクルソード": {
+      "ja": "メリクルソード",
+      "en": "Mercurius"
+    },
+    "IID_マルス_メリクルソード_通常": {
+      "ja": "メリクルソード",
+      "en": "Mercurius"
+    },
+    "IID_マルス_ファルシオン": {
+      "ja": "ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_マルス_ファルシオン_通常": {
+      "ja": "ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_マルス_ファルシオン_M000": {
+      "ja": "ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_シグルド_ナイトキラー": {
+      "ja": "ナイトキラー",
+      "en": "Ridersbane"
+    },
+    "IID_シグルド_ナイトキラー_通常": {
+      "ja": "ナイトキラー",
+      "en": "Ridersbane"
+    },
+    "IID_シグルド_ゆうしゃのやり": {
+      "ja": "ゆうしゃのやり",
+      "en": "Brave Lance"
+    },
+    "IID_シグルド_ゆうしゃのやり_通常": {
+      "ja": "ゆうしゃのやり",
+      "en": "Brave Lance"
+    },
+    "IID_シグルド_ティルフィング": {
+      "ja": "ティルフィング",
+      "en": "Tyrfing"
+    },
+    "IID_シグルド_ティルフィング_通常": {
+      "ja": "ティルフィング",
+      "en": "Tyrfing"
+    },
+    "IID_セリカ_エンジェル": {
+      "ja": "エンジェル",
+      "en": "Seraphim"
+    },
+    "IID_セリカ_エンジェル_通常": {
+      "ja": "エンジェル",
+      "en": "Seraphim"
+    },
+    "IID_セリカ_リカバー": {
+      "ja": "リカバー",
+      "en": "Recover"
+    },
+    "IID_セリカ_リカバー_通常": {
+      "ja": "リカバー",
+      "en": "Recover"
+    },
+    "IID_セリカ_ライナロック": {
+      "ja": "ライナロック",
+      "en": "Ragnarok"
+    },
+    "IID_セリカ_ライナロック_通常": {
+      "ja": "ライナロック",
+      "en": "Ragnarok"
+    },
+    "IID_ミカヤ_シャイン": {
+      "ja": "シャイン",
+      "en": "Shine"
+    },
+    "IID_ミカヤ_シャイン_通常": {
+      "ja": "シャイン",
+      "en": "Shine"
+    },
+    "IID_ミカヤ_リザイア": {
+      "ja": "リザイア",
+      "en": "Nosferatu"
+    },
+    "IID_ミカヤ_リザイア_通常": {
+      "ja": "リザイア",
+      "en": "Nosferatu"
+    },
+    "IID_ミカヤ_セイニー": {
+      "ja": "セイニー",
+      "en": "Thani"
+    },
+    "IID_ミカヤ_セイニー_通常": {
+      "ja": "セイニー",
+      "en": "Thani"
+    },
+    "IID_ロイ_ランスバスター": {
+      "ja": "ランスバスター",
+      "en": "Lancereaver"
+    },
+    "IID_ロイ_ランスバスター_通常": {
+      "ja": "ランスバスター",
+      "en": "Lancereaver"
+    },
+    "IID_ロイ_ドラゴンキラー": {
+      "ja": "ドラゴンキラー",
+      "en": "Wyrmslayer"
+    },
+    "IID_ロイ_ドラゴンキラー_通常": {
+      "ja": "ドラゴンキラー",
+      "en": "Wyrmslayer"
+    },
+    "IID_ロイ_封印の剣": {
+      "ja": "封印の剣",
+      "en": "Binding Blade"
+    },
+    "IID_ロイ_封印の剣_通常": {
+      "ja": "封印の剣",
+      "en": "Binding Blade"
+    },
+    "IID_リーフ_キラーアクス": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_リーフ_キラーアクス_通常": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_リーフ_キラーアクス_M008": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_リーフ_キラーアクス_M011": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_リーフ_マスターランス": {
+      "ja": "マスターランス",
+      "en": "Master Lance"
+    },
+    "IID_リーフ_マスターランス_通常": {
+      "ja": "マスターランス",
+      "en": "Master Lance"
+    },
+    "IID_リーフ_マスターランス_M008": {
+      "ja": "マスターランス",
+      "en": "Master Lance"
+    },
+    "IID_リーフ_ひかりの剣": {
+      "ja": "ひかりの剣",
+      "en": "Light Brand"
+    },
+    "IID_リーフ_ひかりの剣_通常": {
+      "ja": "ひかりの剣",
+      "en": "Light Brand"
+    },
+    "IID_ルキナ_ノーブルレイピア": {
+      "ja": "ノーブルレイピア",
+      "en": "Noble Rapier"
+    },
+    "IID_ルキナ_ノーブルレイピア_通常": {
+      "ja": "ノーブルレイピア",
+      "en": "Noble Rapier"
+    },
+    "IID_ルキナ_ノーブルレイピア_M007": {
+      "ja": "ノーブルレイピア",
+      "en": "Noble Rapier"
+    },
+    "IID_ルキナ_パルティア": {
+      "ja": "パルティア",
+      "en": "Parthia"
+    },
+    "IID_ルキナ_パルティア_通常": {
+      "ja": "パルティア",
+      "en": "Parthia"
+    },
+    "IID_ルキナ_裏剣ファルシオン": {
+      "ja": "裏剣ファルシオン",
+      "en": "Parallel Falchion"
+    },
+    "IID_ルキナ_裏剣ファルシオン_通常": {
+      "ja": "裏剣ファルシオン",
+      "en": "Parallel Falchion"
+    },
+    "IID_リン_キラーボウ": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_リン_キラーボウ_通常": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_リン_キラーボウ_M010": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_リン_マーニ・カティ": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_リン_マーニ・カティ_通常": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_リン_マーニ・カティ_M010": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_残像_マーニ・カティ": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_リン_ミュルグレ": {
+      "ja": "ミュルグレ",
+      "en": "Mulagir"
+    },
+    "IID_リン_ミュルグレ_通常": {
+      "ja": "ミュルグレ",
+      "en": "Mulagir"
+    },
+    "IID_アイク_ハンマー": {
+      "ja": "ハンマー",
+      "en": "Hammer"
+    },
+    "IID_アイク_ハンマー_通常": {
+      "ja": "ハンマー",
+      "en": "Hammer"
+    },
+    "IID_アイク_ウルヴァン": {
+      "ja": "ウルヴァン",
+      "en": "Urvan"
+    },
+    "IID_アイク_ウルヴァン_通常": {
+      "ja": "ウルヴァン",
+      "en": "Urvan"
+    },
+    "IID_アイク_ラグネル": {
+      "ja": "ラグネル",
+      "en": "Ragnell"
+    },
+    "IID_アイク_ラグネル_通常": {
+      "ja": "ラグネル",
+      "en": "Ragnell"
+    },
+    "IID_ベレト_アイムール": {
+      "ja": "アイムール",
+      "en": "Aymr"
+    },
+    "IID_ベレト_ブルトガング": {
+      "ja": "ブルトガング",
+      "en": "Blutgang"
+    },
+    "IID_ベレト_ブルトガング_通常": {
+      "ja": "ブルトガング",
+      "en": "Blutgang"
+    },
+    "IID_ベレト_ルーン": {
+      "ja": "ルーン",
+      "en": "Lúin"
+    },
+    "IID_ベレト_ルーン_M010": {
+      "ja": "ルーン",
+      "en": "Lúin"
+    },
+    "IID_ベレト_アラドヴァル": {
+      "ja": "アラドヴァル",
+      "en": "Areadbhar"
+    },
+    "IID_ベレト_アイギスの盾": {
+      "ja": "アイギスの盾",
+      "en": "Aegis Shield"
+    },
+    "IID_ベレト_フェイルノート": {
+      "ja": "フェイルノート",
+      "en": "Failnaught"
+    },
+    "IID_ベレト_テュルソスの杖": {
+      "ja": "テュルソスの杖",
+      "en": "Thyrsus"
+    },
+    "IID_ベレト_ラファイルの宝珠": {
+      "ja": "ラファイルの宝珠",
+      "en": "Rafail Gem"
+    },
+    "IID_ベレト_ヴァジュラ": {
+      "ja": "ヴァジュラ",
+      "en": "Vajra-Mushti"
+    },
+    "IID_ベレト_ヴァジュラ_通常": {
+      "ja": "ヴァジュラ",
+      "en": "Vajra-Mushti"
+    },
+    "IID_ベレト_天帝の覇剣": {
+      "ja": "天帝の剣",
+      "en": "Sword of the Creator"
+    },
+    "IID_ベレト_天帝の覇剣_通常": {
+      "ja": "天帝の剣",
+      "en": "Sword of the Creator"
+    },
+    "IID_ベレト_天帝の覇剣_M014": {
+      "ja": "天帝の剣",
+      "en": "Sword of the Creator"
+    },
+    "IID_カムイ_逆刀": {
+      "ja": "逆刀",
+      "en": "Dual Katana"
+    },
+    "IID_カムイ_逆刀_通常": {
+      "ja": "逆刀",
+      "en": "Dual Katana"
+    },
+    "IID_カムイ_飛刀": {
+      "ja": "飛刀",
+      "en": "Wakizashi"
+    },
+    "IID_カムイ_飛刀_通常": {
+      "ja": "飛刀",
+      "en": "Wakizashi"
+    },
+    "IID_カムイ_夜刀神": {
+      "ja": "夜刀神",
+      "en": "Yato"
+    },
+    "IID_カムイ_夜刀神_通常": {
+      "ja": "夜刀神",
+      "en": "Yato"
+    },
+    "IID_カムイ_竜穿": {
+      "ja": "竜穿",
+      "en": "Dragon Fang"
+    },
+    "IID_エイリーク_レイピア": {
+      "ja": "レイピア",
+      "en": "Rapier"
+    },
+    "IID_エイリーク_レイピア_通常": {
+      "ja": "レイピア",
+      "en": "Rapier"
+    },
+    "IID_エイリーク_かぜの剣": {
+      "ja": "かぜの剣",
+      "en": "Wind Sword"
+    },
+    "IID_エイリーク_かぜの剣_通常": {
+      "ja": "かぜの剣",
+      "en": "Wind Sword"
+    },
+    "IID_エイリーク_ジークリンデ": {
+      "ja": "ジークリンデ",
+      "en": "Sieglinde"
+    },
+    "IID_エイリーク_ジークリンデ_通常": {
+      "ja": "ジークリンデ",
+      "en": "Sieglinde"
+    },
+    "IID_エフラム_ジークムント": {
+      "ja": "ジークムント",
+      "en": "Siegmund"
+    },
+    "IID_リュール_オリゴルディア": {
+      "ja": "オリゴルディア",
+      "en": "Oligoludia"
+    },
+    "IID_リュール_オリゴルディア_通常": {
+      "ja": "オリゴルディア",
+      "en": "Oligoludia"
+    },
+    "IID_リュール_竜神の法": {
+      "ja": "神竜の体術",
+      "en": "Dragon's Fist"
+    },
+    "IID_リュール_竜神の法_通常": {
+      "ja": "神竜の体術",
+      "en": "Dragon's Fist"
+    },
+    "IID_リュール_ライラシオン": {
+      "ja": "ライラシオン",
+      "en": "Lyrátion"
+    },
+    "IID_リュール_ライラシオン_通常": {
+      "ja": "ライラシオン",
+      "en": "Lyrátion"
+    },
+    "IID_三級長_アイムール": {
+      "ja": "アイムール",
+      "en": "Aymr"
+    },
+    "IID_三級長_アイムール_通常": {
+      "ja": "アイムール",
+      "en": "Aymr"
+    },
+    "IID_三級長_アラドヴァル": {
+      "ja": "アラドヴァル",
+      "en": "Areadbhar"
+    },
+    "IID_三級長_アラドヴァル_通常": {
+      "ja": "アラドヴァル",
+      "en": "Areadbhar"
+    },
+    "IID_三級長_フェイルノート": {
+      "ja": "フェイルノート",
+      "en": "Failnaught"
+    },
+    "IID_三級長_フェイルノート_通常": {
+      "ja": "フェイルノート",
+      "en": "Failnaught"
+    },
+    "IID_チキ_つめ": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_E006": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常_G001_最弱": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常_G001_弱": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常_G001_微弱": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常_G001_強": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_つめ_通常_G001_最強": {
+      "ja": "エターナルクロー",
+      "en": "Eternal Claw"
+    },
+    "IID_チキ_しっぽ": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_E006": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常_G001_最弱": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常_G001_弱": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常_G001_微強": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常_G001_強": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_しっぽ_通常_G001_最強": {
+      "ja": "スマッシュテイル",
+      "en": "Tail Smash"
+    },
+    "IID_チキ_ブレス": {
+      "ja": "火のブレス",
+      "en": "Fire Breath"
+    },
+    "IID_チキ_ブレス_竜族": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_チキ_ブレス_重装": {
+      "ja": "氷のブレス",
+      "en": "Freezing Breath"
+    },
+    "IID_チキ_ブレス_飛行": {
+      "ja": "ほのおのブレス",
+      "en": "Flame Breath"
+    },
+    "IID_チキ_ブレス_魔法": {
+      "ja": "やみのブレス",
+      "en": "Dark Breath"
+    },
+    "IID_チキ_ブレス_E001": {
+      "ja": "火のブレス",
+      "en": "Fire Breath"
+    },
+    "IID_チキ_ブレス_E006": {
+      "ja": "火のブレス",
+      "en": "Fire Breath"
+    },
+    "IID_チキ_ブレス_通常": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_チキ_ブレス_通常_G001_最弱": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_チキ_ブレス_通常_G001_弱": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_チキ_ブレス_通常_G001_強": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_チキ_ブレス_通常_G001_最強": {
+      "ja": "きりのブレス",
+      "en": "Fog Breath"
+    },
+    "IID_ヘクトル_ヴォルフバイル": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_低命中": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_最弱_低命中": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_最弱": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_弱_低命中": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_弱": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_強": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ヴォルフバイル_通常_G002_最強": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_ヘクトル_ルーンソード": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_通常": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_通常_G002_最弱": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_通常_G002_弱": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_通常_G002_強": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_通常_G002_最強": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_ルーンソード_闇": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_ヘクトル_アルマーズ": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_最弱_低命中": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_最弱": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_弱_低命中": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_弱": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_微弱_低命中": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヘクトル_アルマーズ_通常_G002_微弱": {
+      "ja": "アルマーズ",
+      "en": "Armads"
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ_通常": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ_通常_G003_最弱": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ_通常_G003_弱": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ_通常_G003_微弱": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_フリズスキャルヴ_通常_G003_強": {
+      "ja": "フリズスキャルヴ",
+      "en": "Hliðskjálf "
+    },
+    "IID_ヴェロニカ_リザーブ＋": {
+      "ja": "リザーブ＋",
+      "en": "Fortify+"
+    },
+    "IID_ヴェロニカ_リザーブ＋_通常": {
+      "ja": "リザーブ＋",
+      "en": "Fortify+"
+    },
+    "IID_ヴェロニカ_エリヴァーガル": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常_G003_最弱": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常_G003_弱": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常_G003_微弱": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常_G003_微強": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_ヴェロニカ_エリヴァーガル_通常_G003_強": {
+      "ja": "エリヴァーガル",
+      "en": "Élivágar"
+    },
+    "IID_セネリオ_サンダーストーム": {
+      "ja": "サンダーストーム",
+      "en": "Bolting"
+    },
+    "IID_セネリオ_サンダーストーム_通常": {
+      "ja": "サンダーストーム",
+      "en": "Bolting"
+    },
+    "IID_セネリオ_サンダーストーム_通常_G004_弱": {
+      "ja": "サンダーストーム",
+      "en": "Bolting"
+    },
+    "IID_セネリオ_サンダーストーム_通常_G004_最弱": {
+      "ja": "サンダーストーム",
+      "en": "Bolting"
+    },
+    "IID_セネリオ_サンダーストーム_闇": {
+      "ja": "サンダーストーム",
+      "en": "Bolting"
+    },
+    "IID_セネリオ_マジックシールド": {
+      "ja": "マジックシールド",
+      "en": "Reflect"
+    },
+    "IID_セネリオ_マジックシールド_通常": {
+      "ja": "マジックシールド",
+      "en": "Reflect"
+    },
+    "IID_セネリオ_レクスカリバー": {
+      "ja": "レクスカリバー",
+      "en": "Rexcalibur"
+    },
+    "IID_セネリオ_レクスカリバー_通常": {
+      "ja": "レクスカリバー",
+      "en": "Rexcalibur"
+    },
+    "IID_セネリオ_レクスカリバー_通常_G004_微弱": {
+      "ja": "レクスカリバー",
+      "en": "Rexcalibur"
+    },
+    "IID_セネリオ_レクスカリバー_通常_G004_弱": {
+      "ja": "レクスカリバー",
+      "en": "Rexcalibur"
+    },
+    "IID_セネリオ_レクスカリバー_通常_G004_最弱": {
+      "ja": "レクスカリバー",
+      "en": "Rexcalibur"
+    },
+    "IID_セネリオ_ディザスター_風魔法": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_セネリオ_ディザスター_炎魔法": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_セネリオ_ディザスター_雷魔法": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_セネリオ_ディザスター_風魔法闇": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_セネリオ_ディザスター_炎魔法闇": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_セネリオ_ディザスター_雷魔法闇": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "IID_カミラ_ボルトアクス": {
+      "ja": "ボルトアクス",
+      "en": "Bolt Axe"
+    },
+    "IID_カミラ_ボルトアクス_通常": {
+      "ja": "ボルトアクス",
+      "en": "Bolt Axe"
+    },
+    "IID_カミラ_ボルトアクス_通常_G005": {
+      "ja": "ボルトアクス",
+      "en": "Bolt Axe"
+    },
+    "IID_カミラ_ボルトアクス_通常_G005_弱": {
+      "ja": "ボルトアクス",
+      "en": "Bolt Axe"
+    },
+    "IID_カミラ_ライトニング": {
+      "ja": "ライトニング",
+      "en": "Lightning"
+    },
+    "IID_カミラ_ライトニング_通常": {
+      "ja": "ライトニング",
+      "en": "Lightning"
+    },
+    "IID_カミラ_ライトニング_通常_G005_弱": {
+      "ja": "ライトニング",
+      "en": "Lightning"
+    },
+    "IID_カミラ_カミラの艶斧": {
+      "ja": "カミラの艶斧",
+      "en": "Camilla's Axe"
+    },
+    "IID_カミラ_カミラの艶斧_通常": {
+      "ja": "カミラの艶斧",
+      "en": "Camilla's Axe"
+    },
+    "IID_カミラ_カミラの艶斧_通常_G005_微弱": {
+      "ja": "カミラの艶斧",
+      "en": "Camilla's Axe"
+    },
+    "IID_カミラ_カミラの艶斧_通常_G005_弱": {
+      "ja": "カミラの艶斧",
+      "en": "Camilla's Axe"
+    },
+    "IID_カミラ_カミラの艶斧_通常_G005_最弱": {
+      "ja": "カミラの艶斧",
+      "en": "Camilla's Axe"
+    },
+    "IID_クロム_サンダーソード": {
+      "ja": "サンダーソード",
+      "en": "Levin Sword"
+    },
+    "IID_クロム_サンダーソード_通常": {
+      "ja": "サンダーソード",
+      "en": "Levin Sword"
+    },
+    "IID_クロム_サンダーソード_通常_G005_弱": {
+      "ja": "サンダーソード",
+      "en": "Levin Sword"
+    },
+    "IID_クロム_サンダーソード_通常_G005_最弱": {
+      "ja": "サンダーソード",
+      "en": "Levin Sword"
+    },
+    "IID_クロム_トロン": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_クロム_トロン_通常": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_クロム_トロン_通常_G006_微弱": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_クロム_トロン_通常_G006_弱": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_クロム_トロン_通常_G006_最弱": {
+      "ja": "トロン",
+      "en": "Thoron"
+    },
+    "IID_クロム_神剣ファルシオン": {
+      "ja": "神剣ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_クロム_神剣ファルシオン_通常": {
+      "ja": "神剣ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_クロム_神剣ファルシオン_通常_G006_微弱": {
+      "ja": "神剣ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_クロム_神剣ファルシオン_通常_G006_弱": {
+      "ja": "神剣ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_クロム_神剣ファルシオン_通常_G006_最弱": {
+      "ja": "神剣ファルシオン",
+      "en": "Falchion"
+    },
+    "IID_リーフ_ひかりの剣＋_通常": {
+      "ja": "ひかりの剣",
+      "en": "Light Brand"
+    },
+    "IID_リーフ_ひかりの剣＋＋_通常": {
+      "ja": "ひかりの剣",
+      "en": "Light Brand"
+    },
+    "IID_ルキナ_裏剣ファルシオン＋_通常": {
+      "ja": "裏剣ファルシオン",
+      "en": "Parallel Falchion"
+    },
+    "IID_リン_マーニ・カティ＋_通常": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_リン_マーニ・カティ＋＋_通常": {
+      "ja": "マーニ・カティ",
+      "en": "Mani Katti"
+    },
+    "IID_ベレト_ブルトガング＋_通常": {
+      "ja": "ブルトガング",
+      "en": "Blutgang"
+    },
+    "IID_ヘクトル_ルーンソード＋_通常": {
+      "ja": "ルーンソード",
+      "en": "Runesword"
+    },
+    "IID_クロム_サンダーソード＋_通常": {
+      "ja": "サンダーソード",
+      "en": "Levin Sword"
+    },
+    "IID_シグルド_ゆうしゃのやり＋_通常": {
+      "ja": "ゆうしゃのやり",
+      "en": "Brave Lance"
+    },
+    "IID_リーフ_マスターランス＋_通常": {
+      "ja": "マスターランス",
+      "en": "Master Lance"
+    },
+    "IID_リーフ_マスターランス＋＋_通常": {
+      "ja": "マスターランス",
+      "en": "Master Lance"
+    },
+    "IID_リーフ_キラーアクス＋_通常": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_リーフ_キラーアクス＋＋_通常": {
+      "ja": "キラーアクス",
+      "en": "Killer Axe"
+    },
+    "IID_ヘクトル_ヴォルフバイル＋_通常": {
+      "ja": "ヴォルフバイル",
+      "en": "Wolf Beil"
+    },
+    "IID_リン_キラーボウ＋_通常": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_リン_キラーボウ＋＋_通常": {
+      "ja": "キラーボウ",
+      "en": "Killer Bow"
+    },
+    "IID_ベレト_ヴァジュラ＋_通常": {
+      "ja": "ヴァジュラ",
+      "en": "Vajra-Mushti"
+    },
+    "IID_カミラ_ライトニング＋_通常": {
+      "ja": "ライトニング",
+      "en": "Lightning"
+    },
+    "IID_クロム_トロン＋_通常": {
+      "ja": "トロン",
+      "en": "Thoron"
+    }
+  },
+  "skills": {
+    "SID_神竜の結束": {
+      "ja": "神竜の結束",
+      "en": "Divinely Inspiring"
+    },
+    "SID_白の忠誠": {
+      "ja": "白の忠誠",
+      "en": "Alabaster Duty"
+    },
+    "SID_碧の信仰": {
+      "ja": "碧の信仰",
+      "en": "Verdant Faith"
+    },
+    "SID_緋い声援": {
+      "ja": "緋い声援",
+      "en": "Crimson Cheer"
+    },
+    "SID_自己研鑽": {
+      "ja": "自己研鑽",
+      "en": "Self-Improver"
+    },
+    "SID_涙腺崩壊": {
+      "ja": "涙腺崩壊",
+      "en": "Moved to Tears"
+    },
+    "SID_筋肉増強剤": {
+      "ja": "筋肉増強剤",
+      "en": "Energized"
+    },
+    "SID_平和の花": {
+      "ja": "平和の花",
+      "en": "Gentle Flower"
+    },
+    "SID_花園の門番": {
+      "ja": "花園の門番",
+      "en": "Admiration"
+    },
+    "SID_絵になる二人": {
+      "ja": "絵になる二人",
+      "en": "Fairy-Tale Folk"
+    },
+    "SID_真っ向勝負": {
+      "ja": "真っ向勝負",
+      "en": "Fair Fight"
+    },
+    "SID_名乗り上げ": {
+      "ja": "名乗り上げ",
+      "en": "Aspiring Hero"
+    },
+    "SID_瞑想": {
+      "ja": "瞑想",
+      "en": "Meditation"
+    },
+    "SID_僕が守ります！": {
+      "ja": "僕が守ります！",
+      "en": "Get Behind Me!"
+    },
+    "SID_戦果委譲": {
+      "ja": "戦果移譲",
+      "en": "Share Spoils"
+    },
+    "SID_大盤振る舞い": {
+      "ja": "大盤振る舞い",
+      "en": "Generosity"
+    },
+    "SID_執着": {
+      "ja": "執着",
+      "en": "Single-Minded"
+    },
+    "SID_『次』はない": {
+      "ja": "「次」はない",
+      "en": "Not *Quite*"
+    },
+    "SID_光彩奪目！": {
+      "ja": "光彩奪目！",
+      "en": "Blinding Flash"
+    },
+    "SID_煌めく理力": {
+      "ja": "煌めく理力",
+      "en": "Big Personality"
+    },
+    "SID_微笑み": {
+      "ja": "微笑み",
+      "en": "Stunning Smile"
+    },
+    "SID_溜め息": {
+      "ja": "溜め息",
+      "en": "Disarming Sigh"
+    },
+    "SID_ソルムの騒音": {
+      "ja": "ソルムの騒音",
+      "en": "Racket of Solm"
+    },
+    "SID_エスコート": {
+      "ja": "エスコート",
+      "en": "Knightly Escort"
+    },
+    "SID_戦の血": {
+      "ja": "戦の血",
+      "en": "Blood Fury"
+    },
+    "SID_人たらし": {
+      "ja": "人たらし",
+      "en": "Charmer"
+    },
+    "SID_大集会": {
+      "ja": "大集会",
+      "en": "Party Animal"
+    },
+    "SID_料理再現": {
+      "ja": "料理再現",
+      "en": "Seconds?"
+    },
+    "SID_一攫千金": {
+      "ja": "一攫千金",
+      "en": "Make a Killing"
+    },
+    "SID_努力の才": {
+      "ja": "努力の才",
+      "en": "Expertise"
+    },
+    "SID_殺しの技術": {
+      "ja": "殺しの技術",
+      "en": "Trained to Kill"
+    },
+    "SID_神秘の踊り": {
+      "ja": "神秘の踊り",
+      "en": "Curious Dance"
+    },
+    "SID_歴戦の勘": {
+      "ja": "歴戦の勘",
+      "en": "Weapon Insight"
+    },
+    "SID_勝利への意思": {
+      "ja": "勝利への意思",
+      "en": "Will to Win"
+    },
+    "SID_邪竜の救済": {
+      "ja": "邪竜の救済",
+      "en": "Fell Protection"
+    },
+    "SID_次への備え": {
+      "ja": "次への備え",
+      "en": "Contemplative"
+    },
+    "SID_守護者": {
+      "ja": "守護者",
+      "en": "Protective"
+    },
+    "SID_負けず嫌い": {
+      "ja": "負けず嫌い",
+      "en": "Rivalry"
+    },
+    "SID_ムードメーカー": {
+      "ja": "ムードメーカー",
+      "en": "Friendly Boost"
+    },
+    "SID_生存戦略": {
+      "ja": "生存戦略",
+      "en": "Survival Plan"
+    },
+    "SID_理想の騎士像": {
+      "ja": "理想の騎士像",
+      "en": "Knightly Code"
+    },
+    "SID_神竜気": {
+      "ja": "神竜気",
+      "en": "Divine Spirit"
+    },
+    "SID_邪竜気": {
+      "ja": "邪竜気",
+      "en": "Fell Spirit"
+    },
+    "SID_金蓮": {
+      "ja": "金蓮",
+      "en": "Golden Lotus"
+    },
+    "SID_華炎": {
+      "ja": "華炎",
+      "en": "Ignis"
+    },
+    "SID_太陽": {
+      "ja": "太陽",
+      "en": "Sol"
+    },
+    "SID_月光": {
+      "ja": "月光",
+      "en": "Luna"
+    },
+    "SID_虚空": {
+      "ja": "虚空",
+      "en": "Grasping Void"
+    },
+    "SID_大樹": {
+      "ja": "大樹",
+      "en": "World Tree"
+    },
+    "SID_砂陣": {
+      "ja": "砂陣",
+      "en": "Sandstorm"
+    },
+    "SID_水鏡": {
+      "ja": "水鏡",
+      "en": "Back at You"
+    },
+    "SID_切り抜け": {
+      "ja": "切り抜け",
+      "en": "Run Through"
+    },
+    "SID_助太刀": {
+      "ja": "助太刀",
+      "en": "Brave Assist"
+    },
+    "SID_挟撃": {
+      "ja": "挟撃",
+      "en": "Pincer Attack"
+    },
+    "SID_手助け": {
+      "ja": "手助け",
+      "en": "Reforge"
+    },
+    "SID_スマッシュ＋": {
+      "ja": "スマッシュ＋",
+      "en": "Smash+"
+    },
+    "SID_無慈悲": {
+      "ja": "無慈悲",
+      "en": "Merciless"
+    },
+    "SID_集中": {
+      "ja": "集中",
+      "en": "No Distractions"
+    },
+    "SID_狙撃": {
+      "ja": "狙撃",
+      "en": "Careful Aim"
+    },
+    "SID_入れ替え": {
+      "ja": "入れ替え",
+      "en": "Swap"
+    },
+    "SID_護衛": {
+      "ja": "護衛",
+      "en": "Allied Defense"
+    },
+    "SID_回り込み": {
+      "ja": "回り込み",
+      "en": "Pivot"
+    },
+    "SID_足狙い": {
+      "ja": "足狙い",
+      "en": "Hobble"
+    },
+    "SID_魔力増幅": {
+      "ja": "魔力増幅",
+      "en": "Spell Harmony"
+    },
+    "SID_背理の法": {
+      "ja": "背理の法",
+      "en": "Chaos Style"
+    },
+    "SID_気の拡散": {
+      "ja": "気の拡散",
+      "en": "Diffuse Healer"
+    },
+    "SID_自己回復": {
+      "ja": "自己回復",
+      "en": "Self-Healing"
+    },
+    "SID_移動補助": {
+      "ja": "移動補助",
+      "en": "Clear the Way"
+    },
+    "SID_急襲": {
+      "ja": "急襲",
+      "en": "Air Raid"
+    },
+    "SID_すり抜け": {
+      "ja": "すり抜け",
+      "en": "Pass"
+    },
+    "SID_特別な踊り": {
+      "ja": "特別な踊り",
+      "en": "Special Dance"
+    },
+    "SID_裏邪竜ノ娘_兵種スキル": {
+      "ja": "紋章氣抑制",
+      "en": "Resist Emblems"
+    },
+    "SID_裏邪竜ノ子_兵種スキル": {
+      "ja": "紋章氣促進",
+      "en": "Spur Emblems"
+    },
+    "SID_魔法剣": {
+      "ja": "魔法剣",
+      "en": "Soulblade"
+    },
+    "SID_輸送隊": {
+      "ja": "輸送隊",
+      "en": "Convoy"
+    },
+    "SID_全弾発射": {
+      "ja": "全弾発射",
+      "en": "Let Fly"
+    },
+    "SID_マルスエンゲージ技": {
+      "ja": "スターラッシュ",
+      "en": "Lodestar Rush"
+    },
+    "SID_見切り": {
+      "ja": "見切り",
+      "en": "Perceptive"
+    },
+    "SID_回避＋１０": {
+      "ja": "回避＋10",
+      "en": "Avoid +10"
+    },
+    "SID_力＋１": {
+      "ja": "力＋1",
+      "en": "Strength +1"
+    },
+    "SID_技＋１": {
+      "ja": "技＋1",
+      "en": "Dexterity +1"
+    },
+    "SID_速さ＋１": {
+      "ja": "速さ＋1",
+      "en": "Speed +1"
+    },
+    "SID_カウンター": {
+      "ja": "神速",
+      "en": "Divine Speed"
+    },
+    "SID_剣術・柔１": {
+      "ja": "剣術・柔Lv.1",
+      "en": "Sword Agility 1"
+    },
+    "SID_技＋２": {
+      "ja": "技＋2",
+      "en": "Dexterity +2"
+    },
+    "SID_ブレイク時追撃": {
+      "ja": "たたみかけ",
+      "en": "Break Defenses"
+    },
+    "SID_回避＋１５": {
+      "ja": "回避＋15",
+      "en": "Avoid +15"
+    },
+    "SID_速さ＋２": {
+      "ja": "速さ＋2",
+      "en": "Speed +2"
+    },
+    "SID_剣術・柔２": {
+      "ja": "剣術・柔Lv.2",
+      "en": "Sword Agility 2"
+    },
+    "SID_力＋２": {
+      "ja": "力＋2",
+      "en": "Strength +2"
+    },
+    "SID_不屈": {
+      "ja": "不屈",
+      "en": "Unyielding"
+    },
+    "SID_剣術・柔３": {
+      "ja": "剣術・柔Lv.3",
+      "en": "Sword Agility 3"
+    },
+    "SID_回避＋２０": {
+      "ja": "回避＋20",
+      "en": "Avoid +20"
+    },
+    "SID_技＋３": {
+      "ja": "技＋3",
+      "en": "Dexterity +3"
+    },
+    "SID_不屈＋": {
+      "ja": "不屈＋",
+      "en": "Unyielding+"
+    },
+    "SID_剣術・柔４": {
+      "ja": "剣術・柔Lv.4",
+      "en": "Sword Agility 4"
+    },
+    "SID_速さ＋３": {
+      "ja": "速さ＋3",
+      "en": "Speed +3"
+    },
+    "SID_回避＋２５": {
+      "ja": "回避＋25",
+      "en": "Avoid +25"
+    },
+    "SID_力＋３": {
+      "ja": "力＋3",
+      "en": "Strength +3"
+    },
+    "SID_見切り＋": {
+      "ja": "見切り＋",
+      "en": "Perceptive+"
+    },
+    "SID_剣術・柔５": {
+      "ja": "剣術・柔Lv.5",
+      "en": "Sword Agility 5"
+    },
+    "SID_技＋４": {
+      "ja": "技＋4",
+      "en": "Dexterity +4"
+    },
+    "SID_不屈＋＋": {
+      "ja": "不屈＋＋",
+      "en": "Unyielding++"
+    },
+    "SID_回避＋３０": {
+      "ja": "回避＋30",
+      "en": "Avoid +30"
+    },
+    "SID_速さ＋４": {
+      "ja": "速さ＋4",
+      "en": "Speed +4"
+    },
+    "SID_セリカエンゲージ技": {
+      "ja": "ワープライナ",
+      "en": "Warp Ragnarok"
+    },
+    "SID_魔力＋２_継承用": {
+      "ja": "魔力＋2",
+      "en": "Magic +2"
+    },
+    "SID_異形リベンジ": {
+      "ja": "異形リベンジ",
+      "en": "Holy Stance"
+    },
+    "SID_魔力＋２": {
+      "ja": "魔力＋2",
+      "en": "Magic +2"
+    },
+    "SID_魔防＋１": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_重唱": {
+      "ja": "重唱",
+      "en": "Echo"
+    },
+    "SID_魔力＋３_継承用": {
+      "ja": "魔力＋3",
+      "en": "Magic +3"
+    },
+    "SID_魔力＋３": {
+      "ja": "魔力＋3",
+      "en": "Magic +3"
+    },
+    "SID_共鳴の黒魔法": {
+      "ja": "共鳴の黒魔法",
+      "en": "Resonance"
+    },
+    "SID_魔道１": {
+      "ja": "魔道Lv.1",
+      "en": "Tome Precision 1"
+    },
+    "SID_魔防＋３": {
+      "ja": "魔防＋3",
+      "en": "Resistance +3"
+    },
+    "SID_魔道２": {
+      "ja": "魔道Lv.2",
+      "en": "Tome Precision 2"
+    },
+    "SID_大好物": {
+      "ja": "大好物",
+      "en": "Favorite Food"
+    },
+    "SID_魔道３": {
+      "ja": "魔道Lv.3",
+      "en": "Tome Precision 3"
+    },
+    "SID_異形リベンジ＋": {
+      "ja": "異形リベンジ＋",
+      "en": "Holy Stance+"
+    },
+    "SID_魔力＋４_継承用": {
+      "ja": "魔力＋4",
+      "en": "Magic +4"
+    },
+    "SID_魔力＋４": {
+      "ja": "魔力＋4",
+      "en": "Magic +4"
+    },
+    "SID_魔道４": {
+      "ja": "魔道Lv.4",
+      "en": "Tome Precision 4"
+    },
+    "SID_魔防＋４": {
+      "ja": "魔防＋4",
+      "en": "Resistance +4"
+    },
+    "SID_共鳴の黒魔法＋": {
+      "ja": "共鳴の黒魔法＋",
+      "en": "Resonance+"
+    },
+    "SID_魔道５": {
+      "ja": "魔道Lv.5",
+      "en": "Tome Precision 5"
+    },
+    "SID_異形リベンジ＋＋": {
+      "ja": "異形リベンジ＋＋",
+      "en": "Holy Stance++"
+    },
+    "SID_魔力＋５_継承用": {
+      "ja": "魔力＋5",
+      "en": "Magic +5"
+    },
+    "SID_魔力＋５": {
+      "ja": "魔力＋5",
+      "en": "Magic +5"
+    },
+    "SID_シグルドエンゲージ技": {
+      "ja": "オーバードライヴ",
+      "en": "Override"
+    },
+    "SID_再移動": {
+      "ja": "再移動",
+      "en": "Canter"
+    },
+    "SID_命中＋１０": {
+      "ja": "命中＋10",
+      "en": "Hit +10"
+    },
+    "SID_守備＋１": {
+      "ja": "守備＋1",
+      "en": "Defense +1"
+    },
+    "SID_体格＋１": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_移動＋１": {
+      "ja": "移動＋1",
+      "en": "Movement +1"
+    },
+    "SID_迅走": {
+      "ja": "迅走",
+      "en": "Gallop"
+    },
+    "SID_槍術・剛１": {
+      "ja": "槍術・剛Lv.1",
+      "en": "Lance Power 1"
+    },
+    "SID_守備＋２": {
+      "ja": "守備＋2",
+      "en": "Defense +2"
+    },
+    "SID_助走": {
+      "ja": "助走",
+      "en": "Momentum"
+    },
+    "SID_命中＋１５": {
+      "ja": "命中＋15",
+      "en": "Hit +15"
+    },
+    "SID_槍術・剛２": {
+      "ja": "槍術・剛Lv.2",
+      "en": "Lance Power 2"
+    },
+    "SID_猛進": {
+      "ja": "猛進",
+      "en": "Headlong Rush"
+    },
+    "SID_槍術・剛３": {
+      "ja": "槍術・剛Lv.3",
+      "en": "Lance Power 3"
+    },
+    "SID_体格＋２": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_命中＋２０": {
+      "ja": "命中＋20",
+      "en": "Hit +20"
+    },
+    "SID_守備＋３": {
+      "ja": "守備＋3",
+      "en": "Defense +3"
+    },
+    "SID_再移動＋": {
+      "ja": "再移動＋",
+      "en": "Canter+"
+    },
+    "SID_槍術・剛４": {
+      "ja": "槍術・剛Lv.4",
+      "en": "Lance Power 4"
+    },
+    "SID_命中＋２５": {
+      "ja": "命中＋25",
+      "en": "Hit +25"
+    },
+    "SID_体格＋３": {
+      "ja": "体格＋3",
+      "en": "Build +3"
+    },
+    "SID_助走＋": {
+      "ja": "助走＋",
+      "en": "Momentum+"
+    },
+    "SID_槍術・剛５": {
+      "ja": "槍術・剛Lv.5",
+      "en": "Lance Power 5"
+    },
+    "SID_守備＋４": {
+      "ja": "守備＋4",
+      "en": "Defense +4"
+    },
+    "SID_命中＋３０": {
+      "ja": "命中＋30",
+      "en": "Hit +30"
+    },
+    "SID_リーフエンゲージ技": {
+      "ja": "テトラトリック",
+      "en": "Quadruple Hit"
+    },
+    "SID_体格＋３_継承用": {
+      "ja": "体格＋3",
+      "en": "Build +3"
+    },
+    "SID_武器相性激化": {
+      "ja": "急所ずらし",
+      "en": "Arms Shield"
+    },
+    "SID_ＨＰ＋３": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_順応": {
+      "ja": "即応",
+      "en": "Adaptable"
+    },
+    "SID_待ち伏せ": {
+      "ja": "待ち伏せ",
+      "en": "Vantage"
+    },
+    "SID_短剣術１": {
+      "ja": "短剣術Lv.1",
+      "en": "Knife Precision 1"
+    },
+    "SID_体格＋４_継承用": {
+      "ja": "体格＋4",
+      "en": "Build +4"
+    },
+    "SID_体格＋４": {
+      "ja": "体格＋4",
+      "en": "Build +4"
+    },
+    "SID_武器相性激化＋": {
+      "ja": "急所ずらし＋",
+      "en": "Arms Shield+"
+    },
+    "SID_短剣術２": {
+      "ja": "短剣術Lv.2",
+      "en": "Knife Precision 2"
+    },
+    "SID_ＨＰ＋５": {
+      "ja": "HP＋5",
+      "en": "HP +5"
+    },
+    "SID_待ち伏せ＋": {
+      "ja": "待ち伏せ＋",
+      "en": "Vantage+"
+    },
+    "SID_短剣術３": {
+      "ja": "短剣術Lv.3",
+      "en": "Knife Precision 3"
+    },
+    "SID_体格＋５_継承用": {
+      "ja": "体格＋5",
+      "en": "Build +5"
+    },
+    "SID_体格＋５": {
+      "ja": "体格＋5",
+      "en": "Build +5"
+    },
+    "SID_武器相性激化＋＋": {
+      "ja": "急所ずらし＋＋",
+      "en": "Arms Shield++"
+    },
+    "SID_短剣術４": {
+      "ja": "短剣術Lv.4",
+      "en": "Knife Precision 4"
+    },
+    "SID_ＨＰ＋７": {
+      "ja": "HP＋7",
+      "en": "HP +7"
+    },
+    "SID_待ち伏せ＋＋": {
+      "ja": "待ち伏せ＋＋",
+      "en": "Vantage++"
+    },
+    "SID_短剣術５": {
+      "ja": "短剣術Lv.5",
+      "en": "Knife Precision 5"
+    },
+    "SID_ロイエンゲージ技": {
+      "ja": "獅子紅蓮焔舞",
+      "en": "Blazing Lion"
+    },
+    "SID_力＋１_継承用": {
+      "ja": "力＋1",
+      "en": "Strength +1"
+    },
+    "SID_踏ん張り": {
+      "ja": "踏ん張り",
+      "en": "Hold Out"
+    },
+    "SID_超越": {
+      "ja": "超越",
+      "en": "Rise Above"
+    },
+    "SID_力＋２_継承用": {
+      "ja": "力＋2",
+      "en": "Strength +2"
+    },
+    "SID_踏み込み": {
+      "ja": "踏み込み",
+      "en": "Advance"
+    },
+    "SID_剣術・剛１": {
+      "ja": "剣術・剛Lv.1",
+      "en": "Sword Power 1"
+    },
+    "SID_剣術・剛２": {
+      "ja": "剣術・剛Lv.2",
+      "en": "Sword Power 2"
+    },
+    "SID_魔防＋２": {
+      "ja": "魔防＋2",
+      "en": "Resistance +2"
+    },
+    "SID_踏ん張り＋": {
+      "ja": "踏ん張り＋",
+      "en": "Hold Out+"
+    },
+    "SID_力＋３_継承用": {
+      "ja": "力＋3",
+      "en": "Strength +3"
+    },
+    "SID_剣術・剛３": {
+      "ja": "剣術・剛Lv.3",
+      "en": "Sword Power 3"
+    },
+    "SID_剣術・剛４": {
+      "ja": "剣術・剛Lv.4",
+      "en": "Sword Power 4"
+    },
+    "SID_ＨＰ＋１０": {
+      "ja": "HP＋10",
+      "en": "HP +10"
+    },
+    "SID_踏ん張り＋＋": {
+      "ja": "踏ん張り＋＋",
+      "en": "Hold Out++"
+    },
+    "SID_力＋４_継承用": {
+      "ja": "力＋4",
+      "en": "Strength +4"
+    },
+    "SID_力＋４": {
+      "ja": "力＋4",
+      "en": "Strength +4"
+    },
+    "SID_剣術・剛５": {
+      "ja": "剣術・剛Lv.5",
+      "en": "Sword Power 5"
+    },
+    "SID_力＋５_継承用": {
+      "ja": "力＋5",
+      "en": "Strength +5"
+    },
+    "SID_力＋５": {
+      "ja": "力＋5",
+      "en": "Strength +5"
+    },
+    "SID_踏ん張り＋＋＋": {
+      "ja": "踏ん張り＋＋＋",
+      "en": "Hold Out+++"
+    },
+    "SID_力＋６_継承用": {
+      "ja": "力＋6",
+      "en": "Strength +6"
+    },
+    "SID_力＋６": {
+      "ja": "力＋6",
+      "en": "Strength +6"
+    },
+    "SID_リンエンゲージ技": {
+      "ja": "流星群",
+      "en": "Astra Storm"
+    },
+    "SID_速さ＋１_継承用": {
+      "ja": "速さ＋1",
+      "en": "Speed +1"
+    },
+    "SID_攻め立て": {
+      "ja": "攻め立て",
+      "en": "Alacrity"
+    },
+    "SID_残像": {
+      "ja": "残像",
+      "en": "Call Doubles"
+    },
+    "SID_速さ＋２_継承用": {
+      "ja": "速さ＋2",
+      "en": "Speed +2"
+    },
+    "SID_速さの吸収": {
+      "ja": "速さの吸収",
+      "en": "Speedtaker"
+    },
+    "SID_弓術・心１": {
+      "ja": "弓術・心Lv.1",
+      "en": "Bow Focus 1"
+    },
+    "SID_弓術・心２": {
+      "ja": "弓術・心Lv.2",
+      "en": "Bow Focus 2"
+    },
+    "SID_速さ＋３_継承用": {
+      "ja": "速さ＋3",
+      "en": "Speed +3"
+    },
+    "SID_弓術・心３": {
+      "ja": "弓術・心Lv.3",
+      "en": "Bow Focus 3"
+    },
+    "SID_攻め立て＋": {
+      "ja": "攻め立て＋",
+      "en": "Alacrity+"
+    },
+    "SID_弓術・心４": {
+      "ja": "弓術・心Lv.4",
+      "en": "Bow Focus 4"
+    },
+    "SID_速さ＋４_継承用": {
+      "ja": "速さ＋4",
+      "en": "Speed +4"
+    },
+    "SID_弓術・心５": {
+      "ja": "弓術・心Lv.5",
+      "en": "Bow Focus 5"
+    },
+    "SID_攻め立て＋＋": {
+      "ja": "攻め立て＋＋",
+      "en": "Alacrity++"
+    },
+    "SID_速さ＋５_継承用": {
+      "ja": "速さ＋5",
+      "en": "Speed +5"
+    },
+    "SID_速さ＋５": {
+      "ja": "速さ＋5",
+      "en": "Speed +5"
+    },
+    "SID_エイリークエンゲージ技": {
+      "ja": "ツインストライク",
+      "en": "Twin Strike"
+    },
+    "SID_月の腕輪": {
+      "ja": "月の腕輪",
+      "en": "Lunar Brace"
+    },
+    "SID_必殺回避＋１０": {
+      "ja": "必避＋10",
+      "en": "Dodge +10"
+    },
+    "SID_オルタネイト": {
+      "ja": "オルタネイト",
+      "en": "Night and Day"
+    },
+    "SID_幸運＋２": {
+      "ja": "幸運＋2",
+      "en": "Luck +2"
+    },
+    "SID_魔力＋１": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_月輪": {
+      "ja": "",
+      "en": ""
+    },
+    "SID_双聖": {
+      "ja": "双聖",
+      "en": "Sacred Twins"
+    },
+    "SID_槍術・柔１": {
+      "ja": "槍術・柔Lv.1",
+      "en": "Lance Agility 1"
+    },
+    "SID_幸運＋４": {
+      "ja": "幸運＋4",
+      "en": "Luck +4"
+    },
+    "SID_優風": {
+      "ja": "優風",
+      "en": "Gentility"
+    },
+    "SID_必殺回避＋１５": {
+      "ja": "必避＋15",
+      "en": "Dodge +15"
+    },
+    "SID_槍術・柔２": {
+      "ja": "槍術・柔Lv.2",
+      "en": "Lance Agility 2"
+    },
+    "SID_必殺回避＋２０": {
+      "ja": "必避＋20",
+      "en": "Dodge +20"
+    },
+    "SID_幸運＋６": {
+      "ja": "幸運＋6",
+      "en": "Luck +6"
+    },
+    "SID_槍術・柔３": {
+      "ja": "槍術・柔Lv.3",
+      "en": "Lance Agility 3"
+    },
+    "SID_月の腕輪＋": {
+      "ja": "月の腕輪＋",
+      "en": "Lunar Brace+"
+    },
+    "SID_必殺回避＋２５": {
+      "ja": "必避＋25",
+      "en": "Dodge +25"
+    },
+    "SID_槍術・柔４": {
+      "ja": "槍術・柔Lv.4",
+      "en": "Lance Agility 4"
+    },
+    "SID_幸運＋８": {
+      "ja": "幸運＋8",
+      "en": "Luck +8"
+    },
+    "SID_槍術・柔５": {
+      "ja": "槍術・柔Lv.5",
+      "en": "Lance Agility 5"
+    },
+    "SID_優風＋": {
+      "ja": "優風＋",
+      "en": "Gentility+"
+    },
+    "SID_必殺回避＋３０": {
+      "ja": "必避＋30",
+      "en": "Dodge +30"
+    },
+    "SID_幸運＋１０": {
+      "ja": "幸運＋10",
+      "en": "Luck +10"
+    },
+    "SID_アイクエンゲージ技": {
+      "ja": "覇克・天空",
+      "en": "Great Aether"
+    },
+    "SID_守備＋１_継承用": {
+      "ja": "守備＋1",
+      "en": "Defense +1"
+    },
+    "SID_破壊": {
+      "ja": "破壊",
+      "en": "Demolish"
+    },
+    "SID_勇将": {
+      "ja": "勇将",
+      "en": "Resolve"
+    },
+    "SID_アイクエンゲージスキル": {
+      "ja": "不動",
+      "en": "Laguz Friend"
+    },
+    "SID_守備＋２_継承用": {
+      "ja": "守備＋2",
+      "en": "Defense +2"
+    },
+    "SID_引き戻し": {
+      "ja": "引き戻し",
+      "en": "Reposition"
+    },
+    "SID_斧術・剛１": {
+      "ja": "斧術・剛Lv.1",
+      "en": "Axe Power 1"
+    },
+    "SID_斧術・剛２": {
+      "ja": "斧術・剛Lv.2",
+      "en": "Axe Power 2"
+    },
+    "SID_守備＋３_継承用": {
+      "ja": "守備＋3",
+      "en": "Defense +3"
+    },
+    "SID_斧術・剛３": {
+      "ja": "斧術・剛Lv.3",
+      "en": "Axe Power 3"
+    },
+    "SID_怒り": {
+      "ja": "怒り",
+      "en": "Wrath"
+    },
+    "SID_斧術・剛４": {
+      "ja": "斧術・剛Lv.4",
+      "en": "Axe Power 4"
+    },
+    "SID_守備＋４_継承用": {
+      "ja": "守備＋4",
+      "en": "Defense +4"
+    },
+    "SID_斧術・剛５": {
+      "ja": "斧術・剛Lv.5",
+      "en": "Axe Power 5"
+    },
+    "SID_勇将＋": {
+      "ja": "勇将＋",
+      "en": "Resolve+"
+    },
+    "SID_守備＋５_継承用": {
+      "ja": "守備＋5",
+      "en": "Defense +5"
+    },
+    "SID_守備＋５": {
+      "ja": "守備＋5",
+      "en": "Defense +5"
+    },
+    "SID_ミカヤエンゲージ技": {
+      "ja": "大いなる癒しの手",
+      "en": "Great Sacrifice"
+    },
+    "SID_魔防＋２_継承用": {
+      "ja": "魔防＋2",
+      "en": "Resistance +2"
+    },
+    "SID_杖使い": {
+      "ja": "杖使い",
+      "en": "Cleric"
+    },
+    "SID_増幅": {
+      "ja": "増幅",
+      "en": "Augment"
+    },
+    "SID_信仰１": {
+      "ja": "信仰Lv.1",
+      "en": "Staff Mastery 1"
+    },
+    "SID_癒しの響き": {
+      "ja": "癒しの響き",
+      "en": "Healing Light"
+    },
+    "SID_魔防＋３_継承用": {
+      "ja": "魔防＋3",
+      "en": "Resistance +3"
+    },
+    "SID_サイレス無効": {
+      "ja": "サイレスガード",
+      "en": "Silence Ward"
+    },
+    "SID_信仰２": {
+      "ja": "信仰Lv.2",
+      "en": "Staff Mastery 2"
+    },
+    "SID_信仰３": {
+      "ja": "信仰Lv.3",
+      "en": "Staff Mastery 3"
+    },
+    "SID_杖使い＋": {
+      "ja": "杖使い＋",
+      "en": "Cleric+"
+    },
+    "SID_魔防＋４_継承用": {
+      "ja": "魔防＋4",
+      "en": "Resistance +4"
+    },
+    "SID_信仰４": {
+      "ja": "信仰Lv.4",
+      "en": "Staff Mastery 4"
+    },
+    "SID_信仰５": {
+      "ja": "信仰Lv.5",
+      "en": "Staff Mastery 5"
+    },
+    "SID_杖使い＋＋": {
+      "ja": "杖使い＋＋",
+      "en": "Cleric++"
+    },
+    "SID_魔防＋５_継承用": {
+      "ja": "魔防＋5",
+      "en": "Resistance +5"
+    },
+    "SID_魔防＋５": {
+      "ja": "魔防＋5",
+      "en": "Resistance +5"
+    },
+    "SID_ルキナエンゲージ技": {
+      "ja": "オールフォーワン",
+      "en": "All for One"
+    },
+    "SID_技＋１_継承用": {
+      "ja": "技＋1",
+      "en": "Dexterity +1"
+    },
+    "SID_絆の力": {
+      "ja": "デュアルアタック",
+      "en": "Dual Strike"
+    },
+    "SID_絆盾": {
+      "ja": "絆盾",
+      "en": "Bonded Shield"
+    },
+    "SID_技＋２_継承用": {
+      "ja": "技＋2",
+      "en": "Dexterity +2"
+    },
+    "SID_デュアルアシスト": {
+      "ja": "デュアルアシスト",
+      "en": "Dual Assist"
+    },
+    "SID_弓術・柔１": {
+      "ja": "弓術・柔Lv.1",
+      "en": "Bow Agility 1"
+    },
+    "SID_弓術・柔２": {
+      "ja": "弓術・柔Lv.2",
+      "en": "Bow Agility 2"
+    },
+    "SID_技＋３_継承用": {
+      "ja": "技＋3",
+      "en": "Dexterity +3"
+    },
+    "SID_弓術・柔３": {
+      "ja": "弓術・柔Lv.3",
+      "en": "Bow Agility 3"
+    },
+    "SID_デュアルサポート": {
+      "ja": "デュアルサポート",
+      "en": "Dual Support"
+    },
+    "SID_弓術・柔４": {
+      "ja": "弓術・柔Lv.4",
+      "en": "Bow Agility 4"
+    },
+    "SID_技＋４_継承用": {
+      "ja": "技＋4",
+      "en": "Dexterity +4"
+    },
+    "SID_弓術・柔５": {
+      "ja": "弓術・柔Lv.5",
+      "en": "Bow Agility 5"
+    },
+    "SID_デュアルアシスト＋": {
+      "ja": "デュアルアシスト＋",
+      "en": "Dual Assist+"
+    },
+    "SID_技＋５_継承用": {
+      "ja": "技＋5",
+      "en": "Dexterity +5"
+    },
+    "SID_技＋５": {
+      "ja": "技＋5",
+      "en": "Dexterity +5"
+    },
+    "SID_カムイエンゲージ技": {
+      "ja": "竜穿砲",
+      "en": "Torrential Roar"
+    },
+    "SID_ＨＰ＋５_継承用": {
+      "ja": "HP＋5",
+      "en": "HP +5"
+    },
+    "SID_竜脈": {
+      "ja": "竜脈",
+      "en": "Dragon Vein"
+    },
+    "SID_呪縛": {
+      "ja": "呪縛",
+      "en": "Dreadful Aura"
+    },
+    "SID_ＨＰ＋７_継承用": {
+      "ja": "HP＋7",
+      "en": "HP +7"
+    },
+    "SID_スキンシップ": {
+      "ja": "スキンシップ",
+      "en": "Quality Time"
+    },
+    "SID_剣術・心１": {
+      "ja": "剣術・心Lv.1",
+      "en": "Sword Focus 1"
+    },
+    "SID_剣術・心２": {
+      "ja": "剣術・心Lv.2",
+      "en": "Sword Focus 2"
+    },
+    "SID_竜呪": {
+      "ja": "竜呪",
+      "en": "Draconic Hex"
+    },
+    "SID_ＨＰ＋１０_継承用": {
+      "ja": "HP＋10",
+      "en": "HP +10"
+    },
+    "SID_剣術・心３": {
+      "ja": "剣術・心Lv.3",
+      "en": "Sword Focus 3"
+    },
+    "SID_防陣": {
+      "ja": "防陣",
+      "en": "Pair Up"
+    },
+    "SID_剣術・心４": {
+      "ja": "剣術・心Lv.4",
+      "en": "Sword Focus 4"
+    },
+    "SID_ＨＰ＋１２_継承用": {
+      "ja": "HP＋12",
+      "en": "HP +12"
+    },
+    "SID_ＨＰ＋１２": {
+      "ja": "HP＋12",
+      "en": "HP +12"
+    },
+    "SID_剣術・心５": {
+      "ja": "剣術・心Lv.5",
+      "en": "Sword Focus 5"
+    },
+    "SID_スキンシップ＋": {
+      "ja": "スキンシップ＋",
+      "en": "Quality Time+"
+    },
+    "SID_ＨＰ＋１５_継承用": {
+      "ja": "HP＋15",
+      "en": "HP +15"
+    },
+    "SID_ＨＰ＋１５": {
+      "ja": "HP＋15",
+      "en": "HP +15"
+    },
+    "SID_ベレトエンゲージ技": {
+      "ja": "計略：女神の舞",
+      "en": "Goddess Dance"
+    },
+    "SID_幸運＋２_継承用": {
+      "ja": "幸運＋2",
+      "en": "Luck +2"
+    },
+    "SID_天刻の拍動": {
+      "ja": "天刻の拍動",
+      "en": "Divine Pulse"
+    },
+    "SID_先生": {
+      "ja": "指導",
+      "en": "Instruct"
+    },
+    "SID_幸運＋４_継承用": {
+      "ja": "幸運＋4",
+      "en": "Luck +4"
+    },
+    "SID_師の導き": {
+      "ja": "師の導き",
+      "en": "Mentorship"
+    },
+    "SID_体術・心１": {
+      "ja": "体術・心Lv.1",
+      "en": "Art Focus 1"
+    },
+    "SID_体術・心２": {
+      "ja": "体術・心Lv.2",
+      "en": "Art Focus 2"
+    },
+    "SID_体術・心３": {
+      "ja": "体術・心Lv.3",
+      "en": "Art Focus 3"
+    },
+    "SID_幸運＋６_継承用": {
+      "ja": "幸運＋6",
+      "en": "Luck +6"
+    },
+    "SID_体術・心４": {
+      "ja": "体術・心Lv.4",
+      "en": "Art Focus 4"
+    },
+    "SID_拾得": {
+      "ja": "拾得",
+      "en": "Lost & Found"
+    },
+    "SID_体術・心５": {
+      "ja": "体術・心Lv.5",
+      "en": "Art Focus 5"
+    },
+    "SID_幸運＋８_継承用": {
+      "ja": "幸運＋8",
+      "en": "Luck +8"
+    },
+    "SID_幸運＋１０_継承用": {
+      "ja": "幸運＋10",
+      "en": "Luck +10"
+    },
+    "SID_天刻の拍動＋": {
+      "ja": "天刻の拍動＋",
+      "en": "Divine Pulse+"
+    },
+    "SID_幸運＋１２_継承用": {
+      "ja": "幸運＋12",
+      "en": "Luck +12"
+    },
+    "SID_幸運＋１２": {
+      "ja": "幸運＋12",
+      "en": "Luck +12"
+    },
+    "SID_リュールエンゲージ技": {
+      "ja": "神竜破",
+      "en": "Dragon Blast"
+    },
+    "SID_リュール邪竜特効": {
+      "ja": "邪竜有効",
+      "en": "Holy Aura"
+    },
+    "SID_以心": {
+      "ja": "以心",
+      "en": "Attuned"
+    },
+    "SID_絆を繋薙くもの": {
+      "ja": "絆を繋和ぐもの",
+      "en": "Bond Forger"
+    },
+    "SID_絆を繋薙くもの＋": {
+      "ja": "絆を繋和ぐもの＋",
+      "en": "Bond Forger+"
+    },
+    "SID_神竜の加護": {
+      "ja": "神竜の加護",
+      "en": "Holy Shield"
+    },
+    "SID_エレオスの祝福": {
+      "ja": "エレオスの祝福",
+      "en": "Boon of Elyos"
+    },
+    "SID_チキエンゲージ技": {
+      "ja": "神竜の祝福",
+      "en": "Divine Blessing"
+    },
+    "SID_星玉の加護": {
+      "ja": "星玉の加護",
+      "en": "Starsphere"
+    },
+    "SID_竜化": {
+      "ja": "竜化",
+      "en": "Draconic Form"
+    },
+    "SID_ＨＰ・幸運＋２": {
+      "ja": "HP・幸運＋2",
+      "en": "HP/Lck +2"
+    },
+    "SID_地玉の加護": {
+      "ja": "地玉の加護",
+      "en": "Geosphere"
+    },
+    "SID_対特殊１": {
+      "ja": "対特殊Lv.1",
+      "en": "Special Guard 1"
+    },
+    "SID_ＨＰ・幸運＋４": {
+      "ja": "HP・幸運＋4",
+      "en": "HP/Lck +4"
+    },
+    "SID_命玉の加護": {
+      "ja": "命玉の加護",
+      "en": "Lifesphere"
+    },
+    "SID_対特殊２": {
+      "ja": "対特殊Lv.2",
+      "en": "Special Guard 2"
+    },
+    "SID_光玉の加護": {
+      "ja": "光玉の加護",
+      "en": "Lightsphere"
+    },
+    "SID_ＨＰ・幸運＋６": {
+      "ja": "HP・幸運＋6",
+      "en": "HP/Lck +6"
+    },
+    "SID_対特殊３": {
+      "ja": "対特殊Lv.3",
+      "en": "Special Guard 3"
+    },
+    "SID_命玉の加護＋": {
+      "ja": "命玉の加護＋",
+      "en": "Lifesphere+"
+    },
+    "SID_ＨＰ・幸運＋８": {
+      "ja": "HP・幸運＋8",
+      "en": "HP/Lck +8"
+    },
+    "SID_地玉の加護＋": {
+      "ja": "地玉の加護＋",
+      "en": "Geosphere+"
+    },
+    "SID_対特殊４": {
+      "ja": "対特殊Lv.4",
+      "en": "Special Guard 4"
+    },
+    "SID_ＨＰ・幸運＋１０": {
+      "ja": "HP・幸運＋10",
+      "en": "HP/Lck +10"
+    },
+    "SID_命玉の加護＋＋": {
+      "ja": "命玉の加護＋＋",
+      "en": "Lifesphere++"
+    },
+    "SID_対特殊５": {
+      "ja": "対特殊Lv.5",
+      "en": "Special Guard 5"
+    },
+    "SID_ヘクトルエンゲージ技": {
+      "ja": "止水雷轟の構え",
+      "en": "Storm's Eye"
+    },
+    "SID_切り返し": {
+      "ja": "切り返し",
+      "en": "Quick Riposte"
+    },
+    "SID_鉄壁": {
+      "ja": "鉄壁",
+      "en": "Impenetrable"
+    },
+    "SID_力・守備＋１": {
+      "ja": "力・守備＋1",
+      "en": "Str/Def +1"
+    },
+    "SID_適応能力": {
+      "ja": "適応能力",
+      "en": "Adaptability"
+    },
+    "SID_対斧術１": {
+      "ja": "対斧術Lv.1",
+      "en": "Axe Guard 1"
+    },
+    "SID_力・守備＋２": {
+      "ja": "力・守備＋2",
+      "en": "Str/Def +2"
+    },
+    "SID_重撃": {
+      "ja": "重撃",
+      "en": "Heavy Attack"
+    },
+    "SID_対斧術２": {
+      "ja": "対斧術Lv.2",
+      "en": "Axe Guard 2"
+    },
+    "SID_力・守備＋３": {
+      "ja": "力・守備＋3",
+      "en": "Str/Def +3"
+    },
+    "SID_角の睨み": {
+      "ja": "角の睨み",
+      "en": "Piercing Glare"
+    },
+    "SID_対斧術３": {
+      "ja": "対斧術Lv.3",
+      "en": "Axe Guard 3"
+    },
+    "SID_力・守備＋４": {
+      "ja": "力・守備＋4",
+      "en": "Str/Def +4"
+    },
+    "SID_切り返し＋": {
+      "ja": "切り返し＋",
+      "en": "Quick Riposte+"
+    },
+    "SID_対斧術４": {
+      "ja": "対斧術Lv.4",
+      "en": "Axe Guard 4"
+    },
+    "SID_力・守備＋５": {
+      "ja": "力・守備＋5",
+      "en": "Str/Def +5"
+    },
+    "SID_適応能力＋": {
+      "ja": "適応能力＋",
+      "en": "Adaptability+"
+    },
+    "SID_対斧術５": {
+      "ja": "対斧術Lv.5",
+      "en": "Axe Guard 5"
+    },
+    "SID_セネリオエンゲージ技": {
+      "ja": "ディザスター",
+      "en": "Cataclysm"
+    },
+    "SID_囮指名": {
+      "ja": "囮指名",
+      "en": "Assign Decoy"
+    },
+    "SID_陽光": {
+      "ja": "陽光",
+      "en": "Flare"
+    },
+    "SID_魔力・魔防＋１": {
+      "ja": "魔力・魔防＋1",
+      "en": "Mag/Res +1"
+    },
+    "SID_対魔道１": {
+      "ja": "対魔道Lv.1",
+      "en": "Magic Guard 1"
+    },
+    "SID_理魔法＋": {
+      "ja": "理の神髄",
+      "en": "Anima Focus"
+    },
+    "SID_魔力・魔防＋２": {
+      "ja": "魔力・魔防＋2",
+      "en": "Mag/Res +2"
+    },
+    "SID_対魔道２": {
+      "ja": "対魔道Lv.2",
+      "en": "Magic Guard 2"
+    },
+    "SID_慧眼": {
+      "ja": "慧眼",
+      "en": "Keen Insight"
+    },
+    "SID_魔力・魔防＋３": {
+      "ja": "魔力・魔防＋3",
+      "en": "Mag/Res +3"
+    },
+    "SID_復帰阻止": {
+      "ja": "復帰阻止",
+      "en": "Block Recovery"
+    },
+    "SID_対魔道３": {
+      "ja": "対魔道Lv.3",
+      "en": "Magic Guard 3"
+    },
+    "SID_魔力・魔防＋４": {
+      "ja": "魔力・魔防＋4",
+      "en": "Mag/Res +4"
+    },
+    "SID_対魔道４": {
+      "ja": "対魔道Lv.4",
+      "en": "Magic Guard 4"
+    },
+    "SID_慧眼＋": {
+      "ja": "慧眼＋",
+      "en": "Keen Insight+"
+    },
+    "SID_魔力・魔防＋５": {
+      "ja": "魔力・魔防＋5",
+      "en": "Mag/Res +5"
+    },
+    "SID_対魔道５": {
+      "ja": "対魔道Lv.5",
+      "en": "Magic Guard 5"
+    },
+    "SID_クロムエンゲージ技": {
+      "ja": "ギガサンダーソード",
+      "en": "Giga Levin Sword"
+    },
+    "SID_不意打ち": {
+      "ja": "不意打ち",
+      "en": "Surprise Attack"
+    },
+    "SID_半身": {
+      "ja": "半身",
+      "en": "Other Half"
+    },
+    "SID_技・速さ＋１": {
+      "ja": "速さ・技＋1",
+      "en": "Spd/Dex +1"
+    },
+    "SID_対剣術１": {
+      "ja": "対剣術Lv.1",
+      "en": "Sword Guard 1"
+    },
+    "SID_七色の叫び": {
+      "ja": "七色の叫び",
+      "en": "Rally Spectrum"
+    },
+    "SID_技・速さ＋２": {
+      "ja": "速さ・技＋2",
+      "en": "Spd/Dex +2"
+    },
+    "SID_力まかせ": {
+      "ja": "力まかせ",
+      "en": "Brute Force"
+    },
+    "SID_対剣術２": {
+      "ja": "対剣術Lv.2",
+      "en": "Sword Guard 2"
+    },
+    "SID_技・速さ＋３": {
+      "ja": "速さ・技＋3",
+      "en": "Spd/Dex +3"
+    },
+    "SID_カリスマ": {
+      "ja": "カリスマ",
+      "en": "Charm"
+    },
+    "SID_対剣術３": {
+      "ja": "対剣術Lv.3",
+      "en": "Sword Guard 3"
+    },
+    "SID_技・速さ＋４": {
+      "ja": "速さ・技＋4",
+      "en": "Spd/Dex +4"
+    },
+    "SID_対剣術４": {
+      "ja": "対剣術Lv.4",
+      "en": "Sword Guard 4"
+    },
+    "SID_七色の叫び＋": {
+      "ja": "七色の叫び＋",
+      "en": "Rally Spectrum+"
+    },
+    "SID_技・速さ＋５": {
+      "ja": "速さ・技＋5",
+      "en": "Spd/Dex +5"
+    },
+    "SID_対剣術５": {
+      "ja": "対剣術Lv.5",
+      "en": "Sword Guard 5"
+    },
+    "SID_カミラエンゲージ技": {
+      "ja": "暗夜爆砕陣",
+      "en": "Dark Inferno"
+    },
+    "SID_速さ・魔防＋１": {
+      "ja": "速さ・魔防＋1",
+      "en": "Spd/Res +1"
+    },
+    "SID_竜脈・異": {
+      "ja": "竜脈・暗",
+      "en": "Dragon Vein"
+    },
+    "SID_天駆": {
+      "ja": "天駆",
+      "en": "Soar"
+    },
+    "SID_対槍術１": {
+      "ja": "対槍術Lv.1",
+      "en": "Lance Guard 1"
+    },
+    "SID_速さ・魔防＋２": {
+      "ja": "速さ・魔防＋2",
+      "en": "Spd/Res +2"
+    },
+    "SID_後始末": {
+      "ja": "後始末",
+      "en": "Decisive Strike"
+    },
+    "SID_対槍術２": {
+      "ja": "対槍術Lv.2",
+      "en": "Lance Guard 2"
+    },
+    "SID_デトックス": {
+      "ja": "デトックス",
+      "en": "Detoxify"
+    },
+    "SID_速さ・魔防＋３": {
+      "ja": "速さ・魔防＋3",
+      "en": "Spd/Res +3"
+    },
+    "SID_地脈吸収": {
+      "ja": "地脈吸収",
+      "en": "Groundswell"
+    },
+    "SID_対槍術３": {
+      "ja": "対槍術Lv.3",
+      "en": "Lance Guard 3"
+    },
+    "SID_速さ・魔防＋４": {
+      "ja": "速さ・魔防＋4",
+      "en": "Spd/Res +4"
+    },
+    "SID_対槍術４": {
+      "ja": "対槍術Lv.4",
+      "en": "Lance Guard 4"
+    },
+    "SID_後始末＋": {
+      "ja": "後始末＋",
+      "en": "Decisive Strike+"
+    },
+    "SID_速さ・魔防＋５": {
+      "ja": "速さ・魔防＋5",
+      "en": "Spd/Res +5"
+    },
+    "SID_対槍術５": {
+      "ja": "対槍術Lv.5",
+      "en": "Lance Guard 5"
+    },
+    "SID_三級長エンゲージ技": {
+      "ja": "連花月風閃",
+      "en": "Houses Unite"
+    },
+    "SID_計略_引込の計": {
+      "ja": "計略：引込の計",
+      "en": "Assembly Gambit"
+    },
+    "SID_切磋琢磨": {
+      "ja": "切磋琢磨",
+      "en": "Friendly Rivalry"
+    },
+    "SID_計略": {
+      "ja": "計略",
+      "en": "Gambit"
+    },
+    "SID_戦技": {
+      "ja": "戦技",
+      "en": "Combat Arts"
+    },
+    "SID_力・技＋１": {
+      "ja": "力・技＋1",
+      "en": "Str/Dex +1"
+    },
+    "SID_血統": {
+      "ja": "血統",
+      "en": "Lineage"
+    },
+    "SID_対弓術１": {
+      "ja": "対弓術Lv.1",
+      "en": "Bow Guard 1"
+    },
+    "SID_力・技＋２": {
+      "ja": "力・技＋2",
+      "en": "Str/Dex +2"
+    },
+    "SID_対弓術２": {
+      "ja": "対弓術Lv.2",
+      "en": "Bow Guard 2"
+    },
+    "SID_武器シンクロ": {
+      "ja": "武器シンクロ",
+      "en": "Weapon Sync"
+    },
+    "SID_力・技＋３": {
+      "ja": "力・技＋3",
+      "en": "Str/Dex +3"
+    },
+    "SID_対弓術３": {
+      "ja": "対弓術Lv.3",
+      "en": "Bow Guard 3"
+    },
+    "SID_力・技＋４": {
+      "ja": "力・技＋4",
+      "en": "Str/Dex +4"
+    },
+    "SID_武器シンクロ＋": {
+      "ja": "武器シンクロ＋",
+      "en": "Weapon Sync+"
+    },
+    "SID_対弓術４": {
+      "ja": "対弓術Lv.4",
+      "en": "Bow Guard 4"
+    },
+    "SID_力・技＋５": {
+      "ja": "力・技＋5",
+      "en": "Str/Dex +5"
+    },
+    "SID_対弓術５": {
+      "ja": "対弓術Lv.5",
+      "en": "Bow Guard 5"
+    },
+    "SID_ヴェロニカエンゲージ技": {
+      "ja": "英雄召喚",
+      "en": "Summon Hero"
+    },
+    "SID_血讐": {
+      "ja": "血讐",
+      "en": "Reprisal"
+    },
+    "SID_契約": {
+      "ja": "契約",
+      "en": "Contract"
+    },
+    "SID_魔力・技＋１": {
+      "ja": "魔力・技＋1",
+      "en": "Mag/Dex +1"
+    },
+    "SID_異界の力": {
+      "ja": "異界の力",
+      "en": "Book of Worlds"
+    },
+    "SID_対短剣術１": {
+      "ja": "対短剣術Lv.1",
+      "en": "Knife Guard 1"
+    },
+    "SID_魔力・技＋２": {
+      "ja": "魔力・技＋2",
+      "en": "Mag/Dex +2"
+    },
+    "SID_限界突破": {
+      "ja": "限界突破",
+      "en": "Level Boost"
+    },
+    "SID_対短剣術２": {
+      "ja": "対短剣術Lv.2",
+      "en": "Knife Guard 2"
+    },
+    "SID_魔力・技＋３": {
+      "ja": "魔力・技＋3",
+      "en": "Mag/Dex +3"
+    },
+    "SID_SPコンバート": {
+      "ja": "SPコンバート",
+      "en": "SP Conversion"
+    },
+    "SID_対短剣術３": {
+      "ja": "対短剣術Lv.3",
+      "en": "Knife Guard 3"
+    },
+    "SID_魔力・技＋４": {
+      "ja": "魔力・技＋4",
+      "en": "Mag/Dex +4"
+    },
+    "SID_対短剣術４": {
+      "ja": "対短剣術Lv.4",
+      "en": "Knife Guard 4"
+    },
+    "SID_血讐＋": {
+      "ja": "血讐＋",
+      "en": "Reprisal+"
+    },
+    "SID_魔力・技＋５": {
+      "ja": "魔力・技＋5",
+      "en": "Mag/Dex +5"
+    },
+    "SID_対短剣術５": {
+      "ja": "対短剣術Lv.5",
+      "en": "Knife Guard 5"
+    },
+    "SID_伝道師": {
+      "ja": "伝道師",
+      "en": "Sympathetic"
+    },
+    "SID_必殺剣": {
+      "ja": "必殺剣",
+      "en": "Deadly Blade"
+    },
+    "SID_回復": {
+      "ja": "回復",
+      "en": "Renewal"
+    },
+    "SID_百戦練磨": {
+      "ja": "百戦錬磨",
+      "en": "Battlewise"
+    },
+    "SID_風薙ぎ": {
+      "ja": "風薙ぎ",
+      "en": "Windsweep"
+    },
+    "SID_轟雷": {
+      "ja": "轟雷",
+      "en": "Great Thunder"
+    },
+    "SID_瞬殺": {
+      "ja": "瞬殺",
+      "en": "Bane"
+    },
+    "SID_慈悲": {
+      "ja": "慈悲",
+      "en": "Mercy"
+    },
+    "SID_業火": {
+      "ja": "業火",
+      "en": "Raging Fire"
+    },
+    "SID_剛腕": {
+      "ja": "剛腕",
+      "en": "Strong Arm"
+    },
+    "SID_祈り": {
+      "ja": "祈り",
+      "en": "Miracle"
+    },
+    "SID_ダイムサンダ": {
+      "ja": "ダイムサンダ",
+      "en": "Dire Thunder"
+    },
+    "SID_王の器": {
+      "ja": "王の器",
+      "en": "Rightful Ruler"
+    },
+    "SID_いやしの心": {
+      "ja": "いやしの心",
+      "en": "Healtouch"
+    },
+    "SID_引き寄せ": {
+      "ja": "引き寄せ",
+      "en": "Draw Back"
+    },
+    "SID_ギガスカリバー": {
+      "ja": "ギガスカリバー",
+      "en": "Giga Excalibur"
+    },
+    "SID_旋風": {
+      "ja": "旋風",
+      "en": "Wind Adept"
+    },
+    "SID_体当たり": {
+      "ja": "体当たり",
+      "en": "Shove"
+    },
+    "SID_閃花": {
+      "ja": "閃花",
+      "en": "Flickering Flower"
+    },
+    "SID_幻月": {
+      "ja": "幻月",
+      "en": "Paraselene"
+    },
+    "SID_風神": {
+      "ja": "風神",
+      "en": "Wind God"
+    },
+    "SID_武士道": {
+      "ja": "武士道",
+      "en": "Bushido"
+    },
+    "SID_騎士道": {
+      "ja": "騎士道",
+      "en": "Chivalry"
+    },
+    "SID_必的": {
+      "ja": "必的",
+      "en": "Sure Strike"
+    },
+    "SID_滅殺": {
+      "ja": "滅殺",
+      "en": "Lethality"
+    },
+    "SID_絆の指輪_アルフォンス": {
+      "ja": "攻撃の紋章",
+      "en": "Spur Attack"
+    },
+    "SID_絆の指輪_シャロン": {
+      "ja": "守備の鼓舞",
+      "en": "Fortify Def"
+    },
+    "SID_絆の指輪_アンナ": {
+      "ja": "魔防の紋章",
+      "en": "Spur Res"
+    }
+  },
+  "bondRings": {
+    "RNID_紋章_シーダ_S": {
+      "ja": "シーダ",
+      "en": "Caeda"
+    },
+    "RNID_紋章_オグマ_S": {
+      "ja": "オグマ",
+      "en": "Ogma"
+    },
+    "RNID_紋章_ナバール_S": {
+      "ja": "ナバール",
+      "en": "Navarre"
+    },
+    "RNID_紋章_マリク_S": {
+      "ja": "マリク",
+      "en": "Merric"
+    },
+    "RNID_紋章_ミネルバ_S": {
+      "ja": "ミネルバ",
+      "en": "Minerva"
+    },
+    "RNID_紋章_リンダ_S": {
+      "ja": "リンダ",
+      "en": "Linde"
+    },
+    "RNID_紋章_チキ_S": {
+      "ja": "チキ",
+      "en": "Tiki"
+    },
+    "RNID_紋章_クリス_S": {
+      "ja": "クリス",
+      "en": "Kris"
+    },
+    "RNID_紋章_カタリナ_S": {
+      "ja": "カタリナ",
+      "en": "Katarina"
+    },
+    "RNID_紋章_ローロー_S": {
+      "ja": "ローロー",
+      "en": "Legion"
+    },
+    "RNID_聖戦_ディアドラ_S": {
+      "ja": "ディアドラ",
+      "en": "Deirdre"
+    },
+    "RNID_聖戦_アーダン_S": {
+      "ja": "アーダン",
+      "en": "Arden"
+    },
+    "RNID_聖戦_アゼル_S": {
+      "ja": "アゼル",
+      "en": "Azelle"
+    },
+    "RNID_聖戦_キュアン_S": {
+      "ja": "キュアン",
+      "en": "Quan"
+    },
+    "RNID_聖戦_エスリン_S": {
+      "ja": "エスリン",
+      "en": "Ethlyn"
+    },
+    "RNID_聖戦_アイラ_S": {
+      "ja": "アイラ",
+      "en": "Ayra"
+    },
+    "RNID_聖戦_ラケシス_S": {
+      "ja": "ラケシス",
+      "en": "Lachesis"
+    },
+    "RNID_聖戦_レヴィン_S": {
+      "ja": "レヴィン",
+      "en": "Lewyn"
+    },
+    "RNID_聖戦_フュリー_S": {
+      "ja": "フュリー",
+      "en": "Erinys"
+    },
+    "RNID_聖戦_セリス_S": {
+      "ja": "セリス",
+      "en": "Seliph"
+    },
+    "RNID_外伝_アルム_S": {
+      "ja": "アルム",
+      "en": "Alm"
+    },
+    "RNID_外伝_エフィ_S": {
+      "ja": "エフィ",
+      "en": "Faye"
+    },
+    "RNID_外伝_ルカ_S": {
+      "ja": "ルカ",
+      "en": "Lukas"
+    },
+    "RNID_外伝_シルク_S": {
+      "ja": "シルク",
+      "en": "Silque"
+    },
+    "RNID_外伝_デューテ_S": {
+      "ja": "デューテ",
+      "en": "Delthea"
+    },
+    "RNID_外伝_メイ_S": {
+      "ja": "メイ",
+      "en": "Mae"
+    },
+    "RNID_外伝_ジェニー_S": {
+      "ja": "ジェニー",
+      "en": "Genny"
+    },
+    "RNID_外伝_セーバー_S": {
+      "ja": "セーバー",
+      "en": "Saber"
+    },
+    "RNID_外伝_バルボ_S": {
+      "ja": "バルボ",
+      "en": "Valbar"
+    },
+    "RNID_外伝_コンラート_S": {
+      "ja": "コンラート",
+      "en": "Conrad"
+    },
+    "RNID_暁_サザ_S": {
+      "ja": "サザ",
+      "en": "Sothe"
+    },
+    "RNID_暁_ニケ_S": {
+      "ja": "ニケ",
+      "en": "Nailah"
+    },
+    "RNID_暁_エリンシア_S": {
+      "ja": "エリンシア",
+      "en": "Elincia"
+    },
+    "RNID_暁_リアーネ_S": {
+      "ja": "リアーネ",
+      "en": "Leanne"
+    },
+    "RNID_暁_ネフェニー_S": {
+      "ja": "ネフェニー",
+      "en": "Nephenee"
+    },
+    "RNID_暁_サナキ_S": {
+      "ja": "サナキ",
+      "en": "Sanaki"
+    },
+    "RNID_暁_ネサラ_S": {
+      "ja": "ネサラ",
+      "en": "Naesala"
+    },
+    "RNID_暁_ティバーン_S": {
+      "ja": "ティバーン",
+      "en": "Tibarn"
+    },
+    "RNID_暁_カイネギス_S": {
+      "ja": "カイネギス",
+      "en": "Caineghis"
+    },
+    "RNID_暁_漆黒の騎士_S": {
+      "ja": "漆黒の騎士",
+      "en": "Black Knight"
+    },
+    "RNID_封印_リリーナ_S": {
+      "ja": "リリーナ",
+      "en": "Lilina"
+    },
+    "RNID_封印_ウォルト_S": {
+      "ja": "ウォルト",
+      "en": "Wolt"
+    },
+    "RNID_封印_ディーク_S": {
+      "ja": "ディーク",
+      "en": "Dieck"
+    },
+    "RNID_封印_ルゥ_S": {
+      "ja": "ルゥ",
+      "en": "Lugh"
+    },
+    "RNID_封印_ルトガー_S": {
+      "ja": "ルトガー",
+      "en": "Rutger"
+    },
+    "RNID_封印_フィル_S": {
+      "ja": "フィル",
+      "en": "Fir"
+    },
+    "RNID_封印_レイ_S": {
+      "ja": "レイ",
+      "en": "Raigh"
+    },
+    "RNID_封印_セシリア_S": {
+      "ja": "セシリア",
+      "en": "Cecilia"
+    },
+    "RNID_封印_ソフィーヤ_S": {
+      "ja": "ソフィーヤ",
+      "en": "Sophia"
+    },
+    "RNID_封印_ファ_S": {
+      "ja": "ファ",
+      "en": "Fae"
+    },
+    "RNID_トラキア_ナンナ_S": {
+      "ja": "ナンナ",
+      "en": "Nanna"
+    },
+    "RNID_トラキア_フィン_S": {
+      "ja": "フィン",
+      "en": "Finn"
+    },
+    "RNID_トラキア_オーシン_S": {
+      "ja": "オーシン",
+      "en": "Osian"
+    },
+    "RNID_トラキア_アスベル_S": {
+      "ja": "アスベル",
+      "en": "Asbel"
+    },
+    "RNID_トラキア_シヴァ_S": {
+      "ja": "シヴァ",
+      "en": "Shiva"
+    },
+    "RNID_トラキア_オルエン_S": {
+      "ja": "オルエン",
+      "en": "Olwen"
+    },
+    "RNID_トラキア_マリータ_S": {
+      "ja": "マリータ",
+      "en": "Mareeta"
+    },
+    "RNID_トラキア_リノアン_S": {
+      "ja": "リノアン",
+      "en": "Linoan"
+    },
+    "RNID_トラキア_サラ_S": {
+      "ja": "サラ",
+      "en": "Sara"
+    },
+    "RNID_トラキア_セティ_S": {
+      "ja": "セティ",
+      "en": "Ced"
+    },
+    "RNID_覚醒_クロム_S": {
+      "ja": "クロム",
+      "en": "Chrom"
+    },
+    "RNID_覚醒_リズ_S": {
+      "ja": "リズ",
+      "en": "Lissa"
+    },
+    "RNID_覚醒_ガイア_S": {
+      "ja": "ガイア",
+      "en": "Gaius"
+    },
+    "RNID_覚醒_ティアモ_S": {
+      "ja": "ティアモ",
+      "en": "Cordelia"
+    },
+    "RNID_覚醒_ノノ_S": {
+      "ja": "ノノ",
+      "en": "Nowi"
+    },
+    "RNID_覚醒_サーリャ_S": {
+      "ja": "サーリャ",
+      "en": "Tharja"
+    },
+    "RNID_覚醒_ウード_S": {
+      "ja": "ウード",
+      "en": "Owain"
+    },
+    "RNID_覚醒_アズール_S": {
+      "ja": "アズール",
+      "en": "Inigo"
+    },
+    "RNID_覚醒_セレナ_S": {
+      "ja": "セレナ",
+      "en": "Severa"
+    },
+    "RNID_覚醒_マーク_S": {
+      "ja": "マーク",
+      "en": "Morgan"
+    },
+    "RNID_烈火_エリウッド_S": {
+      "ja": "エリウッド",
+      "en": "Eliwood"
+    },
+    "RNID_烈火_ヘクトル_S": {
+      "ja": "ヘクトル",
+      "en": "Hector"
+    },
+    "RNID_烈火_フロリーナ_S": {
+      "ja": "フロリーナ",
+      "en": "Florina"
+    },
+    "RNID_烈火_ドルカス_S": {
+      "ja": "ドルカス",
+      "en": "Dorcas"
+    },
+    "RNID_烈火_セーラ_S": {
+      "ja": "セーラ",
+      "en": "Serra"
+    },
+    "RNID_烈火_マシュー_S": {
+      "ja": "マシュー",
+      "en": "Matthew"
+    },
+    "RNID_烈火_レベッカ_S": {
+      "ja": "レベッカ",
+      "en": "Rebecca"
+    },
+    "RNID_烈火_ニニアン_S": {
+      "ja": "ニニアン",
+      "en": "Ninian"
+    },
+    "RNID_烈火_ニノ_S": {
+      "ja": "ニノ",
+      "en": "Nino"
+    },
+    "RNID_烈火_ジャファル_S": {
+      "ja": "ジャファル",
+      "en": "Jaffar"
+    },
+    "RNID_蒼炎_ミスト_S": {
+      "ja": "ミスト",
+      "en": "Mist"
+    },
+    "RNID_蒼炎_ティアマト_S": {
+      "ja": "ティアマト",
+      "en": "Titania"
+    },
+    "RNID_蒼炎_シノン_S": {
+      "ja": "シノン",
+      "en": "Shinon"
+    },
+    "RNID_蒼炎_ガトリー_S": {
+      "ja": "ガトリー",
+      "en": "Gatrie"
+    },
+    "RNID_蒼炎_セネリオ_S": {
+      "ja": "セネリオ",
+      "en": "Soren"
+    },
+    "RNID_蒼炎_ワユ_S": {
+      "ja": "ワユ",
+      "en": "Mia"
+    },
+    "RNID_蒼炎_イレース_S": {
+      "ja": "イレース",
+      "en": "Ilyana"
+    },
+    "RNID_蒼炎_レテ_S": {
+      "ja": "レテ",
+      "en": "Lethe"
+    },
+    "RNID_蒼炎_ライ_S": {
+      "ja": "ライ",
+      "en": "Ranulf"
+    },
+    "RNID_蒼炎_グレイル_S": {
+      "ja": "グレイル",
+      "en": "Greil"
+    },
+    "RNID_風花_エーデルガルト_S": {
+      "ja": "エーデルガルト",
+      "en": "Edelgard"
+    },
+    "RNID_風花_フェルディナント_S": {
+      "ja": "フェルディナント",
+      "en": "Ferdinand"
+    },
+    "RNID_風花_ベルナデッタ_S": {
+      "ja": "ベルナデッタ",
+      "en": "Bernadetta"
+    },
+    "RNID_風花_ディミトリ_S": {
+      "ja": "ディミトリ",
+      "en": "Dimitri"
+    },
+    "RNID_風花_フェリクス_S": {
+      "ja": "フェリクス",
+      "en": "Felix"
+    },
+    "RNID_風花_イングリット_S": {
+      "ja": "イングリット",
+      "en": "Ingrid"
+    },
+    "RNID_風花_クロード_S": {
+      "ja": "クロード",
+      "en": "Claude"
+    },
+    "RNID_風花_ラファエル_S": {
+      "ja": "ラファエル",
+      "en": "Raphael"
+    },
+    "RNID_風花_リシテア_S": {
+      "ja": "リシテア",
+      "en": "Lysithea"
+    },
+    "RNID_風花_フレン_S": {
+      "ja": "フレン",
+      "en": "Flayn"
+    },
+    "RNID_IF_アクア_S": {
+      "ja": "アクア",
+      "en": "Azura"
+    },
+    "RNID_IF_リョウマ_S": {
+      "ja": "リョウマ",
+      "en": "Ryoma"
+    },
+    "RNID_IF_ヒノカ_S": {
+      "ja": "ヒノカ",
+      "en": "Hinoka"
+    },
+    "RNID_IF_タクミ_S": {
+      "ja": "タクミ",
+      "en": "Takumi"
+    },
+    "RNID_IF_サクラ_S": {
+      "ja": "サクラ",
+      "en": "Sakura"
+    },
+    "RNID_IF_マークス_S": {
+      "ja": "マークス",
+      "en": "Xander"
+    },
+    "RNID_IF_カミラ_S": {
+      "ja": "カミラ",
+      "en": "Camilla"
+    },
+    "RNID_IF_レオン_S": {
+      "ja": "レオン",
+      "en": "Leo"
+    },
+    "RNID_IF_エリーゼ_S": {
+      "ja": "エリーゼ",
+      "en": "Elise"
+    },
+    "RNID_IF_ジョーカー_S": {
+      "ja": "ジョーカー",
+      "en": "Jakob"
+    },
+    "RNID_聖魔_ゼト_S": {
+      "ja": "ゼト",
+      "en": "Seth"
+    },
+    "RNID_聖魔_ロス_S": {
+      "ja": "ロス",
+      "en": "Ross"
+    },
+    "RNID_聖魔_ルーテ_S": {
+      "ja": "ルーテ",
+      "en": "Lute"
+    },
+    "RNID_聖魔_ヨシュア_S": {
+      "ja": "ヨシュア",
+      "en": "Joshua"
+    },
+    "RNID_聖魔_ターナ_S": {
+      "ja": "ターナ",
+      "en": "Tana"
+    },
+    "RNID_聖魔_アメリア_S": {
+      "ja": "アメリア",
+      "en": "Amelia"
+    },
+    "RNID_聖魔_ヒーニアス_S": {
+      "ja": "ヒーニアス",
+      "en": "Innes"
+    },
+    "RNID_聖魔_ジスト_S": {
+      "ja": "ジスト",
+      "en": "Gerik"
+    },
+    "RNID_聖魔_マリカ_S": {
+      "ja": "マリカ",
+      "en": "Marisa"
+    },
+    "RNID_聖魔_ラーチェル_S": {
+      "ja": "ラーチェル",
+      "en": "L'Arachel"
+    },
+    "RNID_DLC1コモン_1_S": {
+      "ja": "アルフォンス",
+      "en": "Alfonse"
+    },
+    "RNID_DLC1コモン_2_S": {
+      "ja": "シャロン",
+      "en": "Sharena"
+    },
+    "RNID_DLC1コモン_3_S": {
+      "ja": "アンナ",
+      "en": "Anna"
+    },
+    "RNID_金属カラー_S": {
+      "ja": "",
+      "en": ""
+    }
+  },
+  "dishes": {
+    "FID_タマネギスープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_豆と野菜のコンソメスープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ひき肉のダンプリング": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_イモのスープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_白いソーセージ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_塩漬けの肉の煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クリームコロッケ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ウナギの燻製": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ピクルスの酢漬けニシン巻き": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_コイのから揚げ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_アップルパイ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_キャベツの漬物": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ポテトパンケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_蒸し団子": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_タマネギのキッシュ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_アップルチーズトースト": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ピーチケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_木の実とキャラメルのケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベリーのシロップ煮": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ドーナツ風の揚げパン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_引き裂きパンケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_オムレット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_厚焼きクレープピザ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_厚切りのポテトフライ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_羊肉とキャベツのシチュー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_豚バラ肉の皮付きロースト": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_塩漬けの羊の腿肉蒸し": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_フルーツパイ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_牛肉のブドウソース煮": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_タラの煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_魚のクリームスープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_肉団子のクリームソース掛け": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_サケのマリネ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クリスプ・ブレッド": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_サワークリーム粥": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クレープパンケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ジャムケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ツリーケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_魚肉団子": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_山羊のチーズ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_オートミール": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベイクドポテト": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_木の実のコンポート": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ゆで卵のひき肉包み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_鶏肉とトマトのカレー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_羊の袋詰め煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クランブルケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ニシンとタマネギのマリネ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_包み焼きパイ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_木の実のミルクパイ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_木の実のライスプティング": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ドームパン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_野菜の冷製スープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_生ハム": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_肉の串焼き": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_パエリア": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_肉団子と豆の煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ティラミス": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベリーソースパンナコッタ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_魚介のアヒージョ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_イワシのから揚げ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_野菜炒め": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_トマトの甘酢煮": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クレームブリュレ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_チュロス": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ソフトキャンディ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_本場のピッツァ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_リゾット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ライスコロッケ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ロゼッタパン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_アクアパッツア": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_仔牛肉巻き": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_豚トロの塩漬け": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_血のボイルソーセージ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ポテト肉まん": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ココット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_グリーンピースマッシュ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_サンドイッチケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ローストサーモン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_マッシュポテトとハーブの煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_サケと芋のグラタン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_シャムロックサラダ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベーコンと魚の包みパン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ジャムクッキー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_シナモンロール": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_キャベツと木の実のサラダ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_オープンサンド": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_リンゴのシャルロット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_もっちりパンケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベーコンとリンゴのソテー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベリーのゼリー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_重曹パン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_刺身の盛り合わせ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_味噌汁": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ういろう": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_あんみつ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_卵かけご飯": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_フルーツ飴": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_スムージー": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_リンゴのカンポット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_オレンジマーマレード": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_野菜スティック": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_田舎パン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_クロワッサン": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_羊肉の煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_野菜たっぷり煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_たらのディップ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ホットクレープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_ベリーとカスタードのタルトケーキ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_桃のシャーベット": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_リンゴのベニエ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_オレンジチョコ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_チリサラダ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_チリがけフルーツ棒": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_チリソースがけアイス": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_唐辛子ピクルス": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_鶏入りトムヤムスープ": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_唐辛子のチーズ煮込み": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_赤い麻婆豆腐": {
+      "ja": "",
+      "en": ""
+    },
+    "FID_豚キムチ炒め": {
+      "ja": "",
+      "en": ""
+    }
+  }
+}
