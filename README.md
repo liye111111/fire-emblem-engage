@@ -20,7 +20,7 @@
 - `scripts/sync-data.mjs` — 从 [`Xzonn/FireEmblemEngageData`](https://github.com/Xzonn/FireEmblemEngageData) 一键同步最新解包 JSON 与官方多语文本
 - `scripts/sync-images.mjs` — 一键同步角色头像（`public/img/chr/*.webp`）与纹章士图标（`public/img/emblem/*.png`）
 - `scripts/generate-seo.mjs` — 构建后自动生成 `sitemap.xml`、`robots.txt`、`llms.txt` 与多语言静态路由入口
-- `wrangler.jsonc` & `public/_redirects` — 同时兼容 Cloudflare Workers Static Assets 与 Cloudflare Pages 的 SPA 路由配置
+- `wrangler.jsonc` — Cloudflare Workers Static Assets（与 `fire-emblem-fw` 同款）SPA 路由部署配置
 
 ## 本地开发与数据更新
 
@@ -56,7 +56,7 @@ git push -u origin main
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
    - **Environment variables（可选）**: `SITE_URL=https://fee.layerdevs.com`（已设为默认域名，用于生成 `sitemap.xml` 与 `canonical`）
-4. 点击 **Save and Deploy** 即可上线；仓库已内置 `public/_redirects`，所有 `/character/:id`、`/ja/...`、`/en/...` 刷新均直出 200。
+4. 点击 **Save and Deploy** 即可上线（未配置 `404.html` 时，Cloudflare Pages 自动回退 `/index.html` 支持 SPA 路由）。
 
 ### 3. 部署方式 B：Cloudflare Workers Static Assets（与 `fire-emblem-fw` 同款）
 
