@@ -12,12 +12,14 @@ import { GiftsPage } from './pages/GiftsPage';
 import { ClassesPage } from './pages/ClassesPage';
 import { ItemsPage } from './pages/ItemsPage';
 import { ToolsPage } from './pages/ToolsPage';
+import { MaddeningGuidePage } from './pages/MaddeningGuidePage';
 
 function renderLocaleBranch(prefix: '' | '/ja' | '/en') {
   const base = prefix || '/';
   return (
     <Route key={base} path={base} element={<Layout />}>
       <Route index element={<HomePage />} />
+      <Route path="maddening" element={<MaddeningGuidePage />} />
       <Route path="character" element={<CharactersPage />} />
       <Route path="character/:id" element={<CharacterDetailPage />} />
       <Route path="emblem" element={<EmblemsPage />} />

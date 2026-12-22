@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
+  Flame,
   Gift,
   Search,
   Shield,
@@ -167,6 +168,35 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* 极难模式轮椅攻略精选专栏入口 */}
+      <Link
+        to={lp('/maddening')}
+        className="group flex flex-col justify-between gap-4 rounded-3xl border border-rose-500/30 bg-gradient-to-r from-rose-600/12 via-white to-amber-500/12 p-5 transition hover:-translate-y-0.5 hover:border-rose-500/60 hover:shadow-md sm:flex-row sm:items-center dark:from-rose-950/45 dark:via-slate-900 dark:to-amber-950/35"
+      >
+        <div className="flex items-start gap-3.5">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-600 to-amber-500 text-white shadow-sm">
+            <Flame className="h-5 w-5" />
+          </div>
+          <div className="space-y-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-base font-extrabold group-hover:text-rose-600 dark:group-hover:text-rose-400">
+                🔥 专栏：极难模式轮椅攻略（序~26章全流程）
+              </span>
+              <span className="rounded-full bg-rose-500/15 px-2 py-0.5 text-[11px] font-bold text-rose-700 dark:text-rose-300">
+                已打卡 {(state.completedChapterIds || []).length} 关
+              </span>
+            </div>
+            <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              含每章地图难度、目标等级、建议上场阵容、宝箱与逃课打法打卡清单 + 12 人成型模板一键导入手帐 + 四大轮椅体系与精确 SP 继承路线。
+            </p>
+          </div>
+        </div>
+        <div className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-rose-600 dark:text-rose-400">
+          <span>进入专栏</span>
+          <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+        </div>
+      </Link>
 
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {quickCards.map(({ to, icon: Icon, accent, title, count, desc }) => (

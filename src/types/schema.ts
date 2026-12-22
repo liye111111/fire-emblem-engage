@@ -289,4 +289,63 @@ export interface EngageUserLocalState {
   unitPlans: Record<string, UnitPlan>;
   bagCounts: Record<string, number>;
   collectedBondRingIds: string[];
+  completedChapterIds?: string[];
+}
+
+export type ChapterPhase = 'early' | 'mid' | 'late' | 'end' | 'paralogue';
+
+export interface MaddeningChapterGuide {
+  id: string;
+  code: string; // 如 "序章" / "第10章" / "外传"
+  title: string;
+  phase: ChapterPhase;
+  isDlc?: boolean;
+  /** 地图难度 1(轻松) ~ 5(极难高压) */
+  difficulty: 1 | 2 | 3 | 4 | 5;
+  difficultyLabel: string;
+  /** 建议目标等级（明确标注基础级或内部/高级职等级） */
+  targetLevel: string;
+  /** 出击人数上限 */
+  deployLimit: number;
+  /** 本章新加入角色 ID */
+  joins?: string[];
+  /** 本章新解锁/回归纹章士 ID */
+  emblemsUnlocked?: string[];
+  /** 建议上场的核心角色 ID */
+  recommendedUnitIds: string[];
+  /** 本章核心轮椅目标与过关打法 */
+  objectives: string[];
+  /** 索拉涅尔整备与资源节点（可选） */
+  somnielPrep?: string;
+}
+
+export interface MaddeningUnitPreset {
+  characterId: string;
+  role: '物理大C' | '魔法大C' | '战略辅助' | '连携/功能';
+  targetClassId: string;
+  altClasses?: string[];
+  emblemId: string;
+  altEmblems?: string[];
+  inheritSkillIds: string[];
+  engravedWeaponNote: string;
+  summary: string;
+}
+
+export interface MaddeningSynergy {
+  id: string;
+  title: string;
+  tag: string;
+  coreCombo: string;
+  steps: string[];
+}
+
+export interface MaddeningSpPriority {
+  tier: 'T0 必学' | 'T1 核心' | 'DLC 逃课';
+  skillId: string;
+  skillName: string;
+  emblemName: string;
+  unlockLevel: number;
+  spCost: number;
+  reason: string;
+  isDlc?: boolean;
 }

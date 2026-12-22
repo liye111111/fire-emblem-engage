@@ -18,6 +18,11 @@ interface AppStateContextValue {
   setBagCount: (giftId: string, count: number) => void;
   adjustBagCount: (giftId: string, delta: number) => void;
   toggleBondRing: (ringId: string) => void;
+  toggleCompletedChapter: (chapterId: string) => void;
+  applyRosterPreset: (
+    entries: { characterId: string; plan: UnitPlan }[],
+    replaceRoster?: boolean,
+  ) => void;
   importJson: (raw: string) => { ok: boolean; error?: string };
   exportJson: () => string;
   resetAll: () => void;
@@ -94,6 +99,44 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  const toggleCompletedChapter = useCallback((chapterId: string) => {
+    setState((prev) => {
+      const cur = prev.completedChapterIds || [];
+      const exists = cur.includes(chapterId);
+      return {
+        ...prev,
+        completedChapterIds: exists
+          ? cur.filter((id) => id !== chapterId)
+          : [...cur, chapterId],
+      };
+    });
+  }, []);
+
+  const applyRosterPreset = useCallback(
+    (entries: { characterId: string; plan: UnitPlan }[], replaceRoster = true) => {
+      setState((prev) => {
+        const nextPlans = { ...prev.unitPlans };
+        const presetIds: string[] = [];
+        for (const item of entries) {
+          presetIds.push(item.characterId);
+          nextPlans[item.characterId] = {
+            ...(nextPlans[item.characterId] || {}),
+            ...item.plan,
+          };
+        }
+        const nextRoster = replaceRoster
+          ? presetIds
+          : Array.from(new Set([...prev.rosterCharacterIds, ...presetIds]));
+        return {
+          ...prev,
+          rosterCharacterIds: nextRoster,
+          unitPlans: nextPlans,
+        };
+      });
+    },
+    [],
+  );
+
   const exportJson = useCallback(() => JSON.stringify(state, null, 2), [state]);
 
   const importJson = useCallback((raw: string): { ok: boolean; error?: string } => {
@@ -115,6 +158,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         collectedBondRingIds: Array.isArray(parsed.collectedBondRingIds)
           ? parsed.collectedBondRingIds
           : [],
+        completedChapterIds: Array.isArray(parsed.completedChapterIds)
+          ? parsed.completedChapterIds
+          : [],
       });
       return { ok: true };
     } catch {
@@ -135,6 +181,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       setBagCount,
       adjustBagCount,
       toggleBondRing,
+      toggleCompletedChapter,
+      applyRosterPreset,
       importJson,
       exportJson,
       resetAll,
@@ -147,6 +195,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       setBagCount,
       adjustBagCount,
       toggleBondRing,
+      toggleCompletedChapter,
+      applyRosterPreset,
       importJson,
       exportJson,
       resetAll,

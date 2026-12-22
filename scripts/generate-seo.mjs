@@ -18,7 +18,7 @@ async function main() {
   const characters = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'characters.json'), 'utf8'));
   const emblems = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'emblems.json'), 'utf8'));
 
-  const coreRoutes = ['', '/character', '/emblem', '/skill', '/gift', '/class', '/item', '/tools'];
+  const coreRoutes = ['', '/maddening', '/character', '/emblem', '/skill', '/gift', '/class', '/item', '/tools'];
   const locales = ['', '/ja', '/en'];
   const urls = [];
 
@@ -61,6 +61,7 @@ async function main() {
     `Updated: ${today}`,
     '',
     '## Sections',
+    `- ${SITE_URL}/maddening — Maddening Mode Wheelchair Guide: full Prologue-Ch.26 + key paralogues checklist, recommended squads, target levels, 12-unit preset, and SP skill priorities`,
     `- ${SITE_URL}/character — All ${characters.length} playable characters (base + Fell Xenologue DLC), growths, stat caps, personal skills, gifts, supports`,
     `- ${SITE_URL}/emblem — All ${emblems.length} Emblems (base + DLC bracelets), Bond Lv1-20 unlocks, 19 Engravings, and S-rank Bond Rings`,
     `- ${SITE_URL}/skill — Searchable skill database with inheritable SP cost filter`,

@@ -6,6 +6,7 @@ const zh = {
   'brand.subtitle': '资料手帐与配装助手',
 
   'nav.home': '首页',
+  'nav.maddening': '极难轮椅攻略',
   'nav.character': '角色',
   'nav.emblem': '纹章士',
   'nav.skill': '特技/SP',
@@ -114,6 +115,7 @@ const ja: Record<MessageKey, string> = {
   'brand.subtitle': '攻略手帳＆ビルド支援',
 
   'nav.home': 'ホーム',
+  'nav.maddening': 'ルナ攻略',
   'nav.character': 'キャラ',
   'nav.emblem': '紋章士',
   'nav.skill': 'スキル/SP',
@@ -220,6 +222,7 @@ const en: Record<MessageKey, string> = {
   'brand.subtitle': 'Static Reference & Build Planner',
 
   'nav.home': 'Home',
+  'nav.maddening': 'Maddening',
   'nav.character': 'Units',
   'nav.emblem': 'Emblems',
   'nav.skill': 'Skills/SP',

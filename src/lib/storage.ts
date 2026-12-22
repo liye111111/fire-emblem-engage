@@ -9,6 +9,7 @@ export const DEFAULT_STATE: EngageUserLocalState = {
   unitPlans: {},
   bagCounts: {},
   collectedBondRingIds: [],
+  completedChapterIds: [],
 };
 
 export function loadLocalState(): EngageUserLocalState {
@@ -28,6 +29,9 @@ export function loadLocalState(): EngageUserLocalState {
         parsed.bagCounts && typeof parsed.bagCounts === 'object' ? parsed.bagCounts : {},
       collectedBondRingIds: Array.isArray(parsed.collectedBondRingIds)
         ? parsed.collectedBondRingIds
+        : [],
+      completedChapterIds: Array.isArray(parsed.completedChapterIds)
+        ? parsed.completedChapterIds
         : [],
     };
   } catch {

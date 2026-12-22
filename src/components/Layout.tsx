@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet } from 'react-router-dom';
 import {
   Backpack,
+  Flame,
   Gift,
   Home,
   Moon,
@@ -19,6 +20,7 @@ import { LOCALE_LABELS, LOCALES, useI18n, type MessageKey } from '../i18n';
 
 const NAV_ITEMS: { to: string; labelKey: MessageKey; icon: typeof Home; end?: boolean }[] = [
   { to: '/', labelKey: 'nav.home', icon: Home, end: true },
+  { to: '/maddening', labelKey: 'nav.maddening', icon: Flame },
   { to: '/character', labelKey: 'nav.character', icon: Users },
   { to: '/emblem', labelKey: 'nav.emblem', icon: Sparkles },
   { to: '/skill', labelKey: 'nav.skill', icon: Zap },
